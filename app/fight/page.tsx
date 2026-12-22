@@ -15,13 +15,13 @@ export default function Page() {
         kicker="👊 1V1 FIGHT SIMULATOR"
         title="Tribute vs Tribute: Settle the Debate"
         paragraphs={[
-          'Who wins in a straight fight — Katniss or Cato? Finnick or Johanna? The 1v1 Fight Simulator pits any two of our 37 tributes against each other across four combat scenarios: direct combat, survival, alliance strength, and trap scenarios.',
+          'Who wins in a straight fight — Katniss or Cato? Finnick or Johanna? The 1v1 Fight Simulator pits any two of our 60 tributes against each other across four combat scenarios: direct combat, survival, alliance strength, and trap scenarios.',
           'Each fight is resolved using the tributes\u2019 eight canon-derived stats. Direct combat rewards strength, agility, and weapon skill. Survival scenarios reward survival, intelligence, and stealth. Trap scenarios reward intelligence and weapon skill, while alliance scenarios test charisma and alliance loyalty. Choose the scenario that matches the debate you want to settle.',
           'For the full multi-day experience — bloodbath, alliances, betrayals, and arena hazards — run the same tributes through the Full Season Simulator instead.',
         ]}
         stepsTitle="How to Run a 1v1 Fight"
         steps={[
-          { icon: '👤', title: 'Pick Two Tributes', text: 'Select any two of our 37 tributes, from Katniss Everdeen to Beetee to Commander Paylor.' },
+          { icon: '👤', title: 'Pick Two Tributes', text: 'Select any two of our 60 tributes, from Katniss Everdeen to Beetee to Commander Paylor.' },
           { icon: '⚔️', title: 'Choose the Scenario', text: 'Direct combat for a duel, survival for an endurance test, trap for a battle of wits, or alliance for a loyalty contest.' },
           { icon: '🎬', title: 'Run the Fight', text: 'The engine resolves the matchup from the tributes\u2019 stats and narrates the outcome round by round.' },
           { icon: '🔁', title: 'Rematch', text: 'Run it again — controlled randomness means rematches can go either way, just like real Games upsets.' },

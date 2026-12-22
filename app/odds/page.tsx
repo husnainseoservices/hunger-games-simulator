@@ -21,7 +21,7 @@ export default function Page() {
         ]}
         stepsTitle="How to Use the Odds Calculator"
         steps={[
-          { icon: '📊', title: 'Build Your Pool', text: 'Start with all 37 tributes, or filter by district and background to model any specific scenario.' },
+          { icon: '📊', title: 'Build Your Pool', text: 'Start with all 60 tributes, or filter by district and background to model any specific scenario.' },
           { icon: '⚖️', title: 'Read the Odds', text: 'Each tribute\u2019s percentage is their normalized win probability within your selected pool.' },
           { icon: '🐴', title: 'Spot Dark Horses', text: 'Look for the Dark Horse badge — stealthy survivors the odds formula undervalues.' },
           { icon: '⚔️', title: 'Run the Games', text: 'Take your pool into the full simulator and see whether the Capitol\u2019s favorite actually survives.' },

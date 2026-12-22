@@ -20,11 +20,12 @@ const SITE_STATS = [
 
 const FEATURES = [
   { icon: '💥', title: 'Last Cannon — 61st Edition', desc: 'The viral Last Cannon trend, playable here: 24 tributes, sponsor missions, night events, Gamemaker arena events and a feast. Who hears the last cannon?', href: '/last-cannon', cta: 'Play Last Cannon' },
-  { icon: '⚔️', title: 'Full Season Simulator', desc: 'Run the 61st, 74th, Quarter Quell or 50th Games, or build a custom roster. Day-by-day events, cannon deaths, alliance betrayals.', href: '/simulator', cta: 'Run the Games' },
+  { icon: '🐦', title: '10th Games — Lucy Gray', desc: 'The Ballad of Songbirds & Snakes cast in the Capitol amphitheater: Lucy Gray, Coral, Reaper Ash and all 24 tributes. First mentors, first sponsor gifts, rainbow snakes.', href: '/10th-hunger-games', cta: 'Play the 10th Games' },
+  { icon: '⚔️', title: 'Full Season Simulator', desc: 'Run the 61st, 10th, 74th, Quarter Quell or 50th Games, or build a custom roster. Day-by-day events, cannon deaths, alliance betrayals.', href: '/simulator', cta: 'Run the Games' },
   { icon: '👊', title: '1v1 Fight Simulator', desc: 'Put any two tributes head-to-head. Choose combat type: direct combat, survival, alliance, or trap scenarios.', href: '/fight', cta: 'Start a Fight' },
   { icon: '📊', title: 'Live Odds Calculator', desc: 'Real-time victory odds for every tribute. Filter by district, adjust the pool, see who the Capitol is backing.', href: '/odds', cta: 'Check Odds' },
   { icon: '🧠', title: 'Hunger Games Quiz', desc: '30 questions across 5 modes — easy Training Ground to brutal Quarter Quell. Test your Panem knowledge.', href: '/quiz', cta: 'Take the Quiz' },
-  { icon: '👤', title: 'Tribute Profiles', desc: 'Full stat sheets for all 37 tributes — strength, agility, survival, intelligence, stealth, charisma, weapon skill.', href: '/tributes', cta: 'View Tributes' },
+  { icon: '👤', title: 'Tribute Profiles', desc: 'Full stat sheets for all 60 tributes — strength, agility, survival, intelligence, stealth, charisma, weapon skill.', href: '/tributes', cta: 'View Tributes' },
   { icon: '🏛️', title: 'District Guide', desc: '13 districts with wealth levels, Capitol loyalty scores, industry breakdowns, and historical win rates.', href: '/districts', cta: 'Explore Districts' },
 ];
 

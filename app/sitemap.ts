@@ -52,6 +52,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${BASE_URL}/last-cannon`,
     },
     {
+      url: `${BASE_URL}/10th-hunger-games`,
+    },
+    {
       url: `${BASE_URL}/about`,
     },
     {

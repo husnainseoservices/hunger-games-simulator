@@ -5,6 +5,7 @@ import { useState } from 'react';
 const navLinks = [
   { href: '/simulator', label: 'Simulator' },
   { href: '/last-cannon', label: 'Last Cannon' },
+  { href: '/10th-hunger-games', label: '10th Games' },
   { href: '/fight', label: '1v1 Fight' },
   { href: '/tributes', label: 'Tributes' },
   { href: '/districts', label: 'Districts' },

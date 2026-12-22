@@ -37,6 +37,15 @@ export const hungerGames: HungerGame[] = [
     specialRules: 'Fan-made 61st Edition: sponsor missions, night events and a Day 6 feast',
   },
   {
+    id: '10th-hunger-games', name: '10th Hunger Games — Ballad of Songbirds & Snakes', edition: 10, year: 'Year 10 of Panem',
+    arena: 'Capitol Amphitheater', arenaDescription: 'The bombed-out Capitol Arena: a ruined pre-war amphitheater with cracked stands, rubble tunnels opened by rebel bombs, and no Cornucopia horn. Dr. Gaul\'s rainbow snakes waited in a tank above the arena floor.',
+    description: 'The Games of Lucy Gray Baird and a young Coriolanus Snow. Twenty-four tributes in the ruined Capitol amphitheater, the first mentors, the first sponsor gifts — and a songbird who weaponized the audience itself. Replay the full Ballad of Songbirds & Snakes cast.',
+    tributes: ['velvereen', 'facet', 'sabyn', 'marcus', 'teslee', 'circ', 'coral', 'mizzen', 'sol', 'hy', 'ginnee', 'otto', 'lamina', 'treech', 'wovey', 'bobbin', 'sheaf', 'panlo', 'brandy', 'tanner', 'dill', 'reaper-ash', 'lucy-gray-baird', 'jessup-diggs'],
+    image: '/images/games/74th-hunger-games.svg', theme: 'The Songbird Games',
+    dangerMeter: 90, arenaHazards: ['Rainbow snakes', 'Bombed tunnels', 'Poisoned water', 'Rubble collapses', 'No Cornucopia'],
+    specialRules: 'Early Games: first mentors, first sponsor gifts, Capitol amphitheater arena',
+  },
+  {
     id: 'custom-games', name: 'Custom Games', edition: 0, year: 'Your Panem',
     arena: 'Custom Arena', arenaDescription: 'You choose the tributes. You decide the outcome. Any combination of characters from any district in any order.',
     description: 'Build your own roster from all available tributes. Mix victors with reaped tributes. Put Katniss against Finnick. See if Foxface can outlast the Career pack. Your Games, your rules.',
