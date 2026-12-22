@@ -81,7 +81,7 @@ export type BlogCategory = 'tribute-guides' | 'strategy' | 'district-profiles' |
 export interface SimEvent {
   id: string;
   day: number;
-  type: 'combat' | 'survival' | 'alliance' | 'trap' | 'hazard' | 'sponsor' | 'cornucopia' | 'feast';
+  type: 'combat' | 'survival' | 'alliance' | 'trap' | 'hazard' | 'sponsor' | 'cornucopia' | 'feast' | 'night' | 'arena' | 'mission' | 'injury';
   participants: string[];
   deaths: string[];
   description: string;

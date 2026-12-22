@@ -16,13 +16,13 @@ export default function Page() {
         kicker="⚔️ FULL SEASON SIMULATOR"
         title="Run a Complete Hunger Games Simulation"
         paragraphs={[
-          'The Hunger Games Simulator is the most detailed fan-built simulation of Suzanne Collins\u2019 world of Panem. Choose the 74th Games, the 75th Quarter Quell, the 50th Second Quell, or build a completely custom roster — then watch the entire competition play out day by day, from the Cornucopia bloodbath to the final cannon.',
+          'The Hunger Games Simulator is the most detailed fan-built simulation of Suzanne Collins\u2019 world of Panem. Choose the new 61st Last Cannon Edition, the 74th Games, the 75th Quarter Quell, the 50th Second Quell, or build a completely custom roster — then watch the entire competition play out day by day, from the Cornucopia bloodbath to the final cannon.',
           'Every tribute in our database carries eight canon-derived stats: strength, agility, survival, intelligence, charisma, stealth, weapon skill, and alliance loyalty. The simulation engine weighs these stats against controlled randomness to generate bloodbath deaths, alliance formations, betrayals, sponsor gifts, arena hazards, and the final showdown. No two runs are ever identical.',
           'Use the custom event builder below to inject your own events into the narrative, or run a head-to-head matchup in the 1v1 Fight Simulator to settle debates like Katniss vs. Finnick before committing to a full Games.',
         ]}
         stepsTitle="How to Run Your Simulation"
         steps={[
-          { icon: '📜', title: 'Pick Your Games', text: 'Choose the 74th Games, the 75th Quarter Quell, the 50th Games, or a fully custom roster with any combination of our 37 tributes.' },
+          { icon: '📜', title: 'Pick Your Games', text: 'Choose the 61st Last Cannon Edition, the 74th Games, the 75th Quarter Quell, the 50th Games, or a fully custom roster with any combination of our 37 tributes.' },
           { icon: '👤', title: 'Review the Roster', text: 'Check each tribute\u2019s eight stats and victory odds. Careers dominate combat; underdogs survive on stealth and survival skill.' },
           { icon: '⚔️', title: 'Add Custom Events', text: 'Optionally write your own combat, hazard, alliance, survival, or sponsor events to shape the story of your Games.' },
           { icon: '🏆', title: 'Crown the Victor', text: 'Run the simulation and follow the day-by-day log: deaths, kills, betrayals, and the final victor — then run it again.' },

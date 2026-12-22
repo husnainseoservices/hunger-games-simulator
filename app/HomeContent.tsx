@@ -19,7 +19,8 @@ const SITE_STATS = [
 ];
 
 const FEATURES = [
-  { icon: '⚔️', title: 'Full Season Simulator', desc: 'Run the 74th Games, Quarter Quell, 50th Games, or build a custom roster. Day-by-day events, cannon deaths, alliance betrayals.', href: '/simulator', cta: 'Run the Games' },
+  { icon: '💥', title: 'Last Cannon — 61st Edition', desc: 'The viral Last Cannon trend, playable here: 24 tributes, sponsor missions, night events, Gamemaker arena events and a feast. Who hears the last cannon?', href: '/last-cannon', cta: 'Play Last Cannon' },
+  { icon: '⚔️', title: 'Full Season Simulator', desc: 'Run the 61st, 74th, Quarter Quell or 50th Games, or build a custom roster. Day-by-day events, cannon deaths, alliance betrayals.', href: '/simulator', cta: 'Run the Games' },
   { icon: '👊', title: '1v1 Fight Simulator', desc: 'Put any two tributes head-to-head. Choose combat type: direct combat, survival, alliance, or trap scenarios.', href: '/fight', cta: 'Start a Fight' },
   { icon: '📊', title: 'Live Odds Calculator', desc: 'Real-time victory odds for every tribute. Filter by district, adjust the pool, see who the Capitol is backing.', href: '/odds', cta: 'Check Odds' },
   { icon: '🧠', title: 'Hunger Games Quiz', desc: '30 questions across 5 modes — easy Training Ground to brutal Quarter Quell. Test your Panem knowledge.', href: '/quiz', cta: 'Take the Quiz' },
@@ -70,7 +71,7 @@ export default function HomePage() {
                 <br/><span style={{color:'#e8e0d0'}}>Simulator</span>
               </h1>
               <p style={{fontSize:'1.05rem',color:'#a09880',lineHeight:1.8,margin:'0 0 2rem',maxWidth:'480px'}}>
-                The most advanced Hunger Games simulator. Run the 74th Games, Quarter Quell, or custom arenas. Full tribute stats, 1v1 fights, live odds, and a 30-question quiz.
+                The most advanced Hunger Games simulator. Run the new 61st Last Cannon Edition, the 74th Games, Quarter Quell, or custom arenas — now with sponsor missions, night events, arena events, traps and a Day 6 feast.
               </p>
               <div style={{display:'flex',gap:'0.875rem',flexWrap:'wrap'}}>
                 <Link href="/simulator" style={{display:'inline-flex',alignItems:'center',gap:'0.5rem',background:'linear-gradient(135deg,#d4a017,#b8860b)',color:'#080a06',padding:'0.875rem 1.75rem',borderRadius:'6px',textDecoration:'none',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',fontWeight:700,fontSize:'0.85rem',boxShadow:'0 0 30px rgba(212,160,23,0.3)'}}>

@@ -28,6 +28,15 @@ export const hungerGames: HungerGame[] = [
     specialRules: 'Second Quarter Quell: twice the number of tributes from each district',
   },
   {
+    id: '61st-hunger-games-last-cannon', name: '61st Hunger Games — Last Cannon Edition', edition: 61, year: 'Year 61 of Panem',
+    arena: 'Last Cannon Arena', arenaDescription: 'A fan-made 61st Edition arena built for the Last Cannon trend: 24 tributes, sponsor missions, night events, Gamemaker arena events, traps and a mid-Games feast. Every cannon shot means one fewer tribute between you and the final cannon.',
+    description: 'The edition everyone is searching for after the viral Last Cannon simulator trend. Twenty-four tributes enter, sponsors reward a consistent persona, and arena events, missions and betrayals decide who hears the last cannon. Fan-made and unofficial — run it here free, no download.',
+    tributes: ['katniss-everdeen', 'peeta-mellark', 'haymitch-abernathy', 'maysilee-donner', 'cato', 'clove', 'glimmer', 'marvel', 'rue', 'thresh', 'foxface', 'finnick-odair', 'johanna-mason', 'beetee', 'wiress', 'enobaria', 'brutus', 'cashmere', 'seeder', 'chaff', 'blight', 'cecelia', 'annie-cresta', 'mags'],
+    image: '/images/games/74th-hunger-games.svg', theme: 'Last Cannon — 24 Enter, 1 Walks Out',
+    dangerMeter: 96, arenaHazards: ['Sponsor missions', 'Night mutts', 'Gamemaker arena events', 'Traps', 'The Feast'],
+    specialRules: 'Fan-made 61st Edition: sponsor missions, night events and a Day 6 feast',
+  },
+  {
     id: 'custom-games', name: 'Custom Games', edition: 0, year: 'Your Panem',
     arena: 'Custom Arena', arenaDescription: 'You choose the tributes. You decide the outcome. Any combination of characters from any district in any order.',
     description: 'Build your own roster from all available tributes. Mix victors with reaped tributes. Put Katniss against Finnick. See if Foxface can outlast the Career pack. Your Games, your rules.',

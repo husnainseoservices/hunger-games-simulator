@@ -49,6 +49,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${BASE_URL}/best-hunger-games-simulators`,
     },
     {
+      url: `${BASE_URL}/last-cannon`,
+    },
+    {
       url: `${BASE_URL}/about`,
     },
     {

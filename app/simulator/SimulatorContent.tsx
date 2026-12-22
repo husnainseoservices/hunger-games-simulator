@@ -9,7 +9,7 @@ import { getCustomTributes, saveCustomTribute, serializeForShare, deserializeFro
 import { SimulationResult } from '@/types';
 
 type Phase = 'select' | 'running' | 'results';
-type CustomEventType = 'combat' | 'survival' | 'hazard' | 'alliance' | 'sponsor';
+type CustomEventType = 'combat' | 'survival' | 'hazard' | 'alliance' | 'sponsor' | 'feast' | 'trap' | 'night' | 'arena' | 'mission';
 
 const EVENT_TYPE_INFO: Record<CustomEventType, { label: string; icon: string; color: string; placeholder: string; hint: string; fatal: boolean }> = {
   combat:   { label: 'Combat',   icon: '⚔️', color: '#e87070', placeholder: '{w} corners {l} in a ravine and wins the duel.', hint: 'Use {w} for the winner and {l} for the loser. Fatal.', fatal: true },
@@ -17,6 +17,11 @@ const EVENT_TYPE_INFO: Record<CustomEventType, { label: string; icon: string; co
   alliance: { label: 'Alliance', icon: '🤝', color: '#70a0e8', placeholder: '{t1} and {t2} share a quiet meal and swear loyalty.', hint: 'Use {t1} and {t2} for the two allies. Non-fatal.', fatal: false },
   survival: { label: 'Survival', icon: '🌿', color: '#70c870', placeholder: '{t} discovers a hidden spring and refills supplies.', hint: 'Use {t} for the tribute. Non-fatal.', fatal: false },
   sponsor:  { label: 'Sponsor',  icon: '🎁', color: '#d4a017', placeholder: '{t} receives a mysterious silver parachute at dawn.', hint: 'Use {t} for the tribute. Non-fatal.', fatal: false },
+  feast:    { label: 'Feast',    icon: '🍞', color: '#e8a030', placeholder: 'The Gamemakers announce a feast — every tribute must decide whether to risk it.', hint: 'Announcement text, no placeholders needed. Shown on the Day 6 feast.', fatal: false },
+  trap:     { label: 'Trap',     icon: '🪤', color: '#c070e8', placeholder: '{w} rigs a deadfall trap — {l} walks straight into it.', hint: 'Use {w} for the trapper and {l} for the victim. Fatal.', fatal: true },
+  arena:    { label: 'Arena Event', icon: '🌋', color: '#e85a30', placeholder: 'Blood rain drowns the sector where {d} is hiding.', hint: 'Use {d} for the tribute who dies. Fatal Gamemaker event.', fatal: true },
+  night:    { label: 'Night',    icon: '🌙', color: '#7080e8', placeholder: '{t} watches the fallen tributes in the night sky.', hint: 'Use {t} for the tribute. Non-fatal.', fatal: false },
+  mission:  { label: 'Mission',  icon: '🎯', color: '#30c8a0', placeholder: 'Sponsor mission: {t} reaches the supply drop first.', hint: 'Use {t} for the tribute. Non-fatal sponsor mission.', fatal: false },
 };
 
 export default function SimulatorPage() {
@@ -122,7 +127,7 @@ export default function SimulatorPage() {
   const handleReset = () => { setPhase('select'); setSelectedGame(''); setResult(null); setActiveDay(0); setCustomTributes([]); };
   const toggleCustom = (id: string) => setCustomTributes(prev => prev.includes(id) ? prev.filter(t => t !== id) : prev.length < 24 ? [...prev, id] : prev);
 
-  const typeColors: Record<string,string> = { combat:'#e87070', survival:'#70c870', hazard:'#e8a030', alliance:'#70a0e8', sponsor:'#d4a017', cornucopia:'#e87070', feast:'#e8a030', trap:'#c070e8' };
+  const typeColors: Record<string,string> = { combat:'#e87070', survival:'#70c870', hazard:'#e8a030', alliance:'#70a0e8', sponsor:'#d4a017', cornucopia:'#e87070', feast:'#e8a030', trap:'#c070e8', night:'#7080e8', arena:'#e85a30', mission:'#30c8a0', injury:'#c8a030' };
 
   return (
     <>

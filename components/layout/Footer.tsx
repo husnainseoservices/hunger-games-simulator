@@ -3,6 +3,7 @@ import Link from 'next/link';
 const LINKS = {
   Simulate: [
   { href: '/simulator', label: 'Game Simulator' },
+  { href: '/last-cannon', label: 'Last Cannon Simulator' },
   { href: '/fight', label: '1v1 Fight Simulator' },
   { href: '/custom-tributes', label: 'Create a Tribute' },
   { href: '/simulation-lab', label: '10,000 Simulation Lab' },
