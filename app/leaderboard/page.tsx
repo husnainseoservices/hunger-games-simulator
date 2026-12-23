@@ -3,7 +3,7 @@ import LeaderboardContent from './LeaderboardContent';
 import PageIntro from '@/components/layout/PageIntro';
 
 export const metadata: Metadata = {
-  title: 'Tribute Leaderboard — Top Hunger Games Victors',
+  title: 'Live Tribute Leaderboard — Ranked by Victory Odds',
   description: 'The definitive Hunger Games tribute leaderboard. See the top-ranked tributes by victory odds and across all eight combat and survival stats.',
   alternates: { canonical: '/leaderboard' },
 };

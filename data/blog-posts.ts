@@ -8,7 +8,7 @@ export const blogPosts: BlogPost[] = [
     tags: ['katniss','district-12','survival','archery'],
     title: 'Katniss Everdeen: Complete Tribute Guide & Simulator Stats',
     excerpt: 'The Girl on Fire broke every rule in Panem. Here\'s a full breakdown of Katniss Everdeen\'s stats, strategy, and why she\'s the most dangerous tribute in the simulator.',
-    seo: { metaTitle: 'Katniss Everdeen Tribute Guide | Hunger Games Simulator', metaDescription: 'Complete Katniss Everdeen tribute guide: full stat breakdown, arena strategy, matchup analysis, and simulator tips for the Girl on Fire.', keywords: ['katniss everdeen stats','katniss tribute guide'] },
+    seo: { metaTitle: 'Katniss Everdeen Arena Strategy & Matchup Analysis', metaDescription: 'Complete Katniss Everdeen tribute guide: full stat breakdown, arena strategy, matchup analysis, and simulator tips for the Girl on Fire.', keywords: ['katniss everdeen stats','katniss tribute guide'] },
     content: `**The Girl on Fire: Why Katniss Defies Every Odds Model**
 
 Katniss Everdeen is the most complex tribute in Hunger Games history, and in our simulator she consistently outperforms her pre-Games odds. With a Weapon Skill of 98 — the highest in the game — and Survival at 97, she represents the rarest combination: a tribute who can both fight and live off the land.
@@ -248,7 +248,7 @@ Ask our regular users which scenario they run most, and the Quarter Quell wins b
     tags: ['odds','calculator','probability','strategy'],
     title: 'How to Use the Hunger Games Odds Calculator',
     excerpt: 'Master our odds calculator. Learn how victory probability is computed, what the dark horse indicator means, and how adjusting the tribute pool shifts odds dramatically.',
-    seo: { metaTitle: 'Hunger Games Odds Calculator Guide | Simulator', metaDescription: 'Complete guide to our Hunger Games victory odds calculator: how odds are computed, what moves them, and how to read dark horse signals.', keywords: ['hunger games odds calculator','tribute victory probability'] },
+    seo: { metaTitle: 'How Hunger Games Victory Odds Are Calculated | Simulator', metaDescription: 'Complete guide to our Hunger Games victory odds calculator: how odds are computed, what moves them, and how to read dark horse signals.', keywords: ['how victory odds are calculated','tribute victory probability explained'] },
     content: `**How Victory Odds Are Calculated**
 
 Our odds calculator uses a weighted stat formula to determine each tribute's base power score: Weapon Skill (20%) + Survival (20%) + Strength (15%) + Agility (15%) + Intelligence (15%) + Stealth (15%). Each tribute's score is then divided by the total pool score to produce a percentage.
@@ -296,7 +296,7 @@ Here is how experienced users combine the calculator with the rest of the site. 
     tags: ['rue','district-11','stealth','youngest','katniss-alliance'],
     title: 'Rue: District 11\'s Youngest Tribute & The Stealth Master',
     excerpt: 'At 12 years old with a 98 Stealth rating, Rue is the most deceptively dangerous tribute in our simulator. How does the youngest tribute survive longer than most Careers?',
-    seo: { metaTitle: 'Rue Tribute Profile | Hunger Games Simulator', metaDescription: 'Complete Rue profile from District 11: full stats, stealth strategy, alliance value, and simulation data for the arena\'s youngest threat.', keywords: ['rue tribute','rue hunger games','district 11'] },
+    seo: { metaTitle: 'How Rue Survived: Stealth Strategy Analysis', metaDescription: 'Complete Rue profile from District 11: full stats, stealth strategy, alliance value, and simulation data for the arena\'s youngest threat.', keywords: ['rue tribute','rue hunger games','district 11'] },
     content: `**The Youngest Tribute, The Highest Stealth**
 
 Rue of District 11 has the second-highest Stealth rating in our entire tribute roster at 98 — one point below Foxface's 99. Combined with Agility 97 (the highest in the field) and an Alliance Loyalty of 97, she represents a tribute type the Career pack simply cannot counter: one they can never find.
@@ -344,7 +344,7 @@ Rue's arc is the emotional hinge of the entire 74th Games: the moment Katniss co
     tags: ['finnick','district-4','victor','trident','youngest-victor'],
     title: 'Finnick Odair: The Youngest Victor & Our #2 Ranked Tribute',
     excerpt: 'Won the Games at 14. Charisma 99. Weapon Skill 97. Finnick Odair is one of the most statistically complete tributes ever to enter our simulator — here\'s why he\'s almost unbeatable.',
-    seo: { metaTitle: 'Finnick Odair Tribute Profile | Hunger Games Simulator', metaDescription: 'Complete Finnick Odair profile with full stats, trident combat analysis, alliance strategy, and simulation data for the youngest victor.', keywords: ['finnick odair stats','finnick tribute profile'] },
+    seo: { metaTitle: 'Finnick Odair: How the Youngest Victor Won', metaDescription: 'Complete Finnick Odair profile with full stats, trident combat analysis, alliance strategy, and simulation data for the youngest victor.', keywords: ['finnick odair stats','finnick tribute profile'] },
     content: `**The Most Gifted Tribute in History**
 
 Finnick Odair entered the Games at 14 and won. That single fact tells you everything about his stat profile — the youngest victor in Games history wasn't lucky. He was simply the most physically gifted, most charming, and most strategically brilliant tribute ever to come from District 4.
@@ -574,7 +574,7 @@ The most instructive test is the simplest: run ten fights between a Career and F
     tags: ['foxface','district-5','stealth','strategy','intelligence'],
     title: 'Foxface: The Stealth God Who Never Fought Anyone',
     excerpt: 'Stealth 99. Intelligence 98. Survival 95. Foxface has never won a direct combat encounter in our simulator — yet she consistently outlasts the majority of our 37-tribute field. How?',
-    seo: { metaTitle: 'Foxface Tribute Guide | Hunger Games Simulator', metaDescription: 'Complete Foxface guide: how the stealthiest tribute survives without fighting, evasion tactics, and simulator win patterns.', keywords: ['foxface hunger games','foxface stealth strategy'] },
+    seo: { metaTitle: 'Foxface: Winning Without Fighting — Stealth Analysis', metaDescription: 'Complete Foxface guide: how the stealthiest tribute survives without fighting, evasion tactics, and simulator win patterns.', keywords: ['foxface hunger games','foxface stealth strategy'] },
     content: `**The No-Combat Playbook**
 
 Foxface is the only tribute in our entire roster whose optimal strategy involves zero direct combat. Her Stealth 99 (the highest in the game), Intelligence 98 (second highest after Beetee), and Survival 95 create a tribute profile unlike anything else in the simulator.
@@ -632,7 +632,7 @@ The creator also settles the great debate: could anyone beat Foxface at her own 
     tags: ['districts','all-districts','panem','guide','rankings'],
     title: 'Complete Guide to All 13 Districts of Panem — Wealth, Loyalty & Victor History',
     excerpt: 'Every district ranked and analyzed. From District 1\'s 92/100 Wealth to District 12\'s 15/100. Victor counts, tribute stats, and Capitol loyalty scores for all 13 districts.',
-    seo: { metaTitle: 'All 13 Panem Districts Guide | Hunger Games Simulator', metaDescription: 'Complete guide to all districts of Panem: industry, wealth, Capitol loyalty, notable tributes, and simulator performance data.', keywords: ['panem districts','hunger games districts guide','all districts'] },
+    seo: { metaTitle: 'Panem Districts Explained: Industry, Wealth & Capitol Loyalty', metaDescription: 'Complete guide to all districts of Panem: industry, wealth, Capitol loyalty, notable tributes, and simulator performance data.', keywords: ['panem districts','hunger games districts guide','all districts'] },
     content: `**The Economics of Survival: Why Districts Are Not Equal**
 
 The thirteen districts of Panem are designed by the Capitol to be unequal. This isn't accidental — it's structural. The wealth disparity between District 1 (Wealth 92/100) and District 12 (15/100) produces exactly the tribute quality difference the Capitol wants: Districts 1, 2, and 4 produce trained killers; Districts 11 and 12 produce desperate survivors.
@@ -694,7 +694,7 @@ The final three are almost always a Career, a survivor, and a schemer — the di
     tags: ['haymitch','district-12','50th-games','intelligence','strategy'],
     title: 'Haymitch Abernathy: The Smartest Victor Ever & His 50th Games Masterclass',
     excerpt: 'Intelligence 97. The only tribute to weaponize the arena itself. How Haymitch won the 50th Games with brains over brawn — and what his stats teach us about simulator strategy.',
-    seo: { metaTitle: 'Haymitch Abernathy Tribute Guide | Hunger Games Simulator', metaDescription: 'Complete Haymitch Abernathy profile: full stats, how he won the 50th Games, mentor strategy, and simulator performance data.', keywords: ['haymitch abernathy stats','haymitch tribute guide','50th hunger games'] },
+    seo: { metaTitle: 'How Haymitch Won the 50th Games: Strategy Breakdown', metaDescription: 'Complete Haymitch Abernathy profile: full stats, how he won the 50th Games, mentor strategy, and simulator performance data.', keywords: ['haymitch abernathy stats','haymitch tribute guide','50th hunger games'] },
     content: `**The Victor Who Out-Thought the Gamemakers**
 
 Haymitch Abernathy is the only tribute in Games history who won by turning the arena itself into a weapon. In the 50th Games — the Second Quarter Quell, with twice the usual number of tributes — a 16-year-old from District 12 survived 48 competitors not with strength, but with the highest Intelligence score we assign to any tribute: 97.
@@ -730,7 +730,7 @@ To maximize Haymitch's odds: run a large field (more tributes = more combat attr
     tags: ['johanna','district-7','victor','axes','psychological-warfare'],
     title: 'Johanna Mason: District 7\u2019s Axe-Wielding Psychological Warrior',
     excerpt: 'She won by pretending to be weak, then unleashed brutal violence. Johanna Mason\u2019s combination of axe mastery, psychological warfare, and unbreakable will makes her one of the simulator\u2019s most dangerous victors.',
-    seo: { metaTitle: 'Johanna Mason Tribute Profile | Hunger Games Simulator', metaDescription: 'Complete Johanna Mason profile: full stats, axe combat, psychological warfare tactics, and simulator data for District 7\'s fiercest tribute.', keywords: ['johanna mason stats','johanna tribute profile','district 7'] },
+    seo: { metaTitle: 'Johanna Mason: The Weakling Act That Fooled the Capitol', metaDescription: 'Complete Johanna Mason profile: full stats, axe combat, psychological warfare tactics, and simulator data for District 7\'s fiercest tribute.', keywords: ['johanna mason stats','johanna tribute profile','district 7'] },
     content: `**The Victor Who Faked Weakness**
 
 Johanna Mason won her Games by doing something no Career tribute would dare: she pretended to be weak. For days she played the frightened, helpless girl — and the moment the field thinned, she revealed herself as one of the most vicious axe fighters in Games history. That deception is baked into her stats: Charisma 82 (she can perform), Stealth 88 (she can hide her nature), and Weapon Skill 93 with axes specifically.
@@ -874,7 +874,7 @@ Our 50th Games simulator edition recreates the Second Quarter Quell with an expa
     tags: ['maysilee-donner','district-12','50th-games','sunrise-on-the-reaping','tribute-guide'],
     title: 'Maysilee Donner: District 12\u2019s Forgotten Hero of the 50th Games',
     excerpt: 'Haymitch\u2019s closest ally in the Second Quarter Quell. Clever, brave, and deadly with a blowgun — Maysilee Donner finally gets the tribute guide she deserves, with full simulator stats.',
-    seo: { metaTitle: 'Maysilee Donner Tribute Guide | Hunger Games Simulator', metaDescription: 'Complete Maysilee Donner profile: full stats, blowgun strategy, her alliance with Haymitch, and simulator data for the 50th Games.', keywords: ['maysilee donner','maysilee donner tribute','district 12 50th games'] },
+    seo: { metaTitle: 'Maysilee Donner & Haymitch: The 50th Games Alliance', metaDescription: 'Complete Maysilee Donner profile: full stats, blowgun strategy, her alliance with Haymitch, and simulator data for the 50th Games.', keywords: ['maysilee donner','maysilee donner tribute','district 12 50th games'] },
     content: `**The Girl the Capitol Tried to Erase**
 
 Ask most fans to name the District 12 tributes of the 50th Hunger Games and they will say Haymitch Abernathy — and stop. But the second tribute from Twelve that year was Maysilee Donner, a merchant-class girl whose cleverness, courage, and loyalty made her one of the most compelling figures of the Second Quarter Quell. Sunrise on the Reaping restored her to the story. This guide restores her to the simulator.

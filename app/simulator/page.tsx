@@ -4,7 +4,7 @@ import SimulatorContent from './SimulatorContent';
 import PageIntro from '@/components/layout/PageIntro';
 
 export const metadata: Metadata = {
-  title: 'Hunger Games Simulator — Run a Full Game Simulation',
+  title: 'Play the Hunger Games Simulator Game — Full Season Online',
   description: 'Run a complete Hunger Games simulation. Pick your tributes and arena, then watch the Games unfold day by day from the Cornucopia bloodbath to the final victor.',
   alternates: { canonical: '/simulator' },
 };
