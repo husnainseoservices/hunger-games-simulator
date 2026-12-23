@@ -36,8 +36,9 @@ export default function Page() {
           { href: '/personality-quiz', label: '🧬 WHICH TRIBUTE ARE YOU?' },
           { href: '/leaderboard', label: '🏆 LEADERBOARD' },
         ]}
-      />
+      >
       <QuizContent />
+      </PageIntro>
     </>
   );
 }

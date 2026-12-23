@@ -35,8 +35,9 @@ export default function Page() {
           { href: '/tributes', label: '👤 ALL TRIBUTES' },
           { href: '/blog/all-districts-hunger-games-guide', label: '📖 DISTRICT GUIDE' },
         ]}
-      />
+      >
       <DistrictsContent />
+      </PageIntro>
     </>
   );
 }

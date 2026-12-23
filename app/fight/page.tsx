@@ -35,8 +35,9 @@ export default function Page() {
           { href: '/simulator', label: '⚔️ FULL SIMULATOR' },
           { href: '/tributes', label: '👤 ALL TRIBUTES' },
         ]}
-      />
+      >
       <FightContent />
+      </PageIntro>
     </>
   );
 }

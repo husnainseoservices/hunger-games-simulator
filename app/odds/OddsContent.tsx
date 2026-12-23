@@ -93,7 +93,7 @@ export default function OddsPage() {
           <Link href="/" style={{color:'#d4a017',textDecoration:'none'}}>Home</Link><span>/</span><span style={{color:'#a09880'}}>Odds Calculator</span>
         </nav>
         <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.4rem'}}>📊 LIVE CAPITOL BETTING ODDS</p>
-        <h1 style={{fontSize:'clamp(1.75rem,5vw,2.75rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:'0 0 0.4rem'}}>Victory Odds Calculator</h1>
+        <h2 style={{fontSize:'clamp(1.75rem,5vw,2.75rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:'0 0 0.4rem'}}>Victory Odds Calculator</h2>
         <p style={{color:'#a09880',margin:'0 0 1.5rem'}}>Select your tribute pool · Sort by any stat · Watch odds update in real-time</p>
 
         <div className="odds-layout">

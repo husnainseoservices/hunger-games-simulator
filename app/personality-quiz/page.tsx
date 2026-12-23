@@ -36,8 +36,9 @@ export default function Page() {
           { href: '/tributes', label: '👤 ALL TRIBUTES' },
           { href: '/simulator', label: '⚔️ RUN SIMULATOR' },
         ]}
-      />
+      >
       <PersonalityQuizContent />
+      </PageIntro>
     </>
   );
 }

@@ -16,7 +16,7 @@ export default function ArenaBuilderContent(){
  return <main className="arena-builder-page" style={{maxWidth:1300,margin:'0 auto',padding:'2rem 1rem 5rem'}}>
    <Link href="/" style={{color:'#d4a017',fontSize:'.7rem',textDecoration:'none'}}>HOME /</Link>
    <p style={{color:'#d4a017',fontFamily:'Oswald',letterSpacing:'.35em',fontSize:'.62rem',margin:'1rem 0 .4rem'}}>🏟️ SCENARIO DESIGNER</p>
-   <h1 style={{fontFamily:'Cinzel,serif',fontSize:'clamp(2rem,5vw,3.2rem)',margin:0}}>Custom Arena + Scenario Builder</h1>
+   <h2 style={{fontFamily:'Cinzel,serif',fontSize:'clamp(2rem,5vw,3.2rem)',margin:0}}>Custom Arena + Scenario Builder</h2>
    <p style={{color:'#a09880',maxWidth:760,lineHeight:1.7}}>Design the conditions before the Games begin. The advanced strategy engine uses your arena settings to influence survival, combat, alliances, and environmental pressure.</p>
    <section className="arena-grid" style={{display:'grid',gridTemplateColumns:'300px minmax(0,1fr)',gap:'1rem',marginTop:'1.5rem'}}>
     <aside style={{background:'#0d1009',border:'1px solid #1e2818',borderRadius:10,padding:'1rem'}}>

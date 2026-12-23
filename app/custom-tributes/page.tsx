@@ -36,8 +36,9 @@ export default function Page() {
           { href: '/simulator', label: '⚔️ GO TO SIMULATOR' },
           { href: '/fight', label: '👊 1V1 FIGHTS' },
         ]}
-      />
+      >
       <CustomTributesContent />
+      </PageIntro>
     </>
   );
 }

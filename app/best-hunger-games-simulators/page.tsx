@@ -73,7 +73,7 @@ const REVIEWS = [
 export default function Page() {
   return (
     <>
-      <PageIntro
+      <PageIntro ctaInHeader
         kicker="⚖️ HONEST COMPARISON"
         title="Best Hunger Games Simulators Compared (2026)"
         paragraphs={[
@@ -91,7 +91,7 @@ export default function Page() {
           { href: '/simulator', label: '⚔️ TRY OUR SIMULATOR' },
           { href: '/personality-quiz', label: '🧬 PERSONALITY QUIZ' },
         ]}
-      />
+      >
 
       {/* Comparison table */}
       <div style={{maxWidth:'1100px',margin:'0 auto',padding:'0 1rem 1rem'}}>
@@ -146,6 +146,7 @@ export default function Page() {
           </div>
         </div>
       </div>
+      </PageIntro>
     </>
   );
 }

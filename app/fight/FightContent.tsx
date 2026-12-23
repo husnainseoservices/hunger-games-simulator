@@ -82,7 +82,7 @@ export default function FightPage() {
             <Link href="/" style={{color:'#d4a017',textDecoration:'none'}}>Home</Link><span>/</span><span style={{color:'#a09880'}}>1v1 Fight</span>
           </nav>
           <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.4rem'}}>⚔️ TRIBUTE BATTLE ENGINE</p>
-          <h1 style={{fontSize:'clamp(1.75rem,5vw,2.75rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:'0 0 0.4rem'}}>1v1 Fight Simulator</h1>
+          <h2 style={{fontSize:'clamp(1.75rem,5vw,2.75rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:'0 0 0.4rem'}}>1v1 Fight Simulator</h2>
           <p style={{color:'#a09880',margin:0}}>Pick two tributes, choose battle type, let the stats decide</p>
         </div>
 

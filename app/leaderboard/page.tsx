@@ -35,8 +35,9 @@ export default function Page() {
           { href: '/tributes', label: '👤 ALL TRIBUTES' },
           { href: '/blog/tribute-power-rankings', label: '📖 FULL RANKINGS' },
         ]}
-      />
+      >
       <LeaderboardContent />
+      </PageIntro>
     </>
   );
 }

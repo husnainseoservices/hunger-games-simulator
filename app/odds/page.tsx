@@ -36,8 +36,9 @@ export default function Page() {
           { href: '/simulator', label: '⚔️ RUN THE GAMES' },
           { href: '/blog/odds-calculator-guide', label: '📖 ODDS GUIDE' },
         ]}
-      />
+      >
       <OddsContent />
+      </PageIntro>
     </>
   );
 }

@@ -58,8 +58,9 @@ export default function Page() {
           { href: '/simulator', label: '⚔️ RUN SIMULATOR' },
           { href: '/odds', label: '📊 VICTORY ODDS' },
         ]}
-      />
+      >
       <ArenaBuilderContent />
+      </PageIntro>
     </>
   );
 }

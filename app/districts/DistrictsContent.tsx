@@ -13,7 +13,7 @@ export default function DistrictsPage() {
             <Link href="/" style={{color:'#d4a017',textDecoration:'none'}}>Home</Link><span>/</span><span style={{color:'#a09880'}}>Districts</span>
           </nav>
           <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.4rem'}}>🏛️ THE 13 DISTRICTS OF PANEM</p>
-          <h1 style={{fontSize:'clamp(1.75rem,5vw,2.75rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:'0 0 0.4rem'}}>Districts of Panem</h1>
+          <h2 style={{fontSize:'clamp(1.75rem,5vw,2.75rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:'0 0 0.4rem'}}>Districts of Panem</h2>
           <p style={{color:'#a09880',margin:0}}>Wealth levels, industries, tribute counts, and historical win rates</p>
         </div>
 

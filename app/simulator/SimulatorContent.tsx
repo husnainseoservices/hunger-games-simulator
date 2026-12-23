@@ -135,7 +135,7 @@ export default function SimulatorPage() {
       <div style={{maxWidth:'1400px',margin:'0 auto',padding:'1.5rem 1rem'}}>
         <div style={{marginBottom:'1.75rem'}}>
           <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.4rem'}}>⚔️ SIMULATION ENGINE</p>
-          <h1 style={{fontSize:'clamp(1.6rem,5vw,3rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:'0 0 0.4rem'}}>Arena Simulator</h1>
+          <h2 style={{fontSize:'clamp(1.6rem,5vw,3rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:'0 0 0.4rem'}}>Arena Simulator</h2>
           <p style={{color:'#a09880',margin:0}}>Select a game edition, run the simulation, watch tributes fall</p>
         </div>
 
@@ -146,7 +146,7 @@ export default function SimulatorPage() {
                 <button key={game.id} onClick={() => setSelectedGame(game.id)} style={{background:selectedGame===game.id?'rgba(212,160,23,0.1)':'#0d1009',border:`1px solid ${selectedGame===game.id?'#d4a017':'#1e2818'}`,borderRadius:'8px',padding:'1.25rem',cursor:'pointer',textAlign:'left'}}>
                   <div style={{display:'flex',justifyContent:'space-between',marginBottom:'0.4rem'}}>
                     <span style={{fontSize:'1rem',fontFamily:'Cinzel, serif',fontWeight:700,color:selectedGame===game.id?'#d4a017':'#e8e0d0'}}>{game.name}</span>
-                    {game.specialRules && <span style={{fontSize:'0.55rem',color:'#e87070',fontFamily:'Oswald, sans-serif',background:'rgba(139,26,26,0.2)',border:'1px solid rgba(139,26,26,0.4)',padding:'0.1rem 0.4rem',borderRadius:'2px'}}>QUELL</span>}
+                    {game.specialRules?.includes('Quarter Quell') && <span style={{fontSize:'0.55rem',color:'#e87070',fontFamily:'Oswald, sans-serif',background:'rgba(139,26,26,0.2)',border:'1px solid rgba(139,26,26,0.4)',padding:'0.1rem 0.4rem',borderRadius:'2px'}}>QUELL</span>}
                   </div>
                   <p style={{fontSize:'0.72rem',color:'#a09880',marginBottom:'0.6rem'}}>📍 {game.arena}</p>
                   <div style={{height:'3px',background:'#1e2818',borderRadius:'2px',marginBottom:'0.4rem'}}>

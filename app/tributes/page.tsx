@@ -35,8 +35,9 @@ export default function Page() {
           { href: '/simulator', label: '⚔️ SIMULATE GAMES' },
           { href: '/blog/tribute-power-rankings', label: '📖 POWER RANKINGS' },
         ]}
-      />
+      >
       <TributesContent />
+      </PageIntro>
     </>
   );
 }

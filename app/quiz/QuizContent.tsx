@@ -133,7 +133,7 @@ export default function QuizPage() {
 
           <div style={{textAlign:'center',marginBottom:'2.5rem'}}>
             <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.75rem'}}>🧠 TEST YOUR KNOWLEDGE</p>
-            <h1 style={{fontSize:'clamp(2rem,5vw,3rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:'0 0 0.75rem'}}>Hunger Games Quiz</h1>
+            <h2 style={{fontSize:'clamp(2rem,5vw,3rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:'0 0 0.75rem'}}>Hunger Games Quiz</h2>
             <p style={{color:'#a09880',margin:0,fontSize:'1rem'}}>30 questions · 5 modes · Timed rounds · Instant explanations</p>
           </div>
 
@@ -191,7 +191,7 @@ export default function QuizPage() {
           <div style={{background:'linear-gradient(135deg,rgba(212,160,23,0.12),rgba(139,26,26,0.06))',border:'1px solid rgba(212,160,23,0.3)',borderRadius:'16px',padding:'2rem',textAlign:'center',marginBottom:'1.5rem'}}>
             <div style={{fontSize:'3rem',marginBottom:'0.75rem'}}>{victor.icon}</div>
             <p style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',color:'#d4a017',margin:'0 0 0.5rem'}}>YOUR RANKING</p>
-            <h1 style={{fontSize:'clamp(1.5rem,4vw,2.5rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,color:'#d4a017',margin:'0 0 0.5rem'}}>{victor.title}</h1>
+            <h2 style={{fontSize:'clamp(1.5rem,4vw,2.5rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,color:'#d4a017',margin:'0 0 0.5rem'}}>{victor.title}</h2>
             <p style={{color:'#a09880',margin:'0 0 1.25rem',fontSize:'0.9rem'}}>{victor.desc}</p>
             <div style={{fontSize:'3rem',fontFamily:'Cinzel, serif',fontWeight:900,color:'#d4a017',marginBottom:'0.25rem'}}>{score} pts</div>
             <div style={{color:'#5a5448',fontSize:'0.75rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>out of {maxScore} pts · {pct}%</div>

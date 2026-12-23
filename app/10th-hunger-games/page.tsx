@@ -21,7 +21,7 @@ const CAST_HIGHLIGHTS = [
 export default function Page() {
   return (
     <>
-      <PageIntro
+      <PageIntro ctaInHeader
         kicker="🐦 10TH HUNGER GAMES · BALLAD OF SONGBIRDS & SNAKES"
         title="10th Hunger Games Simulator — Play Free"
         paragraphs={[
@@ -49,7 +49,7 @@ export default function Page() {
           { href: '/simulator', label: '⚔️ FULL SIMULATOR' },
           { href: '/last-cannon', label: '💥 LAST CANNON 61ST' },
         ]}
-      />
+      >
 
       <section style={{ maxWidth: '900px', margin: '0 auto', padding: '0 1rem 3rem' }}>
         <h2 style={{ fontFamily: 'Cinzel, Georgia, serif', fontSize: 'clamp(1.2rem,3vw,1.6rem)', fontWeight: 900, margin: '1rem 0 1.25rem' }}>
@@ -74,6 +74,7 @@ export default function Page() {
           <Link href="/odds" style={{ color: '#d4a017' }}>live odds calculator</Link> before you run it.
         </p>
       </section>
+      </PageIntro>
     </>
   );
 }

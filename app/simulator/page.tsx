@@ -37,10 +37,11 @@ export default function Page() {
           { href: '/fight', label: '👊 1V1 FIGHTS' },
           { href: '/odds', label: '📊 VICTORY ODDS' },
         ]}
-      />
+      >
       <Suspense fallback={<div style={{maxWidth:'1400px',margin:'0 auto',padding:'3rem 1rem',textAlign:'center',color:'#5a5448'}}>Loading the arena…</div>}>
         <SimulatorContent />
       </Suspense>
+      </PageIntro>
     </>
   );
 }

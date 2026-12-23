@@ -39,12 +39,12 @@ export default function Page() {
         title="The 10,000 Simulation Lab"
         paragraphs={[
           'One simulation is a story. Ten thousand simulations are statistics. The Simulation Lab runs thousands of independent Games in seconds and aggregates the results: win rates, average placement, average survival days, eliminations, and top-three finishes for every tribute.',
-          'This is where our editorial analysis comes from. Every claim on our blog — that Districts 1, 2 and 4 win about 29% of simulations, that Foxface regularly outlasts most of the 37-tribute field, that the Cornucopia bloodbath averages about 5 deaths — was measured here across thousands of runs.',
+          'This is where our editorial analysis comes from. Every claim on our blog — that Districts 1, 2 and 4 win about 29% of simulations, that Foxface regularly outlasts most of the 60-tribute field, that the Cornucopia bloodbath averages about 5 deaths — was measured here across thousands of runs.',
           'Use the lab to answer questions the single-run simulator cannot: Which tribute has the highest win rate in a full field? Who survives longest on average? How does removing the Career pack shift the entire distribution?',
         ]}
         stepsTitle="How to Use the Lab"
         steps={[
-          { icon: '👥', title: 'Set Your Roster', text: 'Choose the full 37-tribute field or a custom pool to isolate the variables you care about.' },
+          { icon: '👥', title: 'Set Your Roster', text: 'Choose the full 60-tribute field or a custom pool to isolate the variables you care about.' },
           { icon: '🔢', title: 'Choose Run Count', text: 'Run hundreds or thousands of simulations. More runs mean more reliable statistics.' },
           { icon: '📊', title: 'Analyze Results', text: 'Review win rates, placements, survival days, and eliminations across every tribute.' },
           { icon: '📖', title: 'Read the Analysis', text: 'Our blog turns lab data into tribute guides, matchup breakdowns, and strategy articles.' },
@@ -58,8 +58,9 @@ export default function Page() {
           { href: '/simulator', label: '⚔️ SINGLE SIMULATOR' },
           { href: '/blog', label: '📖 READ ANALYSIS' },
         ]}
-      />
+      >
       <SimulationLabContent />
+      </PageIntro>
     </>
   );
 }
