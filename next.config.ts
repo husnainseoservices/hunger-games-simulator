@@ -8,6 +8,16 @@ const nextConfig: NextConfig = {
     formats: ['image/webp', 'image/avif'],
     unoptimized: true,
   },
+  async redirects() {
+    return [
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'www.hungergamessimulators.com' }],
+        destination: 'https://hungergamessimulators.com/:path*',
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

@@ -10,21 +10,21 @@ export const metadata: Metadata = {
     default: 'Hunger Games Simulator — Run the Games, Predict the Victor',
     template: '%s | Hunger Games Simulator',
   },
-  description: 'The most advanced Hunger Games simulator. Simulate the 74th Games, Quarter Quell, and custom arenas. Full tribute stats, 1v1 fights, odds calculator, and Hunger Games quiz.',
+  description: 'The most advanced Hunger Games simulator. Simulate the 61st Last Cannon Edition, 10th Games, 74th Games, Quarter Quell and custom arenas. 60 tribute stat sheets, 1v1 fights, odds calculator, and Hunger Games quiz.',
   keywords: ['hunger games simulator', 'katniss everdeen', 'hunger games quiz', 'tribute simulator', 'panem simulator', 'hunger games odds'],
   openGraph: {
   type: 'website',
   siteName: 'Hunger Games Simulator',
   title: 'Hunger Games Simulator — Run the Games, Predict the Victor',
   description:
-    'The most advanced Hunger Games simulator. Run the 74th Games, Quarter Quell, or custom arenas. Full tribute stats, 1v1 fights, live odds, and a 30-question quiz.',
+    'The most advanced Hunger Games simulator. Run the 61st Last Cannon Edition, 10th Games, 74th Games, Quarter Quell, or custom arenas. 60 tribute stat sheets, 1v1 fights, live odds, and a 30-question quiz.',
   images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'Hunger Games Simulator — run the Games, predict the victor' }],
 },
 twitter: {
   card: 'summary_large_image',
   title: 'Hunger Games Simulator — Run the Games, Predict the Victor',
   description:
-    'The most advanced Hunger Games simulator. Run the 74th Games, Quarter Quell, or custom arenas. Full tribute stats, 1v1 fights, live odds, and a 30-question quiz.',
+    'The most advanced Hunger Games simulator. Run the 61st Last Cannon Edition, 10th Games, 74th Games, Quarter Quell, or custom arenas. 60 tribute stat sheets, 1v1 fights, live odds, and a 30-question quiz.',
   images: ['/og-image.jpg'],
 },
 robots: { index: true, follow: true },

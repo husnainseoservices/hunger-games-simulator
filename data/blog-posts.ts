@@ -152,14 +152,14 @@ Load the 74th roster in the [simulator](/simulator) and try the historical setup
     tags: ['rankings','power','stats','all-tributes'],
     title: 'Complete Hunger Games Tribute Power Rankings 2025',
     excerpt: 'Every tribute ranked from #1 to #24 using our weighted stat algorithm. Finnick, Katniss, and Cato battle for the top — but who actually wins the most simulations?',
-    seo: { metaTitle: 'Hunger Games Tribute Power Rankings | Simulator', metaDescription: 'All 37 tributes ranked by combat power, survival ability, and simulation win rate — the definitive Hunger Games power rankings.', keywords: ['hunger games tribute rankings','strongest tribute','best tribute'] },
+    seo: { metaTitle: 'Hunger Games Tribute Power Rankings | Simulator', metaDescription: 'All 60 tributes ranked by combat power, survival ability, and simulation win rate — the definitive Hunger Games power rankings.', keywords: ['hunger games tribute rankings','strongest tribute','best tribute'] },
     content: `**Our Ranking Methodology**
 
 Power rankings in our simulator use a weighted composite score: Weapon Skill (20%) + Survival (20%) + Strength (15%) + Agility (15%) + Intelligence (15%) + Stealth (15%). This weights combat equally with survival, reflecting that winning the Games requires both.
 
 **How the Composite Is Built**
 
-The simulator scores all 37 tributes across eight stats: Strength, Agility, Survival, Intelligence, Charisma, Stealth, Weapon Skill and Alliance Loyalty. The power ranking composite draws on six of them, weighted toward what actually wins Games — Weapon Skill and Survival at 20% each, then Strength, Agility, Intelligence and Stealth at 15% apiece. Charisma and Alliance Loyalty are deliberately excluded. Not because they do not matter — Charisma wins sponsors and loyalty decides whether alliances hold — but because their value is situational. A sponsor gift matters enormously in some runs and not at all in others. The composite answers a narrower, cleaner question: fighting and surviving alone, how complete is this tribute\'s package? It is the best single number we have. Like all single numbers, it misses things, which is what the rest of this article is for.
+The simulator scores all 60 tributes across eight stats: Strength, Agility, Survival, Intelligence, Charisma, Stealth, Weapon Skill and Alliance Loyalty. The power ranking composite draws on six of them, weighted toward what actually wins Games — Weapon Skill and Survival at 20% each, then Strength, Agility, Intelligence and Stealth at 15% apiece. Charisma and Alliance Loyalty are deliberately excluded. Not because they do not matter — Charisma wins sponsors and loyalty decides whether alliances hold — but because their value is situational. A sponsor gift matters enormously in some runs and not at all in others. The composite answers a narrower, cleaner question: fighting and surviving alone, how complete is this tribute\'s package? It is the best single number we have. Like all single numbers, it misses things, which is what the rest of this article is for.
 
 **Top Tier (80+ composite): The Untouchables**
 
@@ -805,7 +805,7 @@ Most fan simulators are black boxes — you click a button and a winner appears.
 
 **The Eight Stats**
 
-Each of our 37 tributes is scored 0–100 on eight stats: strength, agility, survival, intelligence, charisma, stealth, weapon skill, and alliance loyalty. Scores are assigned by our editorial team from canonical evidence — book and film feats, stated training scores, arena performance, and established abilities. When canon is ambiguous, we score conservatively and document the reasoning in the tribute's guide article.
+Each of our 60 tributes is scored 0–100 on eight stats: strength, agility, survival, intelligence, charisma, stealth, weapon skill, and alliance loyalty. Scores are assigned by our editorial team from canonical evidence — book and film feats, stated training scores, arena performance, and established abilities. When canon is ambiguous, we score conservatively and document the reasoning in the tribute's guide article.
 
 **Event Resolution**
 
