@@ -27,6 +27,8 @@ const FEATURES = [
   { icon: '🧠', title: 'Hunger Games Quiz', desc: '30 questions across 5 modes — easy Training Ground to brutal Quarter Quell. Test your Panem knowledge.', href: '/quiz', cta: 'Take the Quiz' },
   { icon: '👤', title: 'Tribute Profiles', desc: 'Full stat sheets for all 60 tributes — strength, agility, survival, intelligence, stealth, charisma, weapon skill.', href: '/tributes', cta: 'View Tributes' },
   { icon: '🏛️', title: 'District Guide', desc: '13 districts with wealth levels, Capitol loyalty scores, industry breakdowns, and historical win rates.', href: '/districts', cta: 'Explore Districts' },
+  { icon: '🧬', title: 'Which Tribute Are You?', desc: 'Answer personality questions and get matched to the tribute you would be in the arena.', href: '/personality-quiz', cta: 'Find Your Tribute' },
+  { icon: '🏆', title: 'Leaderboard', desc: 'Top quiz scores and simulator records. See who rules Panem this week.', href: '/leaderboard', cta: 'View Leaderboard' },
 ];
 
 const BG_COLORS: Record<string,string> = { Career:'#d4a017', Victor:'#c070e8', Volunteer:'#70c870', Reaped:'#e87070' };
@@ -58,7 +60,7 @@ export default function HomePage() {
       `}</style>
 
       {/* HERO */}
-      <section style={{background:'radial-gradient(ellipse at 50% 0%, rgba(212,160,23,0.12) 0%, transparent 60%), #080a06',padding:'4rem 1.5rem 3rem',position:'relative',overflow:'hidden'}}>
+      <section style={{background:'radial-gradient(ellipse at 50% 0%, rgba(212,160,23,0.12) 0%, transparent 60%), #080a06',padding:'2.25rem 1.5rem 1.75rem',position:'relative',overflow:'hidden'}}>
         <div style={{position:'absolute',inset:0,backgroundImage:'linear-gradient(rgba(212,160,23,0.04) 1px, transparent 1px),linear-gradient(90deg, rgba(212,160,23,0.04) 1px, transparent 1px)',backgroundSize:'50px 50px',pointerEvents:'none'}}/>
         <div style={{maxWidth:'1200px',margin:'0 auto'}}>
           <div className="home-hero-grid">
@@ -67,11 +69,11 @@ export default function HomePage() {
                 <span style={{width:6,height:6,borderRadius:'50%',background:'#d4a017',display:'inline-block',animation:'pulse 2s infinite'}}/>
                 <span style={{fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.2em',color:'#d4a017'}}>LIVE SIMULATOR · PANEM ONLINE</span>
               </div>
-              <h1 style={{fontSize:'clamp(2.2rem,6vw,4rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,lineHeight:1.1,margin:'0 0 1.25rem'}}>
+              <h1 style={{fontSize:'clamp(2rem,5vw,3.2rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,lineHeight:1.1,margin:'0 0 1.25rem'}}>
                 <span style={{background:'linear-gradient(135deg,#d4a017,#f0c842,#d4a017)',WebkitBackgroundClip:'text',WebkitTextFillColor:'transparent',backgroundClip:'text'}}>Hunger Games</span>
                 <br/><span style={{color:'#e8e0d0'}}>Simulator</span>
               </h1>
-              <p style={{fontSize:'1.05rem',color:'#a09880',lineHeight:1.8,margin:'0 0 2rem',maxWidth:'480px'}}>
+              <p style={{fontSize:'1.05rem',color:'#a09880',lineHeight:1.7,margin:'0 0 1.25rem',maxWidth:'480px'}}>
                 The most advanced Hunger Games simulator. Run the new 61st Last Cannon Edition, the 74th Games, Quarter Quell, or custom arenas — now with sponsor missions, night events, arena events, traps and a Day 6 feast.
               </p>
               <div style={{display:'flex',gap:'0.875rem',flexWrap:'wrap'}}>
@@ -111,13 +113,37 @@ export default function HomePage() {
           </div>
 
           {/* Stats row */}
-          <div className="home-stats-grid" style={{marginTop:'2.5rem'}}>
+          <div className="home-stats-grid" style={{marginTop:'1.5rem'}}>
             {SITE_STATS.map(s => (
               <div key={s.label} style={{background:'rgba(13,16,9,0.6)',border:'1px solid rgba(212,160,23,0.12)',borderRadius:'8px',padding:'1rem',textAlign:'center'}}>
                 <div style={{fontSize:'1.5rem',marginBottom:'0.25rem'}}>{s.icon}</div>
                 <p style={{fontSize:'1.75rem',fontFamily:'Cinzel, serif',fontWeight:900,color:'#d4a017',margin:'0 0 0.1rem'}}>{s.value}</p>
                 <p style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#5a5448',margin:0}}>{s.label.toUpperCase()}</p>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FEATURES */}
+      <section style={{padding:'2rem 1.5rem 2.5rem',background:'#080a06'}}>
+        <div style={{maxWidth:'1200px',margin:'0 auto'}}>
+          <div style={{textAlign:'center',marginBottom:'1.25rem'}}>
+            <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.5rem'}}>🛠️ ALL TOOLS & SIMULATORS</p>
+            <h2 style={{fontSize:'clamp(1.5rem,4vw,2.25rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:0}}>Tools & Simulators</h2>
+          </div>
+          <div className="home-features-grid">
+            {FEATURES.map(f => (
+              <Link key={f.href} href={f.href} style={{textDecoration:'none'}}>
+                <div style={{background:'#0d1009',border:'1px solid #1e2818',borderRadius:'12px',padding:'1.1rem',height:'100%',cursor:'pointer',transition:'all 0.25s'}}
+                  onMouseEnter={e=>{(e.currentTarget as HTMLElement).style.borderColor='rgba(212,160,23,0.3)';(e.currentTarget as HTMLElement).style.background='#111609';}}
+                  onMouseLeave={e=>{(e.currentTarget as HTMLElement).style.borderColor='#1e2818';(e.currentTarget as HTMLElement).style.background='#0d1009';}}>
+                  <div style={{fontSize:'1.5rem',marginBottom:'0.5rem'}}>{f.icon}</div>
+                  <h3 style={{fontSize:'1rem',fontFamily:'Cinzel, serif',fontWeight:700,color:'#e8e0d0',margin:'0 0 0.5rem'}}>{f.title}</h3>
+                  <p style={{fontSize:'0.82rem',color:'#a09880',lineHeight:1.7,margin:'0 0 1rem'}}>{f.desc}</p>
+                  <span style={{fontSize:'0.7rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#d4a017'}}>{f.cta} →</span>
+                </div>
+              </Link>
             ))}
           </div>
         </div>
@@ -195,30 +221,6 @@ export default function HomePage() {
                 </Link>
               );
             })}
-          </div>
-        </div>
-      </section>
-
-      {/* FEATURES */}
-      <section style={{padding:'3rem 1.5rem',background:'#080a06'}}>
-        <div style={{maxWidth:'1200px',margin:'0 auto'}}>
-          <div style={{textAlign:'center',marginBottom:'2rem'}}>
-            <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.5rem'}}>🏛️ EVERYTHING YOU NEED</p>
-            <h2 style={{fontSize:'clamp(1.5rem,4vw,2.25rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:0}}>Simulator Features</h2>
-          </div>
-          <div className="home-features-grid">
-            {FEATURES.map(f => (
-              <Link key={f.href} href={f.href} style={{textDecoration:'none'}}>
-                <div style={{background:'#0d1009',border:'1px solid #1e2818',borderRadius:'12px',padding:'1.5rem',height:'100%',cursor:'pointer',transition:'all 0.25s'}}
-                  onMouseEnter={e=>{(e.currentTarget as HTMLElement).style.borderColor='rgba(212,160,23,0.3)';(e.currentTarget as HTMLElement).style.background='#111609';}}
-                  onMouseLeave={e=>{(e.currentTarget as HTMLElement).style.borderColor='#1e2818';(e.currentTarget as HTMLElement).style.background='#0d1009';}}>
-                  <div style={{fontSize:'2rem',marginBottom:'0.875rem'}}>{f.icon}</div>
-                  <h3 style={{fontSize:'1rem',fontFamily:'Cinzel, serif',fontWeight:700,color:'#e8e0d0',margin:'0 0 0.5rem'}}>{f.title}</h3>
-                  <p style={{fontSize:'0.82rem',color:'#a09880',lineHeight:1.7,margin:'0 0 1rem'}}>{f.desc}</p>
-                  <span style={{fontSize:'0.7rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#d4a017'}}>{f.cta} →</span>
-                </div>
-              </Link>
-            ))}
           </div>
         </div>
       </section>
