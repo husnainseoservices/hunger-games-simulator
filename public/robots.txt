@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://hungergamessimulators.com/sitemap.xml
