@@ -43,7 +43,7 @@ export default function PageIntro({ kicker, title, paragraphs, steps, stepsTitle
             <p style={{ marginBottom: '0.5rem' }}>{lead}</p>
           </div>
         )}
-        {ctaInHeader && cta && <CtaRow items={cta.map((c, i) => ({ ...c, primary: i === 0 }))} />}
+        {cta && <CtaRow items={cta.map((c, i) => ({ ...c, primary: i === 0 }))} />}
       </div>
       {children}
       <div style={{ maxWidth: '1100px', margin: '0 auto', padding: '1.5rem 1rem 2.5rem' }}>
@@ -69,7 +69,6 @@ export default function PageIntro({ kicker, title, paragraphs, steps, stepsTitle
           </div>
         )}
         {faqs && faqs.length > 0 && <Faq items={faqs} />}
-        {!ctaInHeader && cta && <CtaRow items={cta.map((c, i) => ({ ...c, primary: i === 0 }))} />}
       </div>
     </>
   );
