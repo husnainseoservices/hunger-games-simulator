@@ -22,7 +22,7 @@ export const colors = {
   greenLight: '#3d6428',
   textPrimary: '#e8e0d0',
   textSecondary: '#a09880',
-  textMuted: '#5a5448',
+  textMuted: '#8a8271',
 } as const;
 
 /** Category accent colors, shared by blog cards, tool pages and badges. */

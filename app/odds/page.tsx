@@ -1,17 +1,14 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import OddsContent from './OddsContent';
 import PageIntro from '@/components/layout/PageIntro';
 
-export const metadata: Metadata = {
-  title: 'Victory Odds Calculator — Hunger Games Tributes',
-  description: 'Live victory odds for every Hunger Games tribute. Build your tribute pool, sort by any stat, and see who the Capitol favors to win the Games.',
-  alternates: { canonical: '/odds' },
-};
+export const metadata: Metadata = pageMetadata("Victory Odds Calculator \u2014 Hunger Games Tributes", "Stat-based victory odds for every Hunger Games tribute. Build your tribute pool, sort by any stat, and see who the Capitol favors to win the Games.", "/odds");
 
 export default function Page() {
   return (
     <>
-      <PageIntro
+      <PageIntro path="/odds"
         kicker="📊 CAPITOL ODDS BUREAU"
         title="Victory Odds Calculator"
         paragraphs={[

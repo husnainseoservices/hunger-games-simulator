@@ -1,17 +1,14 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import FightContent from './FightContent';
 import PageIntro from '@/components/layout/PageIntro';
 
-export const metadata: Metadata = {
-  title: '1v1 Fight Simulator — Tribute vs Tribute',
-  description: 'Pit any two Hunger Games tributes head-to-head. Choose the combat type and see who wins based on strength, agility, weapon skill, and survival stats.',
-  alternates: { canonical: '/fight' },
-};
+export const metadata: Metadata = pageMetadata("1v1 Fight Simulator \u2014 Tribute vs Tribute", "Pit any two Hunger Games tributes head-to-head. Choose the combat type and see who wins based on strength, agility, weapon skill, and survival stats.", "/fight");
 
 export default function Page() {
   return (
     <>
-      <PageIntro
+      <PageIntro path="/fight"
         kicker="👊 1V1 FIGHT SIMULATOR"
         title="Tribute vs Tribute: Settle the Debate"
         paragraphs={[

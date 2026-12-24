@@ -6,10 +6,11 @@ const nextConfig: NextConfig = {
   compress: true,
   images: {
     formats: ['image/webp', 'image/avif'],
-    unoptimized: true,
+    unoptimized: false,
   },
   async redirects() {
     return [
+      { source: '/tributes/marvel-glimmer-d1', destination: '/tributes/gloss', permanent: true },
       {
         source: '/:path*',
         has: [{ type: 'host', value: 'www.hungergamessimulators.com' }],
@@ -26,6 +27,8 @@ const nextConfig: NextConfig = {
           { key: 'X-Content-Type-Options', value: 'nosniff' },
           { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
           { key: 'Referrer-Policy', value: 'origin-when-cross-origin' },
+          { key: 'Strict-Transport-Security', value: 'max-age=31536000; includeSubDomains' },
+          { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
         ],
       },
     ];

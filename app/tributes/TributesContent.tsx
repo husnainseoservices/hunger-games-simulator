@@ -25,10 +25,10 @@ export default function TributesPage() {
       <style>{`.tributes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;}`}</style>
       <div style={{maxWidth:'1400px',margin:'0 auto',padding:'1.5rem 1rem'}}>
         <div style={{marginBottom:'1.75rem'}}>
-          <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#5a5448',marginBottom:'0.75rem'}}>
+          <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#8a8271',marginBottom:'0.75rem'}}>
             <Link href="/" style={{color:'#d4a017',textDecoration:'none'}}>Home</Link><span>/</span><span style={{color:'#a09880'}}>Tributes</span>
           </nav>
-          <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.4rem'}}>👤 THE TRIBUTE ROSTER</p>
+          <p style={{color:'#d4a017',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.4rem'}}>👤 THE TRIBUTE ROSTER</p>
           <h2 style={{fontSize:'clamp(1.75rem,5vw,2.75rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:'0 0 0.4rem'}}>All Tributes</h2>
           <p style={{color:'#a09880',margin:0}}>{tributes.length} tributes from {districts.length} districts — full stats, weapons, strategies</p>
         </div>
@@ -49,7 +49,7 @@ export default function TributesPage() {
           </select>
         </div>
 
-        <p style={{fontSize:'0.68rem',color:'#5a5448',marginBottom:'1rem',fontFamily:'Oswald, sans-serif'}}>{filtered.length} results</p>
+        <p style={{fontSize:'0.68rem',color:'#8a8271',marginBottom:'1rem',fontFamily:'Oswald, sans-serif'}}>{filtered.length} results</p>
 
         <div className="tributes-grid">
           {filtered.map(t => {
@@ -61,34 +61,34 @@ export default function TributesPage() {
                     <TributeAvatar src={t.image} name={t.name} size={48} />
                     <div style={{flex:1,minWidth:0}}>
                       <h3 style={{fontSize:'0.95rem',fontFamily:'Cinzel, serif',fontWeight:700,color:'#e8e0d0',margin:0,whiteSpace:'nowrap',overflow:'hidden',textOverflow:'ellipsis'}}>{t.name}</h3>
-                      {t.nickname && <p style={{fontSize:'0.65rem',color:'#d4a017',margin:'0.1rem 0 0',whiteSpace:'nowrap',overflow:'hidden',textOverflow:'ellipsis'}}>"{t.nickname}"</p>}
+                      {t.nickname && <p style={{fontSize:'0.68rem',color:'#d4a017',margin:'0.1rem 0 0',whiteSpace:'nowrap',overflow:'hidden',textOverflow:'ellipsis'}}>"{t.nickname}"</p>}
                     </div>
                     <div style={{textAlign:'right',flexShrink:0}}>
                       <p style={{fontSize:'1.1rem',fontWeight:700,color:'#d4a017',margin:0}}>{overallScore}</p>
-                      <p style={{fontSize:'0.5rem',color:'#5a5448',margin:0}}>AVG STAT</p>
+                      <p style={{fontSize:'0.5rem',color:'#8a8271',margin:0}}>AVG STAT</p>
                     </div>
                   </div>
 
                   <div style={{display:'flex',gap:'0.4rem',marginBottom:'0.875rem',flexWrap:'wrap'}}>
-                    <span style={{fontSize:'0.58rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.08em',color:BG_COLORS[t.background]||'#a09880',background:`${BG_COLORS[t.background]||'#a09880'}18`,border:`1px solid ${BG_COLORS[t.background]||'#a09880'}44`,padding:'0.1rem 0.5rem',borderRadius:'2px'}}>{t.background}</span>
-                    <span style={{fontSize:'0.58rem',color:'#5a5448',background:'#111609',border:'1px solid #1e2818',padding:'0.1rem 0.5rem',borderRadius:'2px'}}>D{t.districtNumber}</span>
-                    <span style={{fontSize:'0.58rem',color:'#5a5448',background:'#111609',border:'1px solid #1e2818',padding:'0.1rem 0.5rem',borderRadius:'2px'}}>Age {t.age}</span>
-                    <span style={{fontSize:'0.58rem',color:'#5a5448',marginLeft:'auto',background:'rgba(212,160,23,0.1)',border:'1px solid rgba(212,160,23,0.2)',padding:'0.1rem 0.5rem',borderRadius:'2px'}}>T:{t.trainingScore}</span>
+                    <span style={{fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.08em',color:BG_COLORS[t.background]||'#a09880',background:`${BG_COLORS[t.background]||'#a09880'}18`,border:`1px solid ${BG_COLORS[t.background]||'#a09880'}44`,padding:'0.1rem 0.5rem',borderRadius:'2px'}}>{t.background}</span>
+                    <span style={{fontSize:'0.68rem',color:'#8a8271',background:'#111609',border:'1px solid #1e2818',padding:'0.1rem 0.5rem',borderRadius:'2px'}}>D{t.districtNumber}</span>
+                    <span style={{fontSize:'0.68rem',color:'#8a8271',background:'#111609',border:'1px solid #1e2818',padding:'0.1rem 0.5rem',borderRadius:'2px'}}>Age {t.age}</span>
+                    <span style={{fontSize:'0.68rem',color:'#8a8271',marginLeft:'auto',background:'rgba(212,160,23,0.1)',border:'1px solid rgba(212,160,23,0.2)',padding:'0.1rem 0.5rem',borderRadius:'2px'}}>T:{t.trainingScore}</span>
                   </div>
 
                   <div style={{display:'flex',flexDirection:'column',gap:'0.35rem'}}>
                     {([['STR',t.stats.strength,'#e87070'],['AGI',t.stats.agility,'#70c870'],['SUR',t.stats.survival,'#70a0e8'],['WPN',t.stats.weaponSkill,'#d4a017'],['STH',t.stats.stealth,'#c070e8']] as [string,number,string][]).map(([l,v,c]) => (
                       <div key={l} style={{display:'flex',alignItems:'center',gap:'0.5rem'}}>
-                        <span style={{fontSize:'0.55rem',color:'#5a5448',fontFamily:'Oswald, sans-serif',width:'28px',flexShrink:0}}>{l}</span>
+                        <span style={{fontSize:'0.68rem',color:'#8a8271',fontFamily:'Oswald, sans-serif',width:'28px',flexShrink:0}}>{l}</span>
                         <div style={{flex:1,height:'4px',background:'#1e2818',borderRadius:'2px',overflow:'hidden'}}>
                           <div style={{height:'100%',width:`${v}%`,background:c,borderRadius:'2px',transition:'width 0.4s ease'}}/>
                         </div>
-                        <span style={{fontSize:'0.65rem',color:c,fontWeight:700,width:'24px',textAlign:'right',flexShrink:0}}>{v}</span>
+                        <span style={{fontSize:'0.68rem',color:c,fontWeight:700,width:'24px',textAlign:'right',flexShrink:0}}>{v}</span>
                       </div>
                     ))}
                   </div>
 
-                  <p style={{fontSize:'0.68rem',color:'#5a5448',marginTop:'0.75rem',margin:'0.75rem 0 0'}}>🗡️ {t.weapon.split(',')[0]}</p>
+                  <p style={{fontSize:'0.68rem',color:'#8a8271',marginTop:'0.75rem',margin:'0.75rem 0 0'}}>🗡️ {t.weapon.split(',')[0]}</p>
                 </div>
               </Link>
             );

@@ -3,6 +3,7 @@ import { colors, fonts, radii, sx } from '@/lib/theme';
 import { CtaRow } from '@/components/ui/Buttons';
 import Faq, { type FaqItem } from '@/components/ui/Faq';
 import Card from '@/components/ui/Card';
+import { toolSchema, breadcrumbSchema } from '@/lib/seo';
 
 export type { FaqItem };
 export interface StepItem { icon: string; title: string; text: string }
@@ -20,16 +21,20 @@ interface PageIntroProps {
   children?: ReactNode;
   /** Landing pages: keep the play CTA in the header, above the fold. */
   ctaInHeader?: boolean;
+  /** Route path for WebApplication + Breadcrumb schema. */
+  path?: string;
 }
 
 /** Tool-page layout: compact header (kicker, H1, one lead paragraph), then the
  *  working tool, then the editorial block (remaining prose, how-to steps,
  *  FAQs, CTAs) so interactive pages carry indexable content without burying
  *  the tool below it. Composed from shared primitives — see `@/components/ui`. */
-export default function PageIntro({ kicker, title, paragraphs, steps, stepsTitle, faqs, cta, children, ctaInHeader }: PageIntroProps) {
+export default function PageIntro({ kicker, title, paragraphs, steps, stepsTitle, faqs, cta, children, ctaInHeader, path }: PageIntroProps) {
   const [lead, ...rest] = paragraphs;
   return (
     <>
+      {path && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(toolSchema(title, paragraphs[0] || title, path)) }} />}
+      {path && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', path: '/' }, { name: title, path }])) }} />}
       <div style={{ maxWidth: '900px', margin: '0 auto', padding: '2rem 1rem 0.5rem' }}>
         <p style={{ ...sx.kicker, margin: '0 0 0.75rem' }}>{kicker}</p>
         <h1 style={{ ...sx.h1, fontSize: 'clamp(1.6rem,4vw,2.4rem)', margin: '0 0 1rem' }}>{title}</h1>

@@ -100,3 +100,19 @@ img, svg, video { max-width: 100%; height: auto; }
   .hide-mobile { display: none !important; }
   .hide-desktop { display: flex !important; }
 }
+
+/* Audit fixes Dec 2026: contrast, a11y, mobile */
+:root { --text-muted: #8a8271; --font-heading: var(--font-cinzel), Georgia, serif; --font-ui: var(--font-oswald), sans-serif; --font-body: var(--font-source), sans-serif; }
+.site-main { padding-bottom: 0; }
+@media (max-width: 900px) { .site-main { padding-bottom: 5rem; } }
+.skip-link { position: absolute; left: -9999px; top: 0; background: #d4a017; color: #080a06; padding: 0.75rem 1rem; z-index: 100; font-weight: 700; }
+.skip-link:focus { left: 0; }
+:focus-visible { outline: 2px solid #d4a017; outline-offset: 2px; }
+input, select, textarea { font-size: 16px !important; }
+button, a { -webkit-tap-highlight-color: transparent; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+details[open ] > summary .faq-plus { transform: rotate(45deg); }
+.faq-plus { display: inline-block; transition: transform 0.2s; }
+button { min-height: 40px; }

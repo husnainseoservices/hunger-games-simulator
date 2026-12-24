@@ -48,6 +48,7 @@ export default function PersonalityQuizContent() {
     if (!result) return;
     const text = `I got ${result.name} on the Hunger Games Tribute Personality Quiz — which tribute are you? https://hungergamessimulators.com/personality-quiz`;
     try {
+      if (navigator.share) { await navigator.share({ title: 'Which Tribute Are You?', text }); return; }
       await navigator.clipboard.writeText(text);
       setCopied(true);
       setTimeout(() => setCopied(false), 2500);
@@ -70,7 +71,7 @@ export default function PersonalityQuizContent() {
     return (
       <div style={{maxWidth:'700px',margin:'0 auto',padding:'1.5rem 1rem 4rem'}}>
         <div style={{background:'linear-gradient(135deg, rgba(212,160,23,0.12), rgba(139,26,26,0.06))',border:'1px solid rgba(212,160,23,0.3)',borderRadius:'16px',padding:'2.5rem 2rem',textAlign:'center'}}>
-          <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.35em',margin:'0 0 1rem'}}>🧬 YOUR RESULT</p>
+          <p style={{color:'#d4a017',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.35em',margin:'0 0 1rem'}}>🧬 YOUR RESULT</p>
           <div style={{display:'flex',justifyContent:'center',marginBottom:'1.25rem'}}>
             <TributeAvatar src={result.image} name={result.name} size={96} fontSize="2.4rem" />
           </div>
@@ -82,7 +83,7 @@ export default function PersonalityQuizContent() {
             {topStats.map(([key, val]) => (
               <div key={key} style={{background:'#0d1009',border:'1px solid #1e2818',borderRadius:'8px',padding:'0.75rem 1.25rem',minWidth:'110px'}}>
                 <p style={{fontSize:'1.25rem',fontWeight:700,color:'#d4a017',margin:'0 0 0.15rem',fontFamily:'Cinzel, serif'}}>{val}</p>
-                <p style={{fontSize:'0.6rem',color:'#5a5448',margin:0,fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>{(STAT_LABELS[key] || key).toUpperCase()}</p>
+                <p style={{fontSize:'0.6rem',color:'#8a8271',margin:0,fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>{(STAT_LABELS[key] || key).toUpperCase()}</p>
               </div>
             ))}
           </div>
@@ -93,7 +94,7 @@ export default function PersonalityQuizContent() {
             <Link href={`/tributes/${result.id}`} style={{background:'transparent',color:'#d4a017',padding:'0.8rem 1.6rem',borderRadius:'6px',textDecoration:'none',fontFamily:'Oswald, sans-serif',letterSpacing:'0.12em',fontSize:'0.8rem',border:'1px solid rgba(212,160,23,0.35)',display:'inline-block'}}>👤 VIEW PROFILE</Link>
             <Link href="/simulator" style={{background:'transparent',color:'#a09880',padding:'0.8rem 1.6rem',borderRadius:'6px',textDecoration:'none',fontFamily:'Oswald, sans-serif',letterSpacing:'0.12em',fontSize:'0.8rem',border:'1px solid #1e2818',display:'inline-block'}}>⚔️ RUN SIMULATOR</Link>
           </div>
-          <button onClick={reset} style={{background:'transparent',border:'none',color:'#5a5448',marginTop:'1.5rem',cursor:'pointer',fontSize:'0.78rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',textDecoration:'underline'}}>↺ RETAKE QUIZ</button>
+          <button onClick={reset} style={{background:'transparent',border:'none',color:'#8a8271',marginTop:'1.5rem',cursor:'pointer',fontSize:'0.78rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',textDecoration:'underline'}}>↺ RETAKE QUIZ</button>
         </div>
       </div>
     );
@@ -105,7 +106,7 @@ export default function PersonalityQuizContent() {
       <div style={{marginBottom:'2rem'}}>
         <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',marginBottom:'0.5rem'}}>
           <span style={{fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.2em',color:'#d4a017'}}>QUESTION {current + 1} OF {total}</span>
-          <span style={{fontSize:'0.68rem',color:'#5a5448'}}>{Math.round(((current) / total) * 100)}%</span>
+          <span style={{fontSize:'0.68rem',color:'#8a8271'}}>{Math.round(((current) / total) * 100)}%</span>
         </div>
         <div style={{height:'6px',background:'#1e2818',borderRadius:'3px',overflow:'hidden'}}>
           <div style={{height:'100%',width:`${(current / total) * 100}%`,background:'linear-gradient(90deg,#d4a017,#f0c842)',borderRadius:'3px',transition:'width 0.4s'}}/>
@@ -114,7 +115,7 @@ export default function PersonalityQuizContent() {
 
       {/* Question card */}
       <div key={q.id} style={{background:'#0d1009',border:'1px solid rgba(212,160,23,0.2)',borderRadius:'14px',padding:'2rem'}}>
-        <p style={{fontSize:'0.75rem',color:'#5a5448',fontStyle:'italic',margin:'0 0 0.75rem',lineHeight:1.6}}>{q.scenario}</p>
+        <p style={{fontSize:'0.75rem',color:'#8a8271',fontStyle:'italic',margin:'0 0 0.75rem',lineHeight:1.6}}>{q.scenario}</p>
         <h2 style={{fontSize:'clamp(1.25rem,3.5vw,1.7rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,color:'#e8e0d0',margin:'0 0 1.75rem',lineHeight:1.35}}>{q.question}</h2>
         <div style={{display:'flex',flexDirection:'column',gap:'0.75rem'}}>
           {q.options.map((opt, i) => (

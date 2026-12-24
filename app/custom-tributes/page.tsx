@@ -1,17 +1,14 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import CustomTributesContent from './CustomTributesContent';
 import PageIntro from '@/components/layout/PageIntro';
 
-export const metadata: Metadata = {
-  title: 'Create Custom Tributes — Hunger Games Simulator',
-  description: 'Create your own Hunger Games tributes with custom names, districts, portraits, and stats. Then run them in the simulator or 1v1 fights against canon tributes.',
-  alternates: { canonical: '/custom-tributes' },
-};
+export const metadata: Metadata = pageMetadata("Create Custom Tributes", "Create your own Hunger Games tributes with custom names, districts, portraits, and stats. Then run them in the simulator or 1v1 fights against canon tributes.", "/custom-tributes");
 
 export default function Page() {
   return (
     <>
-      <PageIntro
+      <PageIntro path="/custom-tributes"
         kicker="✨ TRIBUTE CREATOR"
         title="Create Your Own Tributes"
         paragraphs={[

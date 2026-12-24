@@ -33,9 +33,9 @@ export const tributes: Tribute[] = [
   // DISTRICT 1
   {
     id: 'cato', name: 'Cato', nickname: 'The Career Beast',
-    age: 18, gender: 'male', district: 'District 1', districtNumber: 1,
+    age: 18, gender: 'male', district: 'District 2', districtNumber: 2,
     image: '/images/tributes/cato.jpg', background: 'Career',
-    bio: 'The most physically imposing Career tribute of the 74th Games. Trained since childhood in luxury, Cato is a killing machine with rage that even his allies feared.',
+    bio: 'The most physically imposing Career tribute of the 74th Games. Trained since childhood in District 2 Peacekeeper academies, Cato is a killing machine with rage that even his allies feared.',
     stats: { strength: 98, agility: 82, survival: 85, intelligence: 68, charisma: 55, stealth: 58, weaponSkill: 94, allianceLoyalty: 52 },
     weapon: 'Sword', strategy: 'Brute force, Career alliance dominance',
     trainingScore: 10, catchphrase: "I want to see you suffer.", wins: 0, losses: 0,
@@ -311,7 +311,7 @@ export const tributes: Tribute[] = [
 
   // ===== ADDITIONAL ARENA TRIBUTES =====
   {
-    id: 'marvel-glimmer-d1', name: 'Gloss', nickname: 'The Golden Twin',
+    id: 'gloss', name: 'Gloss', nickname: 'The Golden Twin',
     age: 24, gender: 'male', district: 'District 1', districtNumber: 1,
     image: '/images/tributes/gloss.jpg', background: 'Victor',
     bio: 'Cashmere\'s brother and a victor in his own right. Gloss is a polished, deadly Career who won young and trained for the Quarter Quell with cold precision.',

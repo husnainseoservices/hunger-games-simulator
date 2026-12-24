@@ -1,11 +1,8 @@
 import Link from 'next/link';
+import { pageMetadata } from '@/lib/seo';
 import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
-  title: 'Terms & Disclaimer — Hunger Games Simulator',
-  description: 'Terms of use and fan-project disclaimer for Hunger Games Simulator, including simulation results, intellectual property, and acceptable use.',
-  alternates: { canonical: '/terms' },
-};
+export const metadata: Metadata = pageMetadata("Terms & Disclaimer", "Terms of use and fan-project disclaimer for Hunger Games Simulator, including simulation results, intellectual property, and acceptable use.", "/terms");
 
 const h2: React.CSSProperties = { fontFamily: 'Cinzel, serif', color: '#e8e0d0', fontSize: '1.1rem', margin: '1.75rem 0 0.75rem' };
 const p: React.CSSProperties = { marginBottom: '1.1rem' };
@@ -13,7 +10,7 @@ const p: React.CSSProperties = { marginBottom: '1.1rem' };
 export default function TermsPage() {
   return (
     <div style={{maxWidth:'800px',margin:'0 auto',padding:'2rem 1rem'}}>
-      <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#5a5448',marginBottom:'1.25rem'}}>
+      <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#8a8271',marginBottom:'1.25rem'}}>
         <Link href="/" style={{color:'#d4a017',textDecoration:'none'}}>Home</Link><span>/</span><span style={{color:'#a09880'}}>Terms & Disclaimer</span>
       </nav>
       <h1 style={{fontFamily:'Cinzel, Georgia, serif',fontWeight:900,fontSize:'clamp(1.75rem,4vw,2.5rem)',margin:'0 0 1.5rem'}}>Terms of Use & Disclaimer</h1>

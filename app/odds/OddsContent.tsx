@@ -89,12 +89,12 @@ export default function OddsPage() {
       `}</style>
       <div style={{maxWidth:'1300px',margin:'0 auto',padding:'1.5rem 1rem'}}>
         {/* Header */}
-        <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#5a5448',marginBottom:'0.75rem'}}>
+        <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#8a8271',marginBottom:'0.75rem'}}>
           <Link href="/" style={{color:'#d4a017',textDecoration:'none'}}>Home</Link><span>/</span><span style={{color:'#a09880'}}>Odds Calculator</span>
         </nav>
-        <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.4rem'}}>📊 LIVE CAPITOL BETTING ODDS</p>
+        <p style={{color:'#d4a017',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.4rem'}}>📊 CAPITOL BETTING ODDS</p>
         <h2 style={{fontSize:'clamp(1.75rem,5vw,2.75rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:'0 0 0.4rem'}}>Victory Odds Calculator</h2>
-        <p style={{color:'#a09880',margin:'0 0 1.5rem'}}>Select your tribute pool · Sort by any stat · Watch odds update in real-time</p>
+        <p style={{color:'#a09880',margin:'0 0 1.5rem'}}>Select your tribute pool · Sort by any stat · Odds recalculate as you change the pool</p>
 
         <div className="odds-layout">
           <div>
@@ -104,20 +104,20 @@ export default function OddsPage() {
                 Pool: <strong style={{color:'#d4a017'}}>{pool.length}</strong> tributes · All odds sum to <strong style={{color:'#d4a017'}}>100%</strong>
               </span>
               <div style={{display:'flex',gap:'0.4rem',flexWrap:'wrap'}}>
-                <button onClick={selectAll} style={{background:'#0d1009',border:'1px solid #1e2818',color:'#a09880',padding:'0.25rem 0.6rem',borderRadius:'3px',cursor:'pointer',fontSize:'0.65rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.05em'}}>ALL</button>
-                <button onClick={selectCareers} style={{background:'rgba(212,160,23,0.08)',border:'1px solid rgba(212,160,23,0.3)',color:'#d4a017',padding:'0.25rem 0.6rem',borderRadius:'3px',cursor:'pointer',fontSize:'0.65rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.05em'}}>CAREERS ONLY</button>
+                <button onClick={selectAll} style={{background:'#0d1009',border:'1px solid #1e2818',color:'#a09880',padding:'0.25rem 0.6rem',borderRadius:'3px',cursor:'pointer',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.05em'}}>ALL</button>
+                <button onClick={selectCareers} style={{background:'rgba(212,160,23,0.08)',border:'1px solid rgba(212,160,23,0.3)',color:'#d4a017',padding:'0.25rem 0.6rem',borderRadius:'3px',cursor:'pointer',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.05em'}}>CAREERS ONLY</button>
                 {[1,2,4,12].map(n => (
-                  <button key={n} onClick={()=>selectDistrict(n)} style={{background:'#0d1009',border:'1px solid #1e2818',color:'#a09880',padding:'0.25rem 0.6rem',borderRadius:'3px',cursor:'pointer',fontSize:'0.65rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.05em'}}>D{n}</button>
+                  <button key={n} onClick={()=>selectDistrict(n)} style={{background:'#0d1009',border:'1px solid #1e2818',color:'#a09880',padding:'0.25rem 0.6rem',borderRadius:'3px',cursor:'pointer',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.05em'}}>D{n}</button>
                 ))}
               </div>
             </div>
 
             {/* Tribute selector */}
             <div style={{background:'#0d1009',border:'1px solid #1e2818',borderRadius:'10px',padding:'1rem',marginBottom:'1.25rem'}}>
-              <h3 style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.2em',color:'#5a5448',marginBottom:'0.875rem'}}>SELECT TRIBUTES IN POOL</h3>
+              <h3 style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.2em',color:'#8a8271',marginBottom:'0.875rem'}}>SELECT TRIBUTES IN POOL</h3>
               <div style={{display:'flex',flexWrap:'wrap',gap:'0.35rem'}}>
                 {allTributes.map(t => (
-                  <button key={t.id} onClick={()=>toggle(t.id)} style={{background:selected.includes(t.id)?`${BG_COLORS[t.background]||'#5a5448'}15`:'transparent',border:`1px solid ${selected.includes(t.id)?BG_COLORS[t.background]||'rgba(212,160,23,0.5)':'#1e2818'}`,color:selected.includes(t.id)?BG_COLORS[t.background]||'#d4a017':'#5a5448',padding:'0.25rem 0.5rem',borderRadius:'3px',cursor:'pointer',fontSize:'0.65rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.05em',whiteSpace:'nowrap',transition:'all 0.15s',outline:'none'}}>
+                  <button key={t.id} onClick={()=>toggle(t.id)} style={{background:selected.includes(t.id)?`${BG_COLORS[t.background]||'#8a8271'}15`:'transparent',border:`1px solid ${selected.includes(t.id)?BG_COLORS[t.background]||'rgba(212,160,23,0.5)':'#1e2818'}`,color:selected.includes(t.id)?BG_COLORS[t.background]||'#d4a017':'#8a8271',padding:'0.25rem 0.5rem',borderRadius:'3px',cursor:'pointer',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.05em',whiteSpace:'nowrap',transition:'all 0.15s',outline:'none'}}>
                     D{t.districtNumber} {t.name.split(' ')[0]}
                   </button>
                 ))}
@@ -127,7 +127,7 @@ export default function OddsPage() {
             {/* Podium */}
             {top3.length >= 3 && (
               <div style={{marginBottom:'1.25rem'}}>
-                <h3 style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.2em',color:'#5a5448',marginBottom:'0.875rem'}}>TOP FAVORITES</h3>
+                <h3 style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.2em',color:'#8a8271',marginBottom:'0.875rem'}}>TOP FAVORITES</h3>
                 <div className="odds-podium">
                   {[top3[1],top3[0],top3[2]].map((d,i) => {
                     if (!d) return <div key={i}/>;
@@ -140,7 +140,7 @@ export default function OddsPage() {
                           <div style={{fontSize:'1.2rem',marginBottom:'0.3rem'}}>{medals[i]}</div>
                           <div style={{margin:'0 auto 0.4rem',display:'flex',justifyContent:'center'}}><TributeAvatar src={d.tribute.image} name={d.tribute.name} size={36} fontSize="0.9rem" /></div>
                           <p style={{fontSize:'0.8rem',fontFamily:'Cinzel, serif',fontWeight:700,color:rank===1?'#d4a017':'#e8e0d0',margin:'0 0 0.1rem'}}>{d.tribute.name.split(' ')[0]}</p>
-                          <p style={{fontSize:'0.6rem',color:'#5a5448',margin:'0 0 0.3rem'}}>D{d.tribute.districtNumber}</p>
+                          <p style={{fontSize:'0.6rem',color:'#8a8271',margin:'0 0 0.3rem'}}>D{d.tribute.districtNumber}</p>
                           <p style={{fontSize:'1.1rem',fontWeight:700,color:'#d4a017',margin:0,fontFamily:'Cinzel, serif'}}>{d.odds}%</p>
                         </div>
                       </Link>
@@ -166,7 +166,7 @@ export default function OddsPage() {
             {/* Sort tabs */}
             <div style={{display:'flex',gap:'0.35rem',marginBottom:'0.875rem',flexWrap:'wrap'}}>
               {SORT_OPTIONS.map(s => (
-                <button key={s.key} onClick={()=>setSortBy(s.key)} style={{background:sortBy===s.key?`rgba(212,160,23,0.1)`:'#0d1009',border:`1px solid ${sortBy===s.key?'rgba(212,160,23,0.5)':'#1e2818'}`,color:sortBy===s.key?'#d4a017':'#5a5448',padding:'0.3rem 0.6rem',borderRadius:'3px',cursor:'pointer',fontFamily:'Oswald, sans-serif',letterSpacing:'0.05em',fontSize:'0.68rem',outline:'none',whiteSpace:'nowrap'}}>
+                <button key={s.key} onClick={()=>setSortBy(s.key)} style={{background:sortBy===s.key?`rgba(212,160,23,0.1)`:'#0d1009',border:`1px solid ${sortBy===s.key?'rgba(212,160,23,0.5)':'#1e2818'}`,color:sortBy===s.key?'#d4a017':'#8a8271',padding:'0.3rem 0.6rem',borderRadius:'3px',cursor:'pointer',fontFamily:'Oswald, sans-serif',letterSpacing:'0.05em',fontSize:'0.68rem',outline:'none',whiteSpace:'nowrap'}}>
                   {s.icon} {s.label}
                 </button>
               ))}
@@ -175,23 +175,23 @@ export default function OddsPage() {
             {/* Odds Table */}
             <div style={{background:'#0d1009',border:'1px solid #1e2818',borderRadius:'10px',overflow:'hidden'}}>
               <div className="odds-row" style={{borderBottom:'1px solid #1e2818'}}>
-                <span style={{fontSize:'0.55rem',color:'#5a5448',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>#</span>
-                <span style={{fontSize:'0.55rem',color:'#5a5448',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>TRIBUTE</span>
-                <span style={{fontSize:'0.55rem',color:'#5a5448',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>ODDS</span>
-                <span className="odds-col-hide" style={{fontSize:'0.55rem',color:'#5a5448',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>W.SKILL</span>
-                <span className="odds-col-hide" style={{fontSize:'0.55rem',color:'#5a5448',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>SURVIVAL</span>
-                <span style={{fontSize:'0.55rem',color:'#5a5448',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>DIST.</span>
+                <span style={{fontSize:'0.68rem',color:'#8a8271',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>#</span>
+                <span style={{fontSize:'0.68rem',color:'#8a8271',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>TRIBUTE</span>
+                <span style={{fontSize:'0.68rem',color:'#8a8271',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>ODDS</span>
+                <span className="odds-col-hide" style={{fontSize:'0.68rem',color:'#8a8271',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>W.SKILL</span>
+                <span className="odds-col-hide" style={{fontSize:'0.68rem',color:'#8a8271',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>SURVIVAL</span>
+                <span style={{fontSize:'0.68rem',color:'#8a8271',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>DIST.</span>
               </div>
               {filtered.slice(0,30).map(({tribute:t, odds:o}, i) => (
                 <Link key={t.id} href={`/tributes/${t.id}`} className="odds-row" style={{textDecoration:'none',borderBottom:'1px solid rgba(255,255,255,0.02)',transition:'background 0.15s'}}
                   onMouseEnter={e=>(e.currentTarget as HTMLElement).style.background='rgba(255,255,255,0.02)'}
                   onMouseLeave={e=>(e.currentTarget as HTMLElement).style.background='transparent'}>
-                  <span style={{fontSize:'0.7rem',color:'#5a5448',fontFamily:'Cinzel, serif'}}>#{i+1}</span>
+                  <span style={{fontSize:'0.7rem',color:'#8a8271',fontFamily:'Cinzel, serif'}}>#{i+1}</span>
                   <div style={{minWidth:0}}>
                     <p style={{fontSize:'0.85rem',fontFamily:'Cinzel, serif',fontWeight:700,color:'#e8e0d0',margin:'0 0 0.1rem',whiteSpace:'nowrap',overflow:'hidden',textOverflow:'ellipsis'}}>{t.name}</p>
                     <div style={{display:'flex',gap:'0.3rem'}}>
-                      <span style={{fontSize:'0.52rem',color:BG_COLORS[t.background]||'#a09880'}}>{t.background}</span>
-                      <span style={{fontSize:'0.52rem',color:'#5a5448'}}>Age {t.age}</span>
+                      <span style={{fontSize:'0.68rem',color:BG_COLORS[t.background]||'#a09880'}}>{t.background}</span>
+                      <span style={{fontSize:'0.68rem',color:'#8a8271'}}>Age {t.age}</span>
                     </div>
                   </div>
                   <div style={{minWidth:0}}>
@@ -202,23 +202,23 @@ export default function OddsPage() {
                   </div>
                   <span className="odds-col-hide" style={{fontSize:'0.82rem',color:STAT_COLORS.weaponSkill,fontWeight:700,fontFamily:'Cinzel, serif'}}>{t.stats.weaponSkill}</span>
                   <span className="odds-col-hide" style={{fontSize:'0.82rem',color:STAT_COLORS.survival,fontWeight:700,fontFamily:'Cinzel, serif'}}>{t.stats.survival}</span>
-                  <span style={{fontSize:'0.75rem',color:'#5a5448'}}>D{t.districtNumber}</span>
+                  <span style={{fontSize:'0.75rem',color:'#8a8271'}}>D{t.districtNumber}</span>
                 </Link>
               ))}
             </div>
-            <p style={{fontSize:'0.65rem',color:'#5a5448',margin:'0.5rem 0 0',textAlign:'right'}}>Showing {Math.min(filtered.length,30)} of {filtered.length} tributes</p>
+            <p style={{fontSize:'0.68rem',color:'#8a8271',margin:'0.5rem 0 0',textAlign:'right'}}>Showing {Math.min(filtered.length,30)} of {filtered.length} tributes</p>
           </div>
 
           {/* Sidebar */}
           <aside className="odds-sidebar">
             {leader && (
               <div style={{background:'linear-gradient(135deg,rgba(212,160,23,0.1),rgba(139,26,26,0.05))',border:'1px solid rgba(212,160,23,0.3)',borderRadius:'10px',padding:'1.25rem',marginBottom:'1rem',textAlign:'center'}}>
-                <p style={{fontSize:'0.58rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.2em',color:'#d4a017',margin:'0 0 0.6rem'}}>CAPITOL FAVOURITE</p>
+                <p style={{fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.2em',color:'#d4a017',margin:'0 0 0.6rem'}}>CAPITOL FAVOURITE</p>
                 <div style={{margin:'0 auto 0.6rem',display:'flex',justifyContent:'center'}}><TributeAvatar src={leader.tribute.image} name={leader.tribute.name} size={56} fontSize="1.4rem" /></div>
                 <h3 style={{fontSize:'1.1rem',fontFamily:'Cinzel, serif',fontWeight:900,color:'#d4a017',margin:'0 0 0.2rem'}}>{leader.tribute.name}</h3>
-                <p style={{fontSize:'0.68rem',color:'#5a5448',margin:'0 0 0.75rem'}}>D{leader.tribute.districtNumber} · {leader.tribute.background}</p>
+                <p style={{fontSize:'0.68rem',color:'#8a8271',margin:'0 0 0.75rem'}}>D{leader.tribute.districtNumber} · {leader.tribute.background}</p>
                 <div style={{fontSize:'2rem',fontFamily:'Cinzel, serif',fontWeight:900,color:'#d4a017',margin:'0 0 0.2rem'}}>{leader.odds}%</div>
-                <p style={{fontSize:'0.6rem',color:'#5a5448',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',margin:0}}>VICTORY PROBABILITY</p>
+                <p style={{fontSize:'0.6rem',color:'#8a8271',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',margin:0}}>VICTORY PROBABILITY</p>
                 <Link href={`/tributes/${leader.tribute.id}`} style={{display:'block',marginTop:'0.875rem',background:'linear-gradient(135deg,#d4a017,#b8860b)',color:'#080a06',padding:'0.5rem',borderRadius:'4px',textDecoration:'none',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',fontSize:'0.72rem',fontWeight:700}}>
                   VIEW PROFILE →
                 </Link>
@@ -227,16 +227,16 @@ export default function OddsPage() {
 
             {darkHorse && (
               <div style={{background:'rgba(112,200,112,0.05)',border:'1px solid rgba(112,200,112,0.2)',borderRadius:'10px',padding:'1.1rem',marginBottom:'1rem'}}>
-                <p style={{fontSize:'0.58rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.2em',color:'#70c870',margin:'0 0 0.6rem'}}>🌿 DARK HORSE</p>
+                <p style={{fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.2em',color:'#70c870',margin:'0 0 0.6rem'}}>🌿 DARK HORSE</p>
                 <h3 style={{fontSize:'0.95rem',fontFamily:'Cinzel, serif',fontWeight:700,color:'#e8e0d0',margin:'0 0 0.2rem'}}>{darkHorse.tribute.name}</h3>
-                <p style={{fontSize:'0.68rem',color:'#5a5448',margin:'0 0 0.5rem'}}>D{darkHorse.tribute.districtNumber} · Underdog pick</p>
+                <p style={{fontSize:'0.68rem',color:'#8a8271',margin:'0 0 0.5rem'}}>D{darkHorse.tribute.districtNumber} · Underdog pick</p>
                 <div style={{fontSize:'1.5rem',fontFamily:'Cinzel, serif',fontWeight:900,color:'#70c870'}}>{darkHorse.odds}%</div>
               </div>
             )}
 
             {/* Stat key */}
             <div style={{background:'#0d1009',border:'1px solid #1e2818',borderRadius:'10px',padding:'1.1rem'}}>
-              <p style={{fontSize:'0.58rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.2em',color:'#5a5448',margin:'0 0 0.875rem'}}>ODDS FORMULA</p>
+              <p style={{fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.2em',color:'#8a8271',margin:'0 0 0.875rem'}}>ODDS FORMULA</p>
               <p style={{fontSize:'0.75rem',color:'#a09880',lineHeight:1.7,marginBottom:'0.75rem'}}>Victory odds are calculated from weighted stats:</p>
               {[['Weapon Skill','20%','#d4a017'],['Survival','20%','#70a0e8'],['Strength','15%','#e87070'],['Agility','15%','#70c870'],['Intelligence','15%','#c070e8'],['Stealth','15%','#5a8b6a']].map(([s,w,c])=>(
                 <div key={s} style={{display:'flex',justifyContent:'space-between',marginBottom:'0.35rem'}}>
@@ -244,7 +244,7 @@ export default function OddsPage() {
                   <span style={{fontSize:'0.72rem',color:c,fontWeight:700}}>{w}</span>
                 </div>
               ))}
-              <div style={{paddingTop:'0.75rem',borderTop:'1px solid #1e2818',marginTop:'0.75rem',fontSize:'0.68rem',color:'#5a5448',lineHeight:1.6}}>
+              <div style={{paddingTop:'0.75rem',borderTop:'1px solid #1e2818',marginTop:'0.75rem',fontSize:'0.68rem',color:'#8a8271',lineHeight:1.6}}>
                 All tribute odds normalize to exactly 100% within the selected pool.
               </div>
             </div>

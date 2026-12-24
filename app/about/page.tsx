@@ -1,26 +1,23 @@
 import Link from 'next/link';
+import { pageMetadata } from '@/lib/seo';
 
 import type { Metadata } from 'next';
-export const metadata: Metadata = {
-  title: 'About — Hunger Games Simulator',
-  description: 'Learn about the Hunger Games Simulator: who built it, how the simulation engine works, our stat methodology, and our editorial process.',
-  alternates: { canonical: '/about' },
-};
+export const metadata: Metadata = pageMetadata("About", "Learn about the Hunger Games Simulator: who built it, how the simulation engine works, our stat methodology, and our editorial process.", "/about");
 
 const TEAM = [
   {
     name: 'Arena Analyst',
-    role: 'Simulation Engineer & Lead Writer',
-    bio: 'Built the simulation engine and the eight-stat scoring system. Runs the 10,000 Simulation Lab and writes the tribute guides, matchup analysis, and strategy articles. A trilogy reader since 2009.',
+    role: 'Editorial pen name — Simulation & Lead Writing Desk',
+    bio: 'Built the simulation engine and the eight-stat scoring system. Runs the 10,000 Simulation Lab and writes the tribute guides, matchup analysis, and strategy articles. Articles under this byline are written and reviewed by the site team.',
   },
   {
     name: 'Capitol Correspondent',
-    role: 'District & Lore Editor',
-    bio: 'Maintains the district database — wealth levels, Capitol loyalty scores, victor histories — and writes the district profiles and game recaps. Obsessed with Panem economics and why District 2 keeps winning.',
+    role: 'Editorial pen name — District & Lore Desk',
+    bio: 'Maintains the district database — wealth levels, Capitol loyalty scores, victor histories — and writes the district profiles and game recaps. Obsessed with Panem economics and why District 12 keeps winning our lab.',
   },
   {
     name: 'Capitol Odds Bureau',
-    role: 'Data & Odds Specialist',
+    role: 'Editorial pen name — Data & Odds Desk',
     bio: 'Owns the victory odds formula and the dark horse indicator. Turns raw lab statistics into the probability models behind the odds calculator.',
   },
 ];
@@ -28,10 +25,10 @@ const TEAM = [
 export default function AboutPage() {
   return (
     <div style={{maxWidth:'800px',margin:'0 auto',padding:'2rem 1rem'}}>
-      <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#5a5448',marginBottom:'1.25rem'}}>
+      <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#8a8271',marginBottom:'1.25rem'}}>
         <Link href="/" style={{color:'#d4a017',textDecoration:'none'}}>Home</Link><span>/</span><span style={{color:'#a09880'}}>About</span>
       </nav>
-      <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.35em',margin:'0 0 0.75rem'}}>🏛️ ABOUT THIS SITE</p>
+      <p style={{color:'#d4a017',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.35em',margin:'0 0 0.75rem'}}>🏛️ ABOUT THIS SITE</p>
       <h1 style={{fontFamily:'Cinzel, Georgia, serif',fontWeight:900,fontSize:'clamp(1.75rem,4vw,2.5rem)',margin:'0 0 1.5rem'}}>About Hunger Games Simulator</h1>
 
       <div style={{color:'#a09880',lineHeight:1.9,fontSize:'0.95rem'}}>
@@ -41,12 +38,12 @@ export default function AboutPage() {
         <h2 style={{fontFamily:'Cinzel, serif',color:'#e8e0d0',fontSize:'1.2rem',margin:'2rem 0 0.75rem'}}>Our Methodology</h2>
         <p style={{marginBottom:'1.25rem'}}>Every tribute is scored across <strong style={{color:'#e8e0d0'}}>eight core stats</strong> — strength, agility, survival, intelligence, charisma, stealth, weapon skill, and alliance loyalty — each rated 0–100 based on their canonical feats in the books and films: training scores, arena performance, and established abilities. Stat assignments are documented in our tribute guides and power rankings on the <Link href="/blog" style={{color:'#d4a017'}}>blog</Link>.</p>
         <p style={{marginBottom:'1.25rem'}}>The simulation engine resolves each event from these stats plus controlled randomness: the Cornucopia bloodbath, alliance formations, betrayals, sponsor gifts, arena hazards, and the final showdown. Victory odds use a weighted formula — weapon skill and survival at 20% each; strength, agility, intelligence, and stealth at 15% each — normalized so every pool sums to 100%.</p>
-        <p style={{marginBottom:'1.25rem'}}>Every statistical claim we publish — from &ldquo;Districts 1, 2 and 4 win about 29% of simulations&rdquo; to &ldquo;the bloodbath averages about 5 deaths&rdquo; — is measured in the <Link href="/simulation-lab" style={{color:'#d4a017'}}>Simulation Lab</Link> across thousands of independent runs, not guessed. When we update stats or the engine, we re-run the lab and update the published numbers.</p>
+        <p style={{marginBottom:'1.25rem'}}>Every statistical claim we publish — from &ldquo;Districts 1, 2 and 4 win about 26% of simulations&rdquo; to &ldquo;the bloodbath averages about 5.6 deaths&rdquo; — is measured in the <Link href="/simulation-lab" style={{color:'#d4a017'}}>Simulation Lab</Link> across 10,000 independent runs on the 60-tribute roster (December 2026), not guessed. When we update stats or the engine, we re-run the lab and update the published numbers.</p>
 
         <h2 style={{fontFamily:'Cinzel, serif',color:'#e8e0d0',fontSize:'1.2rem',margin:'2rem 0 0.75rem'}}>Editorial Process</h2>
         <p style={{marginBottom:'1.25rem'}}>Our articles are written by the editors below, based on lab data and close reading of the source material. Tribute guides cite the specific feats behind each stat score; analysis articles publish the simulation counts behind every claim. We correct errors when readers point them out — contact us via the <Link href="/contact" style={{color:'#d4a017'}}>Contact page</Link> — and update affected stats, odds, and articles.</p>
 
-        <h2 style={{fontFamily:'Cinzel, serif',color:'#e8e0d0',fontSize:'1.2rem',margin:'2rem 0 0.75rem'}}>The Team</h2>
+        <h2 style={{fontFamily:'Cinzel, serif',color:'#e8e0d0',fontSize:'1.2rem',margin:'2rem 0 0.75rem'}}>Our Editorial Desks</h2>
         <div style={{display:'flex',flexDirection:'column',gap:'1rem',marginBottom:'1.5rem'}}>
           {TEAM.map(m => (
             <div key={m.name} style={{background:'#0d1009',border:'1px solid #1e2818',borderRadius:'10px',padding:'1.25rem'}}>

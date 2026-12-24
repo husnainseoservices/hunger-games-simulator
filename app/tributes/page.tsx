@@ -1,17 +1,14 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import TributesContent from './TributesContent';
 import PageIntro from '@/components/layout/PageIntro';
 
-export const metadata: Metadata = {
-  title: 'All Tributes — Hunger Games Character Stats',
-  description: 'Browse all Hunger Games tributes with full stat breakdowns. Compare strength, agility, survival, intelligence, stealth, charisma, and weapon skill.',
-  alternates: { canonical: '/tributes' },
-};
+export const metadata: Metadata = pageMetadata("All Tributes \u2014 Hunger Games Character Stats", "Browse all Hunger Games tributes with full stat breakdowns. Compare strength, agility, survival, intelligence, stealth, charisma, and weapon skill.", "/tributes");
 
 export default function Page() {
   return (
     <>
-      <PageIntro
+      <PageIntro path="/tributes"
         kicker="👤 TRIBUTE DATABASE"
         title="All 37 Tributes, Fully Scored"
         paragraphs={[

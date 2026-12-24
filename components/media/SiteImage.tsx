@@ -1,4 +1,5 @@
 import type { CSSProperties } from 'react';
+import Image from 'next/image';
 import { colors, radii } from '@/lib/theme';
 import type { SiteImageData } from '@/lib/images';
 
@@ -31,13 +32,14 @@ export default function SiteImage({
   className,
 }: SiteImageProps) {
   return (
-    <img
+    <Image
       src={image.src}
       alt={image.alt}
       width={width ?? image.width}
       height={height ?? image.height}
       loading={eager ? 'eager' : 'lazy'}
-      fetchPriority={eager ? 'high' : undefined}
+      priority={eager}
+      sizes="(max-width: 768px) 100vw, 900px"
       className={className}
       style={{
         display: 'block',

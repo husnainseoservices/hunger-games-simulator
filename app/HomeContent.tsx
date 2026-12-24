@@ -23,12 +23,12 @@ const FEATURES = [
   { icon: '🐦', title: '10th Games — Lucy Gray', desc: 'The Ballad of Songbirds & Snakes cast in the Capitol amphitheater: Lucy Gray, Coral, Reaper Ash and all 24 tributes. First mentors, first sponsor gifts, rainbow snakes.', href: '/10th-hunger-games', cta: 'Play the 10th Games' },
   { icon: '⚔️', title: 'Full Season Simulator', desc: 'Run the 61st, 10th, 74th, Quarter Quell or 50th Games, or build a custom roster. Day-by-day events, cannon deaths, alliance betrayals.', href: '/simulator', cta: 'Run the Games' },
   { icon: '👊', title: '1v1 Fight Simulator', desc: 'Put any two tributes head-to-head. Choose combat type: direct combat, survival, alliance, or trap scenarios.', href: '/fight', cta: 'Start a Fight' },
-  { icon: '📊', title: 'Live Odds Calculator', desc: 'Real-time victory odds for every tribute. Filter by district, adjust the pool, see who the Capitol is backing.', href: '/odds', cta: 'Check Odds' },
+  { icon: '📊', title: 'Victory Odds Calculator', desc: 'Stat-based victory odds for every tribute. Filter by district, adjust the pool, see who the Capitol is backing.', href: '/odds', cta: 'Check Odds' },
   { icon: '🧠', title: 'Hunger Games Quiz', desc: '30 questions across 5 modes — easy Training Ground to brutal Quarter Quell. Test your Panem knowledge.', href: '/quiz', cta: 'Take the Quiz' },
   { icon: '👤', title: 'Tribute Profiles', desc: 'Full stat sheets for all 60 tributes — strength, agility, survival, intelligence, stealth, charisma, weapon skill.', href: '/tributes', cta: 'View Tributes' },
   { icon: '🏛️', title: 'District Guide', desc: '13 districts with wealth levels, Capitol loyalty scores, industry breakdowns, and historical win rates.', href: '/districts', cta: 'Explore Districts' },
   { icon: '🧬', title: 'Which Tribute Are You?', desc: 'Answer personality questions and get matched to the tribute you would be in the arena.', href: '/personality-quiz', cta: 'Find Your Tribute' },
-  { icon: '🏆', title: 'Leaderboard', desc: 'Top quiz scores and simulator records. See who rules Panem this week.', href: '/leaderboard', cta: 'View Leaderboard' },
+  { icon: '🏆', title: 'Leaderboard', desc: 'Tributes ranked by victory odds and stats. See who rules Panem.', href: '/leaderboard', cta: 'View Leaderboard' },
 ];
 
 const BG_COLORS: Record<string,string> = { Career:'#d4a017', Victor:'#c070e8', Volunteer:'#70c870', Reaped:'#e87070' };
@@ -56,7 +56,7 @@ export default function HomePage() {
         .home-features-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;}
         .home-bottom-grid{display:grid;grid-template-columns:2fr 1fr;gap:2rem;}
         @media(max-width:900px){.home-hero-grid{grid-template-columns:1fr;} .home-bottom-grid{grid-template-columns:1fr;}}
-        @media(max-width:600px){.home-stats-grid{grid-template-columns:repeat(2,1fr);}}
+        @media(max-width:600px){.home-stats-grid{grid-template-columns:repeat(2,1fr);}} @media(max-width:900px){.home-odds-panel{display:none !important;} .home-stats-grid{display:none !important;}}
       `}</style>
 
       {/* HERO */}
@@ -67,38 +67,38 @@ export default function HomePage() {
             <div>
               <div style={{display:'inline-flex',alignItems:'center',gap:'0.5rem',background:'rgba(212,160,23,0.08)',border:'1px solid rgba(212,160,23,0.25)',borderRadius:'20px',padding:'0.35rem 0.875rem',marginBottom:'1.25rem'}}>
                 <span style={{width:6,height:6,borderRadius:'50%',background:'#d4a017',display:'inline-block',animation:'pulse 2s infinite'}}/>
-                <span style={{fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.2em',color:'#d4a017'}}>LIVE SIMULATOR · PANEM ONLINE</span>
+                <span style={{fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.2em',color:'#d4a017'}}>FAN-MADE SIMULATOR · FREE TO PLAY</span>
               </div>
               <h1 style={{fontSize:'clamp(2rem,5vw,3.2rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,lineHeight:1.1,margin:'0 0 1.25rem'}}>
                 <span style={{background:'linear-gradient(135deg,#d4a017,#f0c842,#d4a017)',WebkitBackgroundClip:'text',WebkitTextFillColor:'transparent',backgroundClip:'text'}}>Hunger Games</span>
                 <br/><span style={{color:'#e8e0d0'}}>Simulator</span>
               </h1>
               <p style={{fontSize:'1.05rem',color:'#a09880',lineHeight:1.7,margin:'0 0 1.25rem',maxWidth:'480px'}}>
-                The most advanced Hunger Games simulator. Run the new 61st Last Cannon Edition, the 74th Games, Quarter Quell, or custom arenas — now with sponsor missions, night events, arena events, traps and a Day 6 feast.
+                A detailed fan-made Hunger Games simulator. Run the new 61st Last Cannon Edition, the 74th Games, Quarter Quell, or custom arenas — now with sponsor missions, night events, arena events, traps and a Day 6 feast.
               </p>
               <div style={{display:'flex',gap:'0.875rem',flexWrap:'wrap'}}>
-                <Link href="/simulator" style={{display:'inline-flex',alignItems:'center',gap:'0.5rem',background:'linear-gradient(135deg,#d4a017,#b8860b)',color:'#080a06',padding:'0.875rem 1.75rem',borderRadius:'6px',textDecoration:'none',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',fontWeight:700,fontSize:'0.85rem',boxShadow:'0 0 30px rgba(212,160,23,0.3)'}}>
-                  ⚔️ ENTER THE ARENA
+                <Link href="/simulator?game=61st-hunger-games-last-cannon&autostart=1" style={{display:'inline-flex',alignItems:'center',gap:'0.5rem',background:'linear-gradient(135deg,#d4a017,#b8860b)',color:'#080a06',padding:'0.875rem 1.75rem',borderRadius:'6px',textDecoration:'none',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',fontWeight:700,fontSize:'0.85rem',boxShadow:'0 0 30px rgba(212,160,23,0.3)'}}>
+                  💥 PLAY LAST CANNON
                 </Link>
-                <Link href="/quiz" style={{display:'inline-flex',alignItems:'center',gap:'0.5rem',background:'transparent',color:'#d4a017',padding:'0.875rem 1.75rem',borderRadius:'6px',textDecoration:'none',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',fontWeight:600,fontSize:'0.85rem',border:'1px solid rgba(212,160,23,0.35)'}}>
-                  🧠 TAKE THE QUIZ
+                <Link href="/play" style={{display:'inline-flex',alignItems:'center',gap:'0.5rem',background:'transparent',color:'#d4a017',padding:'0.875rem 1.75rem',borderRadius:'6px',textDecoration:'none',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',fontWeight:600,fontSize:'0.85rem',border:'1px solid rgba(212,160,23,0.35)'}}>
+                  🎭 PLAY AS A TRIBUTE
                 </Link>
               </div>
             </div>
 
             {/* Live odds panel */}
-            <div style={{background:'rgba(13,16,9,0.9)',border:'1px solid rgba(212,160,23,0.25)',borderRadius:'14px',padding:'1.25rem',backdropFilter:'blur(10px)'}}>
+            <div className="home-odds-panel" style={{background:'rgba(13,16,9,0.9)',border:'1px solid rgba(212,160,23,0.25)',borderRadius:'14px',padding:'1.25rem',backdropFilter:'blur(10px)'}}>
               <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',marginBottom:'1rem'}}>
-                <p style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.3em',color:'#d4a017',margin:0}}>LIVE CAPITOL ODDS</p>
+                <p style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.3em',color:'#d4a017',margin:0}}>CAPITOL ODDS</p>
                 <span style={{width:6,height:6,borderRadius:'50%',background:'#70c870',display:'inline-block'}}/>
               </div>
               {odds.map(({tribute:t, odds:o}, i) => (
                 <Link key={t.id} href={`/tributes/${t.id}`} style={{display:'flex',alignItems:'center',gap:'0.75rem',padding:'0.6rem 0',borderBottom:'1px solid rgba(255,255,255,0.03)',textDecoration:'none'}}>
-                  <span style={{fontSize:'0.7rem',color:'#5a5448',fontFamily:'Cinzel, serif',width:'20px',flexShrink:0}}>#{i+1}</span>
+                  <span style={{fontSize:'0.7rem',color:'#8a8271',fontFamily:'Cinzel, serif',width:'20px',flexShrink:0}}>#{i+1}</span>
                   <TributeAvatar src={t.image} name={t.name} size={32} />
                   <div style={{flex:1,minWidth:0}}>
                     <p style={{fontSize:'0.85rem',fontFamily:'Cinzel, serif',fontWeight:700,color:'#e8e0d0',margin:0,whiteSpace:'nowrap',overflow:'hidden',textOverflow:'ellipsis'}}>{t.name}</p>
-                    <p style={{fontSize:'0.6rem',color:'#5a5448',margin:0}}>D{t.districtNumber} · {t.background}</p>
+                    <p style={{fontSize:'0.6rem',color:'#8a8271',margin:0}}>D{t.districtNumber} · {t.background}</p>
                   </div>
                   <div style={{textAlign:'right',flexShrink:0}}>
                     <p style={{fontSize:'1rem',fontWeight:700,color:'#d4a017',margin:0,fontFamily:'Cinzel, serif'}}>{o}%</p>
@@ -118,10 +118,21 @@ export default function HomePage() {
               <div key={s.label} style={{background:'rgba(13,16,9,0.6)',border:'1px solid rgba(212,160,23,0.12)',borderRadius:'8px',padding:'1rem',textAlign:'center'}}>
                 <div style={{fontSize:'1.5rem',marginBottom:'0.25rem'}}>{s.icon}</div>
                 <p style={{fontSize:'1.75rem',fontFamily:'Cinzel, serif',fontWeight:900,color:'#d4a017',margin:'0 0 0.1rem'}}>{s.value}</p>
-                <p style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#5a5448',margin:0}}>{s.label.toUpperCase()}</p>
+                <p style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#8a8271',margin:0}}>{s.label.toUpperCase()}</p>
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* DAILY GAMES */}
+      <section style={{padding:'1.25rem 1.5rem 0',background:'#080a06'}}>
+        <div style={{maxWidth:'1200px',margin:'0 auto',background:'linear-gradient(135deg, rgba(212,160,23,0.12), rgba(139,26,26,0.08))',border:'1px solid rgba(212,160,23,0.3)',borderRadius:'12px',padding:'1.25rem',display:'flex',justifyContent:'space-between',alignItems:'center',flexWrap:'wrap',gap:'1rem'}}>
+          <div>
+            <p style={{fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.25em',color:'#d4a017',margin:'0 0 0.35rem'}}>📅 DAILY GAMES</p>
+            <p style={{color:'#e8e0d0',fontFamily:'Cinzel, serif',fontWeight:700,margin:0}}>Today&apos;s seeded 61st Edition — same Games for everyone, new victor hunt daily.</p>
+          </div>
+          <Link href={`/simulator?game=61st-hunger-games-last-cannon&seed=daily-${new Date().toISOString().slice(0,10)}&autostart=1`} style={{background:'linear-gradient(135deg,#d4a017,#b8860b)',color:'#0a0c06',padding:'0.75rem 1.5rem',borderRadius:'6px',textDecoration:'none',fontFamily:'Oswald, sans-serif',letterSpacing:'0.12em',fontWeight:700,minHeight:'44px',display:'inline-flex',alignItems:'center'}}>PLAY TODAY&apos;S GAMES</Link>
         </div>
       </section>
 
@@ -129,7 +140,7 @@ export default function HomePage() {
       <section style={{padding:'2rem 1.5rem 2.5rem',background:'#080a06'}}>
         <div style={{maxWidth:'1200px',margin:'0 auto'}}>
           <div style={{textAlign:'center',marginBottom:'1.25rem'}}>
-            <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.5rem'}}>🛠️ ALL TOOLS & SIMULATORS</p>
+            <p style={{color:'#d4a017',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.5rem'}}>🛠️ ALL TOOLS & SIMULATORS</p>
             <h2 style={{fontSize:'clamp(1.5rem,4vw,2.25rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:0}}>Tools & Simulators</h2>
           </div>
           <div className="home-features-grid">
@@ -153,7 +164,7 @@ export default function HomePage() {
       <section style={{padding:'3rem 1.5rem',background:'#080a06'}}>
         <div style={{maxWidth:'1200px',margin:'0 auto'}}>
           <div style={{marginBottom:'1.75rem'}}>
-            <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.5rem'}}>📜 CHOOSE YOUR GAMES</p>
+            <p style={{color:'#d4a017',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.5rem'}}>📜 CHOOSE YOUR GAMES</p>
             <h2 style={{fontSize:'clamp(1.5rem,4vw,2.25rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:0}}>Game Editions</h2>
           </div>
           <div className="home-games-grid">
@@ -165,10 +176,10 @@ export default function HomePage() {
                   <GameImage game={game}/>
                   <div style={{padding:'1.1rem'}}>
                     <h3 style={{fontSize:'1rem',fontFamily:'Cinzel, serif',fontWeight:700,color:'#e8e0d0',margin:'0 0 0.3rem',lineHeight:1.3}}>{game.name}</h3>
-                    <p style={{fontSize:'0.75rem',color:'#5a5448',margin:'0 0 0.75rem'}}>📍 {game.arena}</p>
+                    <p style={{fontSize:'0.75rem',color:'#8a8271',margin:'0 0 0.75rem'}}>📍 {game.arena}</p>
                     <div style={{marginBottom:'0.75rem'}}>
                       <div style={{display:'flex',justifyContent:'space-between',marginBottom:'0.2rem'}}>
-                        <span style={{fontSize:'0.55rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',color:'#5a5448'}}>DANGER LEVEL</span>
+                        <span style={{fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',color:'#8a8271'}}>DANGER LEVEL</span>
                         <span style={{fontSize:'0.6rem',color:'#8b1a1a',fontWeight:700}}>{game.dangerMeter}/100</span>
                       </div>
                       <div style={{height:'4px',background:'#1e2818',borderRadius:'2px',overflow:'hidden'}}>
@@ -177,7 +188,7 @@ export default function HomePage() {
                     </div>
                     <div style={{display:'flex',gap:'0.35rem',flexWrap:'wrap'}}>
                       {game.arenaHazards.slice(0,3).map(h => (
-                        <span key={h} style={{fontSize:'0.58rem',color:'#8b1a1a',background:'rgba(139,26,26,0.1)',border:'1px solid rgba(139,26,26,0.2)',padding:'0.1rem 0.4rem',borderRadius:'2px'}}>{h}</span>
+                        <span key={h} style={{fontSize:'0.68rem',color:'#8b1a1a',background:'rgba(139,26,26,0.1)',border:'1px solid rgba(139,26,26,0.2)',padding:'0.1rem 0.4rem',borderRadius:'2px'}}>{h}</span>
                       ))}
                     </div>
                   </div>
@@ -193,7 +204,7 @@ export default function HomePage() {
         <div style={{maxWidth:'1200px',margin:'0 auto'}}>
           <div style={{display:'flex',justifyContent:'space-between',alignItems:'flex-end',marginBottom:'1.75rem',flexWrap:'wrap',gap:'0.5rem'}}>
             <div>
-              <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.5rem'}}>👤 TOP TRIBUTES</p>
+              <p style={{color:'#d4a017',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.5rem'}}>👤 TOP TRIBUTES</p>
               <h2 style={{fontSize:'clamp(1.5rem,4vw,2.25rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:0}}>Most Dangerous Tributes</h2>
             </div>
             <Link href="/tributes" style={{fontSize:'0.72rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#d4a017',textDecoration:'none'}}>VIEW ALL →</Link>
@@ -212,11 +223,11 @@ export default function HomePage() {
                     <h3 style={{fontSize:'0.9rem',fontFamily:'Cinzel, serif',fontWeight:700,color:'#e8e0d0',margin:'0 0 0.2rem'}}>{t.name}</h3>
                     {t.nickname && <p style={{fontSize:'0.6rem',color:'#d4a017',margin:'0 0 0.5rem',fontFamily:'Cinzel, serif',fontStyle:'italic',overflow:'hidden',textOverflow:'ellipsis',whiteSpace:'nowrap'}}>"{t.nickname}"</p>}
                     <div style={{display:'flex',gap:'0.3rem',justifyContent:'center',marginBottom:'0.75rem',flexWrap:'wrap'}}>
-                      <span style={{fontSize:'0.55rem',color:BG_COLORS[t.background]||'#a09880',background:`${BG_COLORS[t.background]||'#a09880'}18`,border:`1px solid ${BG_COLORS[t.background]||'#a09880'}33`,padding:'0.1rem 0.4rem',borderRadius:'2px'}}>{t.background}</span>
-                      <span style={{fontSize:'0.55rem',color:'#5a5448',background:'#111609',border:'1px solid #1e2818',padding:'0.1rem 0.4rem',borderRadius:'2px'}}>D{t.districtNumber}</span>
+                      <span style={{fontSize:'0.68rem',color:BG_COLORS[t.background]||'#a09880',background:`${BG_COLORS[t.background]||'#a09880'}18`,border:`1px solid ${BG_COLORS[t.background]||'#a09880'}33`,padding:'0.1rem 0.4rem',borderRadius:'2px'}}>{t.background}</span>
+                      <span style={{fontSize:'0.68rem',color:'#8a8271',background:'#111609',border:'1px solid #1e2818',padding:'0.1rem 0.4rem',borderRadius:'2px'}}>D{t.districtNumber}</span>
                     </div>
                     <div style={{fontSize:'1.25rem',fontWeight:700,color:'#d4a017',fontFamily:'Cinzel, serif'}}>{odds}%</div>
-                    <div style={{fontSize:'0.55rem',color:'#5a5448',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>VICTORY ODDS</div>
+                    <div style={{fontSize:'0.68rem',color:'#8a8271',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>VICTORY ODDS</div>
                   </div>
                 </Link>
               );
@@ -235,7 +246,7 @@ export default function HomePage() {
               30 questions across 5 difficulty modes — from Training Ground basics to brutal Quarter Quell knowledge. Test your Hunger Games expertise.
             </p>
             <div style={{display:'flex',gap:'0.875rem',justifyContent:'center',flexWrap:'wrap'}}>
-              <Link href="/quiz" style={{display:'inline-flex',alignItems:'center',gap:'0.5rem',background:'linear-gradient(135deg,#d4a017,#b8860b)',color:'#080a06',padding:'0.875rem 2rem',borderRadius:'6px',textDecoration:'none',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',fontWeight:700,fontSize:'0.85rem',boxShadow:'0 0 25px rgba(212,160,23,0.25)'}}>
+              <Link href="/play" style={{display:'inline-flex',alignItems:'center',gap:'0.5rem',background:'linear-gradient(135deg,#d4a017,#b8860b)',color:'#080a06',padding:'0.875rem 2rem',borderRadius:'6px',textDecoration:'none',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',fontWeight:700,fontSize:'0.85rem',boxShadow:'0 0 25px rgba(212,160,23,0.25)'}}>
                 🎯 START QUIZ
               </Link>
               <Link href="/leaderboard" style={{display:'inline-flex',alignItems:'center',gap:'0.5rem',background:'transparent',color:'#d4a017',padding:'0.875rem 2rem',borderRadius:'6px',textDecoration:'none',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',fontWeight:600,fontSize:'0.85rem',border:'1px solid rgba(212,160,23,0.3)'}}>
@@ -253,7 +264,7 @@ export default function HomePage() {
       <section style={{background:'#080a06',padding:'3.5rem 1.5rem'}}>
         <div style={{maxWidth:'900px',margin:'0 auto'}}>
           <div style={{borderBottom:'1px solid #1e2818',paddingBottom:'2.5rem',marginBottom:'2.5rem'}}>
-            <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.75rem'}}>📖 THE COMPLETE GUIDE</p>
+            <p style={{color:'#d4a017',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.75rem'}}>📖 THE COMPLETE GUIDE</p>
             <h2 style={{fontSize:'clamp(1.5rem,3.5vw,2.5rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:'0 0 1.5rem',lineHeight:1.2}}>
               The Most Advanced Hunger Games Simulator Online
             </h2>
@@ -261,7 +272,7 @@ export default function HomePage() {
               Hunger Games Simulator is the internet&apos;s most detailed simulator for Suzanne Collins&apos; world of Panem. Whether you&apos;re a devoted fan of the original trilogy, fascinated by the <strong style={{color:'#e8e0d0'}}>Ballad of Songbirds &amp; Snakes</strong> prequel, or just love running &quot;what if&quot; scenarios, our platform brings every tribute, district, and arena to life with an unprecedented level of detail.
             </p>
             <p style={{color:'#a09880',lineHeight:1.9,marginBottom:'1.25rem',fontSize:'0.95rem'}}>
-              Our simulation engine assigns each of the <strong style={{color:'#e8e0d0'}}>{tributes.length} tributes</strong> eight core stats — <strong style={{color:'#d4a017'}}>strength, agility, survival, intelligence, charisma, stealth, weapon skill, <a href="https://gn-math.net/">gn math</a> and alliance loyalty</strong>. Every Games plays out differently because the engine combines these stats with controlled randomness, so no two simulations are ever identical. The Cornucopia bloodbath, mid-game alliances, betrayals, arena hazards, and the final showdown all unfold dynamically.
+              Our simulation engine assigns each of the <strong style={{color:'#e8e0d0'}}>{tributes.length} tributes</strong> eight core stats — <strong style={{color:'#d4a017'}}>strength, agility, survival, intelligence, charisma, stealth, weapon skill and alliance loyalty</strong>. Every Games plays out differently because the engine combines these stats with controlled randomness, so no two simulations are ever identical. The Cornucopia bloodbath, mid-game alliances, betrayals, arena hazards, and the final showdown all unfold dynamically.
             </p>
             <p style={{color:'#a09880',lineHeight:1.9,fontSize:'0.95rem'}}>
               From <strong style={{color:'#e8e0d0'}}>Katniss Everdeen</strong> and the 74th Games to the deadly clockwork arena of the 75th Quarter Quell, you can run any official edition or build a fully custom roster. Pit Katniss against Finnick, see if Foxface can outlast the Career pack, or check live victory odds before the cannons fire.
@@ -353,14 +364,14 @@ function GameImage({ game }: { game: typeof hungerGames[0] }) {
   if (err) return (
     <div style={{height:'140px',background:'linear-gradient(135deg,rgba(212,160,23,0.15),#0d1009)',display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',gap:'0.4rem',position:'relative'}}>
       <span style={{fontSize:'2rem'}}>⚔️</span>
-      <span style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#5a5448'}}>{game.year}</span>
-      <div style={{position:'absolute',top:'0.6rem',right:'0.6rem',background:'rgba(139,26,26,0.15)',border:'1px solid rgba(139,26,26,0.3)',padding:'0.1rem 0.4rem',borderRadius:'2px',fontSize:'0.55rem',color:'#e87070',fontFamily:'Oswald, sans-serif'}}>{game.dangerMeter}/100 DANGER</div>
+      <span style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#8a8271'}}>{game.year}</span>
+      <div style={{position:'absolute',top:'0.6rem',right:'0.6rem',background:'rgba(139,26,26,0.15)',border:'1px solid rgba(139,26,26,0.3)',padding:'0.1rem 0.4rem',borderRadius:'2px',fontSize:'0.68rem',color:'#e87070',fontFamily:'Oswald, sans-serif'}}>{game.dangerMeter}/100 DANGER</div>
     </div>
   );
   return (
     <div style={{position:'relative',height:'140px',overflow:'hidden'}}>
       <img src={game.image} alt={game.name} onError={()=>setErr(true)} style={{width:'100%',height:'140px',objectFit:'cover',display:'block'}}/>
-      <div style={{position:'absolute',top:'0.6rem',right:'0.6rem',background:'rgba(0,0,0,0.7)',border:'1px solid rgba(139,26,26,0.4)',padding:'0.1rem 0.4rem',borderRadius:'2px',fontSize:'0.55rem',color:'#e87070',fontFamily:'Oswald, sans-serif',fontWeight:700}}>{game.dangerMeter}/100</div>
+      <div style={{position:'absolute',top:'0.6rem',right:'0.6rem',background:'rgba(0,0,0,0.7)',border:'1px solid rgba(139,26,26,0.4)',padding:'0.1rem 0.4rem',borderRadius:'2px',fontSize:'0.68rem',color:'#e87070',fontFamily:'Oswald, sans-serif',fontWeight:700}}>{game.dangerMeter}/100</div>
     </div>
   );
 }

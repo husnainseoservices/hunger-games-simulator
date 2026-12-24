@@ -30,7 +30,7 @@ export const personalityQuestions: PersonalityQuestion[] = [
       { text: 'Set a trap and wait — let them walk into it', weights: { 'beetee': 3, 'haymitch-abernathy': 3, 'johanna-mason': 2, 'grain-boy': 1 } },
       { text: 'Climb the nearest tree and disappear into the canopy', weights: { 'rue': 2, 'foxface': 2, 'katniss-everdeen': 2, 'wiress': 1 } },
       { text: 'Call out — maybe they want an ally, not a fight', weights: { 'peeta-mellark': 2, 'finnick-odair': 3, 'mags': 2, 'annie-cresta': 2 } },
-      { text: 'Ambush them first. Hesitation gets you killed', weights: { 'cato': 2, 'clove': 2, 'brutus': 2, 'marvel-glimmer-d1': 2 } },
+      { text: 'Ambush them first. Hesitation gets you killed', weights: { 'cato': 2, 'clove': 2, 'brutus': 2, 'gloss': 2 } },
     ],
   },
   {
@@ -83,7 +83,7 @@ export const personalityQuestions: PersonalityQuestion[] = [
     scenario: 'The Capitol always collects its debts. But the offer is very tempting.',
     options: [
       { text: 'Refuse. You will not be their pawn', weights: { 'katniss-everdeen': 2, 'peeta-mellark': 2, 'primrose-everdeen': 2, 'rue': 2 } },
-      { text: 'Accept. Survival first, principles later', weights: { 'cato': 2, 'brutus': 2, 'enobaria': 2, 'marvel-glimmer-d1': 2 } },
+      { text: 'Accept. Survival first, principles later', weights: { 'cato': 2, 'brutus': 2, 'enobaria': 2, 'gloss': 2 } },
       { text: 'Pretend to accept — then turn their own game against them', weights: { 'haymitch-abernathy': 3, 'beetee': 2, 'johanna-mason': 2 } },
       { text: 'Negotiate — not for yourself, for your whole alliance', weights: { 'finnick-odair': 2, 'boggs': 2, 'commander-paylor': 2, 'president-coin': 2 } },
     ],

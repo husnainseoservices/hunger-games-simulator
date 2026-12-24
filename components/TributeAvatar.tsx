@@ -36,6 +36,9 @@ export default function TributeAvatar({ src, name, size = 48, square = false, fo
     <img
       src={src}
       alt={name}
+      width={size}
+      height={size}
+      loading="lazy"
       onError={() => setErr(true)}
       style={{
         width: size, height: size, borderRadius: radius,

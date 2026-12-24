@@ -1,13 +1,10 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import { Fragment, type CSSProperties } from 'react';
 import PageIntro from '@/components/layout/PageIntro';
 
-export const metadata: Metadata = {
-  title: 'Best Hunger Games Simulators Compared (2026)',
-  description: 'Honest comparison of the best Hunger Games simulators: BrantSteele, SimuBlast, hungergamessimulator.net and more. Features, pros, and verdict.',
-  alternates: { canonical: '/best-hunger-games-simulators' },
-};
+export const metadata: Metadata = pageMetadata("Best Hunger Games Simulators Compared (2026)", "Honest comparison of the best Hunger Games simulators: BrantSteele, SimuBlast, hungergamessimulator.net and more. Features, pros, and verdict.", "/best-hunger-games-simulators");
 
 const SITES = ['BrantSteele', 'hungergamessimulator.net', 'SimuBlast', 'horrorgames.io', 'hungergamessimulators.com (this site)'];
 
@@ -32,7 +29,7 @@ function cell(v: boolean | 'partial' | string, highlight: boolean) {
     background: highlight ? 'rgba(212,160,23,0.05)' : 'transparent',
   };
   if (v === true) return <td style={{ ...base, color: '#70c870', fontSize: '1rem' }}>✓</td>;
-  if (v === false) return <td style={{ ...base, color: '#3a3a30' }}>—</td>;
+  if (v === false) return <td style={{ ...base, color: '#a09880' }}>—</td>;
   if (v === 'partial') return <td style={{ ...base, color: '#e8a030', fontSize: '0.7rem' }}>Partial</td>;
   return <td style={{ ...base, color: '#a09880', fontSize: '0.68rem', lineHeight: 1.4 }}>{v}</td>;
 }
@@ -65,7 +62,7 @@ const REVIEWS = [
   {
     name: 'hungergamessimulators.com (this site)',
     url: 'https://hungergamessimulators.com/',
-    text: 'This site takes a different approach from every simulator above: instead of a blank sandbox, it is a complete scored database of 37 canon tributes — each rated across eight stats — powering a full-season simulator, 1v1 fight simulator, live victory odds calculator, a 10,000-run simulation lab with published statistics, a custom arena builder, tribute and district guides, two quizzes, and 20 strategy articles with a fully documented methodology. The tradeoff: you cannot (yet) add your own custom characters.',
+    text: 'This site takes a different approach from every simulator above: instead of a blank sandbox, it is a complete scored database of 60 canon tributes — each rated across eight stats — powering a full-season simulator, 1v1 fight simulator, victory odds calculator, a 10,000-run simulation lab with published statistics, a custom arena builder, tribute and district guides, two quizzes, and 24 strategy articles with a fully documented methodology. You can also create custom tributes and custom events, or play choice-by-choice in Play as a Tribute mode.',
     best: 'Best for: canon-accurate simulations, data-driven analysis, learning the saga, and stat-based tools.',
   },
 ];
@@ -73,7 +70,7 @@ const REVIEWS = [
 export default function Page() {
   return (
     <>
-      <PageIntro ctaInHeader
+      <PageIntro path="/best-hunger-games-simulators" ctaInHeader
         kicker="⚖️ HONEST COMPARISON"
         title="Best Hunger Games Simulators Compared (2026)"
         paragraphs={[
@@ -100,7 +97,7 @@ export default function Page() {
           <table style={{width:'100%',borderCollapse:'collapse',minWidth:'760px'}}>
             <thead>
               <tr>
-                <th style={{textAlign:'left',padding:'0.8rem',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#5a5448',borderBottom:'1px solid #1e2818'}}>FEATURE</th>
+                <th style={{textAlign:'left',padding:'0.8rem',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#8a8271',borderBottom:'1px solid #1e2818'}}>FEATURE</th>
                 {SITES.map((s, i) => (
                   <th key={s} style={{padding:'0.8rem 0.6rem',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.05em',color:i===4?'#d4a017':'#a09880',borderBottom:'1px solid #1e2818',background:i===4?'rgba(212,160,23,0.05)':'transparent'}}>{s}</th>
                 ))}
@@ -116,7 +113,7 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-        <p style={{fontSize:'0.68rem',color:'#5a5448',marginTop:'0.75rem',lineHeight:1.6}}>Feature status checked October 2026 from each site\u2019s public pages. Tools evolve — if something here is out of date, tell us via the contact page.</p>
+        <p style={{fontSize:'0.68rem',color:'#8a8271',marginTop:'0.75rem',lineHeight:1.6}}>Feature status checked October 2026 from each site\u2019s public pages. Tools evolve — if something here is out of date, tell us via the contact page.</p>
       </div>
 
       {/* Per-site reviews */}
@@ -137,11 +134,11 @@ export default function Page() {
 
         {/* Verdict */}
         <div style={{background:'linear-gradient(135deg,rgba(212,160,23,0.08),rgba(139,26,26,0.04))',border:'1px solid rgba(212,160,23,0.25)',borderRadius:'14px',padding:'2rem',marginBottom:'2rem'}}>
-          <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.35em',margin:'0 0 0.75rem'}}>🏆 OUR VERDICT</p>
+          <p style={{color:'#d4a017',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.35em',margin:'0 0 0.75rem'}}>🏆 OUR VERDICT</p>
           <h2 style={{fontFamily:'Cinzel, Georgia, serif',fontWeight:900,fontSize:'clamp(1.3rem,3vw,1.8rem)',margin:'0 0 1rem',color:'#e8e0d0'}}>Which Should You Pick?</h2>
           <div style={{color:'#a09880',lineHeight:1.9,fontSize:'0.92rem'}}>
             <p style={{marginBottom:'1rem'}}><strong style={{color:'#e8e0d0'}}>Simulating your own cast?</strong> Start with BrantSteele for maximum control, or hungergamessimulator.net for the smoothest modern experience with replays and challenges.</p>
-            <p style={{marginBottom:'1rem'}}><strong style={{color:'#e8e0d0'}}>Simulating the real tributes?</strong> That is this site\u2019s home turf. No other simulator scores all 60 canon tributes across eight stats, publishes its full methodology, runs 10,000-simulation statistical labs, or pairs the Games with odds calculators, fight simulators, and 20 strategy guides. If you want to know who would actually win — backed by numbers, not vibes — start with our <Link href="/simulator" style={{color:'#d4a017'}}>simulator</Link>.</p>
+            <p style={{marginBottom:'1rem'}}><strong style={{color:'#e8e0d0'}}>Simulating the real tributes?</strong> That is this site\u2019s home turf. No other simulator scores all 60 canon tributes across eight stats, publishes its full methodology, runs 10,000-simulation statistical labs, or pairs the Games with odds calculators, fight simulators, and 24 strategy guides. If you want to know who would actually win — backed by numbers, not vibes — start with our <Link href="/simulator" style={{color:'#d4a017'}}>simulator</Link>.</p>
             <p style={{margin:0}}><strong style={{color:'#e8e0d0'}}>Our honest gaps:</strong> BrantSteele still leads on fine-grained controls like adjustable death rates and roster sizes up to 48. But on the two features that matter most — custom user-created tributes and shareable season links — we now match them: create your own tributes <Link href="/custom-tributes" style={{color:'#d4a017'}}>here</Link> and share any Games with a link that replays the exact same run.</p>
           </div>
         </div>

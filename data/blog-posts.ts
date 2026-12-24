@@ -1,12 +1,13 @@
 import { BlogPost } from '@/types';
+import { lastCannonPosts } from './last-cannon-posts';
 
 export const blogPosts: BlogPost[] = [
   {
-    id: '1', slug: 'katniss-everdeen-tribute-guide', category: 'tribute-guides', readTime: 8, publishedAt: '2025-01-15', author: 'Arena Analyst',
+    id: '1', slug: 'katniss-everdeen-tribute-guide', category: 'tribute-guides', readTime: 5, publishedAt: '2025-01-15', updatedAt: '2026-12-24', author: 'Arena Analyst',
     featuredImage: '/images/blog/katniss-guide.jpg',
     imageAlt: 'Digital painting of Katniss Everdeen drawing her bow in the burning Hunger Games arena',
     tags: ['katniss','district-12','survival','archery'],
-    title: 'Katniss Everdeen: Complete Tribute Guide & Simulator Stats',
+    title: 'Katniss Everdeen: Arena Strategy & Matchups',
     excerpt: 'The Girl on Fire broke every rule in Panem. Here\'s a full breakdown of Katniss Everdeen\'s stats, strategy, and why she\'s the most dangerous tribute in the simulator.',
     seo: { metaTitle: 'Katniss Everdeen Arena Strategy & Matchup Analysis', metaDescription: 'Complete Katniss Everdeen tribute guide: full stat breakdown, arena strategy, matchup analysis, and simulator tips for the Girl on Fire.', keywords: ['katniss everdeen stats','katniss tribute guide'] },
     content: `**The Girl on Fire: Why Katniss Defies Every Odds Model**
@@ -19,7 +20,7 @@ What makes Katniss exceptional is her survival background. Growing up in the Sea
 
 **The Archery Edge: What Weapon Skill 98 Actually Does**
 
-Weapon Skill is the most fight-deciding stat in the engine, and Katniss owns the highest value on the entire 37-tribute roster. In practical terms, she wins ranged exchanges against nearly everyone. Only Clove at 97 comes close, and Clove prefers throwing knives at close range, where Katniss can answer from farther out. The bow gives Katniss something no sword or spear can: the ability to end a fight before it starts. Ranged kills in the simulator resolve before melee engagement, so Katniss frequently eliminates attackers while taking no damage herself. That first-strike capability is the mechanical reason she beats her odds. Her Agility of 88 keeps her mobile enough to hold range, repositioning between shots while slower tributes close distance. Against the field, the bow is not just a weapon — it is a range advantage the engine respects in every single engagement roll.
+Weapon Skill is the most fight-deciding stat in the engine, and Katniss owns the highest value on the entire 60-tribute roster. In practical terms, she wins ranged exchanges against nearly everyone. Only Clove at 97 comes close, and Clove prefers throwing knives at close range, where Katniss can answer from farther out. The bow gives Katniss something no sword or spear can: the ability to end a fight before it starts. Ranged kills in the simulator resolve before melee engagement, so Katniss frequently eliminates attackers while taking no damage herself. That first-strike capability is the mechanical reason she beats her odds. Her Agility of 88 keeps her mobile enough to hold range, repositioning between shots while slower tributes close distance. Against the field, the bow is not just a weapon — it is a range advantage the engine respects in every single engagement roll.
 
 **Her Weakness: Low Charisma Score**
 
@@ -39,7 +40,7 @@ Not all arenas treat Katniss equally. Forests are her kingdom — cover for her 
 
 **The Late Game: Why Katniss Peaks After Day 10**
 
-The average standard game runs into the mid-teens of days, and that timeline is Katniss\'s greatest ally. Early on, Career combat stats dominate — the bloodbath averages around 5 deaths, and the Career pack survives Day 1 intact in roughly 69% of runs. But every day past the first week, the arena stops being a combat problem and becomes a survival problem, and survival is where Katniss is nearly perfect. Hunger, exposure, poison, and hazard events thin the field in ways that reward Survival 97 and Intelligence 85 far more than raw Strength. By the final five, Katniss is usually the best-fed, best-hydrated tribute left, facing opponents weakened by attrition. That is why she takes survival scenarios against Cato 8 times out of 10 despite losing straight fights to him. The Games are a marathon, and she is built for marathons.
+The average standard game runs into the mid-teens of days, and that timeline is Katniss\'s greatest ally. Early on, Career combat stats dominate — the bloodbath averages around 5.6 deaths, and the Career pack survives Day 1 intact in roughly 69% of runs. But every day past the first week, the arena stops being a combat problem and becomes a survival problem, and survival is where Katniss is nearly perfect. Hunger, exposure, poison, and hazard events thin the field in ways that reward Survival 97 and Intelligence 85 far more than raw Strength. By the final five, Katniss is usually the best-fed, best-hydrated tribute left, facing opponents weakened by attrition. That is why she takes survival scenarios against Cato 8 times out of 10 despite losing straight fights to him. The Games are a marathon, and she is built for marathons.
 
 **Matchup Analysis**
 
@@ -50,16 +51,16 @@ Against Cato in direct combat, Katniss loses more often than she wins (Cato\'s S
 Start her away from the Cornucopia — her Stealth of 94 makes the slow start affordable, and skipping the bloodbath preserves her health for the late game. Pair her with one high-loyalty ally like Peeta or Rue rather than a pack; her loyalty holds a duo together but frays in larger groups. Avoid feeding her to Careers in open terrain on Day 1, and never bet against her in any game projected past Day 10. Her one true counter is Foxface, whose Stealth of 99 beats even Katniss\'s 94 in a stealth arms race she can actually lose. Against everyone else, the Girl on Fire is exactly what the [odds](/odds) say she should not be: the favorite.`,
   },
   {
-    id: '2', slug: 'career-tributes-analysis', category: 'analysis', readTime: 10, publishedAt: '2025-01-22', author: 'Arena Analyst',
+    id: '2', slug: 'career-tributes-analysis', category: 'analysis', readTime: 5, publishedAt: '2025-01-22', updatedAt: '2026-12-24', author: 'Arena Analyst',
     featuredImage: '/images/blog/careers.jpg',
     imageAlt: 'Digital painting of Career tributes from Districts 1, 2 and 4 armed with swords and tridents',
     tags: ['careers','district-1','district-2','district-4','strategy'],
     title: 'Career Tributes Dominate: Why Districts 1, 2 & 4 Win Most Simulations',
-    excerpt: 'Career tributes from Districts 1, 2, and 4 win about 29% of all simulator runs — still the strongest district bloc, but no longer a majority. We break down their stats, pack strategies, and the one fatal flaw that always brings them down.',
-    seo: { metaTitle: 'Career Tributes Analysis | Hunger Games Simulator', metaDescription: 'Why Career tributes from Districts 1, 2 and 4 dominate early games: statistical advantages, win rates, and how to beat them in the simulator.', keywords: ['career tributes','hunger games careers','district 1 2 4'] },
+    excerpt: 'Career tributes from Districts 1, 2, and 4 win about 26% of all simulator runs — a strong bloc, though District 12 now wins more on its own. We break down their stats, pack strategies, and the one fatal flaw that always brings them down.',
+    seo: { metaTitle: 'Career Tributes Analysis', metaDescription: 'Why Career tributes from Districts 1, 2 and 4 dominate early games: statistical advantages, win rates, and how to beat them in the simulator.', keywords: ['career tributes','hunger games careers','district 1 2 4'] },
     content: `**The Career Advantage: Training vs. Survival**
 
-When you run 2,000 simulated Hunger Games, a pattern emerges: tributes from Districts 1, 2, and 4 win about 29% of all simulations — the largest share of any district bloc. Their edge is real but smaller than fans expect, because our expanded 37-tribute roster added elite non-Career survivors like Katniss, Finnick, and Johanna who split the field.
+When we ran 10,000 simulated Hunger Games on the 60-tribute roster in December 2026, a pattern emerges: tributes from Districts 1, 2, and 4 win about 26% of all simulations — a large share, though District 12 wins more alone. Their edge is real but smaller than fans expect, because our expanded 60-tribute roster added elite non-Career survivors like Katniss, Finnick, and Johanna who split the field.
 
 **Statistical Breakdown**
 
@@ -71,7 +72,7 @@ Cato is the engine of the pack: Strength 98, Weapon Skill 94, Agility 82 — the
 
 **The Bloodbath Machine: Why Careers Own Day 1**
 
-The Cornucopia bloodbath averages around 5 deaths, and the Careers cause most of them. Childhood training shows up directly in the numbers: their Strength, Weapon Skill and Agility win nearly every Day 1 engagement they choose to take. The Career pack survives the first day fully intact in roughly 69% of runs, an extraordinary figure built on both stats and coordination. Non-Careers have exactly one counter: not being there. Every tribute with elite stealth — Rue at 98, Foxface at 99, Katniss at 94 — treats the bloodbath as optional, and the simulator rewards the decision. The Careers\' Day 1 dominance is real, but it is also the peak of their power curve. Everything after is decline, and the engine knows it.
+The Cornucopia bloodbath averages around 5.6 deaths, and the Careers cause most of them. Childhood training shows up directly in the numbers: their Strength, Weapon Skill and Agility win nearly every Day 1 engagement they choose to take. The Career pack survives the first day fully intact in roughly 69% of runs, an extraordinary figure built on both stats and coordination. Non-Careers have exactly one counter: not being there. Every tribute with elite stealth — Rue at 98, Foxface at 99, Katniss at 94 — treats the bloodbath as optional, and the simulator rewards the decision. The Careers\' Day 1 dominance is real, but it is also the peak of their power curve. Everything after is decline, and the engine knows it.
 
 **The Alliance Paradox**
 
@@ -79,7 +80,7 @@ The Career pack\'s greatest strength is also their biggest vulnerability in our 
 
 **Anatomy of a Betrayal**
 
-Read the Career pack\'s Alliance Loyalty scores and the mid-game collapse stops looking like drama and starts looking like arithmetic: Cato 52, Marvel 58, Glimmer 60, Clove 65 — among the lowest loyalty values on the 37-tribute roster. The engine models alliance stress against remaining tribute count and individual loyalty, so as the field shrinks past Day 4, the math turns on the pack. Four tributes, one Victor — someone always does the calculation. The betrayals rarely happen at the bloodbath. They happen in the quiet days after, over dwindling supplies and fraying nerves, exactly when the Careers\' combat edge has already faded. If you play against Careers, your strategy is patience: survive the first week and let their loyalty stats do your work for you.
+Read the Career pack\'s Alliance Loyalty scores and the mid-game collapse stops looking like drama and starts looking like arithmetic: Cato 52, Marvel 58, Glimmer 60, Clove 65 — among the lowest loyalty values on the 60-tribute roster. The engine models alliance stress against remaining tribute count and individual loyalty, so as the field shrinks past Day 4, the math turns on the pack. Four tributes, one Victor — someone always does the calculation. The betrayals rarely happen at the bloodbath. They happen in the quiet days after, over dwindling supplies and fraying nerves, exactly when the Careers\' combat edge has already faded. If you play against Careers, your strategy is patience: survive the first week and let their loyalty stats do your work for you.
 
 **Cato vs. Finnick: The Ultimate Career Debate**
 
@@ -95,16 +96,16 @@ Non-Career tributes who survive longest typically do so by: avoiding the Cornuco
 
 **Simulator Tips: Playing the Career Game**
 
-Running Careers yourself? Keep the pack together through Day 4 and spend their combat edge early — it is perishable. Never let Cato chase stealth tributes into forest; his Stealth of 58 makes him easy to ambush. Draft Clove as your closer: her knives and Agility of 91 make her lethal in the mid-game hunts. Playing against the pack? Skip the [Cornucopia](/blog/cornucopia-bloodbath-analysis), prioritize Stealth and Survival over combat stats, and draft Beetee — his Intelligence of 99 and trap-crafting specifically punish tributes who solve every problem with a sword. Careers win about 29% of all simulations, the largest share of any bloc. Respect that number, and remember what it implies: more than two-thirds of the time, someone else wins.`,
+Running Careers yourself? Keep the pack together through Day 4 and spend their combat edge early — it is perishable. Never let Cato chase stealth tributes into forest; his Stealth of 58 makes him easy to ambush. Draft Clove as your closer: her knives and Agility of 91 make her lethal in the mid-game hunts. Playing against the pack? Skip the [Cornucopia](/blog/cornucopia-bloodbath-analysis), prioritize Stealth and Survival over combat stats, and draft Beetee — his Intelligence of 99 and trap-crafting specifically punish tributes who solve every problem with a sword. Careers win about 26% of all simulations, a large share, though District 12 wins more alone. Respect that number, and remember what it implies: more than two-thirds of the time, someone else wins.`,
   },
   {
-    id: '3', slug: '74th-hunger-games-recap', category: 'game-recaps', readTime: 12, publishedAt: '2025-02-01', author: 'Capitol Correspondent',
+    id: '3', slug: '74th-hunger-games-recap', category: 'game-recaps', readTime: 5, publishedAt: '2025-02-01', updatedAt: '2026-12-24', author: 'Capitol Correspondent',
     featuredImage: '/images/blog/74th-recap.jpg',
     imageAlt: 'Digital painting of the golden Cornucopia at dawn among the 74th Hunger Games arena ruins',
     tags: ['74th','katniss','peeta','cato','recap'],
     title: '74th Hunger Games Complete Simulation Recap & Analysis',
     excerpt: 'The Games that changed everything. A full simulation replay of the 74th Hunger Games — cornucopia bloodbath, Career pack dominance, the tracker jacker incident, and Katniss and Peeta\'s impossible victory.',
-    seo: { metaTitle: '74th Hunger Games Recap | Hunger Games Simulator', metaDescription: 'Complete 74th Hunger Games simulation replay with day-by-day analysis, key deaths, alliance shifts, and what decided the victor.', keywords: ['74th hunger games','hunger games 74 recap'] },
+    seo: { metaTitle: '74th Hunger Games Recap', metaDescription: 'Complete 74th Hunger Games simulation replay with day-by-day analysis, key deaths, alliance shifts, and what decided the victor.', keywords: ['74th hunger games','hunger games 74 recap'] },
     content: `**The Game That Broke Panem**
 
 Our simulation of the 74th Hunger Games produces dramatic variance across runs, but certain patterns hold remarkably consistent: the Career pack dominates Days 1-4, at least 6 tributes die in the bloodbath, and Katniss almost never engages in direct combat until forced.
@@ -146,13 +147,13 @@ Replaying the 74th in the engine is an exercise in humility about what numbers c
 Load the 74th roster in the [simulator](/simulator) and try the historical setup: Careers at the Cornucopia, Katniss and Rue starting far, Peeta near the Careers as the book describes. Watch how often the shape of the real Games emerges unprompted — the Career sweep at the bloodbath, the quiet middle days, the late alliance. Then change one variable: give Katniss a training-score bump, remove the feast event, or start Thresh closer to the action, and see how fragile the canonical outcome really was. The 74th feels inevitable in retrospect. The simulator\'s great gift is showing you it was anything but — and letting you find the version of the story where someone else walks out of the arena.`,
   },
   {
-    id: '4', slug: 'tribute-power-rankings', category: 'rankings', readTime: 6, publishedAt: '2025-02-10', author: 'Capitol Analyst',
+    id: '4', slug: 'tribute-power-rankings', category: 'rankings', readTime: 5, publishedAt: '2025-02-10', updatedAt: '2026-12-24', author: 'Capitol Analyst',
     featuredImage: '/images/blog/power-rankings.jpg',
     imageAlt: 'Digital painting of a golden tribute power rankings leaderboard rising over a dark arena',
     tags: ['rankings','power','stats','all-tributes'],
-    title: 'Complete Hunger Games Tribute Power Rankings 2025',
+    title: 'Complete Hunger Games Tribute Power Rankings 2026',
     excerpt: 'Every tribute ranked from #1 to #24 using our weighted stat algorithm. Finnick, Katniss, and Cato battle for the top — but who actually wins the most simulations?',
-    seo: { metaTitle: 'Hunger Games Tribute Power Rankings | Simulator', metaDescription: 'All 60 tributes ranked by combat power, survival ability, and simulation win rate — the definitive Hunger Games power rankings.', keywords: ['hunger games tribute rankings','strongest tribute','best tribute'] },
+    seo: { metaTitle: 'Hunger Games Tribute Power Rankings', metaDescription: 'All 60 tributes ranked by combat power, survival ability, and simulation win rate — the definitive Hunger Games power rankings.', keywords: ['hunger games tribute rankings','strongest tribute','best tribute'] },
     content: `**Our Ranking Methodology**
 
 Power rankings in our simulator use a weighted composite score: Weapon Skill (20%) + Survival (20%) + Strength (15%) + Agility (15%) + Intelligence (15%) + Stealth (15%). This weights combat equally with survival, reflecting that winning the Games requires both.
@@ -179,7 +180,7 @@ Haymitch Abernathy ranks higher than many expect at composite 81.8 — primarily
 
 **Rankings vs. Reality: What the Lab Found**
 
-Ten thousand simulations complicate every ranking. The headline finding: Career-district tributes win about 29% of all runs — the largest bloc share, but far from dominance. The bloodbath averages around 5 deaths, and the Career pack survives Day 1 intact roughly 69% of the time, which means their advantage is heavily front-loaded. Games run into the mid-teens of days on average, and the longer a game goes, the worse the composite predicts the winner — survival stats and intelligence start outweighing combat. This is the Foxface effect at scale: tributes built for the long game systematically beat their rankings. It is also why Haymitch\'s Intelligence of 97 and Beetee\'s Intelligence of 99 matter more than their composites suggest. Traps do not care about your Strength score, and the arena does not care about your reputation.
+Ten thousand simulations complicate every ranking. The headline finding: Career-district tributes win about 26% of all runs — a large share, but far from dominance. The bloodbath averages around 5.6 deaths, and the Career pack survives Day 1 intact roughly 69% of the time, which means their advantage is heavily front-loaded. Games run into the mid-teens of days on average, and the longer a game goes, the worse the composite predicts the winner — survival stats and intelligence start outweighing combat. This is the Foxface effect at scale: tributes built for the long game systematically beat their rankings. It is also why Haymitch\'s Intelligence of 97 and Beetee\'s Intelligence of 99 matter more than their composites suggest. Traps do not care about your Strength score, and the arena does not care about your reputation.
 
 **The Loyalty Discount**
 
@@ -194,13 +195,13 @@ Our algorithm\'s weakest-ranked tributes (Mags, Annie, Wiress) consistently outp
 Treat the power rankings as a starting point, not a verdict. Drafting for a standard game? Take the best composite available — [Katniss](/blog/katniss-everdeen-tribute-guide) at 89.4 is the strongest single pick in the pool. Playing a long-format game? Target Foxface, Haymitch or Beetee and let attrition do the work. Facing a Career-heavy field? Prioritize Stealth above 90 and skip the bloodbath entirely. And always check the arena: the rankings assume neutral terrain, but a [forest map](/arena-builder) is worth a full tier to Katniss, and a water-heavy map transforms Finnick from great to unbeatable. The numbers are honest. The context is everything — which is exactly why we publish the methodology alongside the list.`,
   },
   {
-    id: '5', slug: 'quarter-quell-75th-breakdown', category: 'game-recaps', readTime: 11, publishedAt: '2025-02-20', author: 'Arena Analyst',
+    id: '5', slug: 'quarter-quell-75th-breakdown', category: 'game-recaps', readTime: 5, publishedAt: '2025-02-20', updatedAt: '2026-12-24', author: 'Arena Analyst',
     featuredImage: '/images/blog/75th-quell.jpg',
     imageAlt: 'Aerial digital painting of the 75th Hunger Games clock arena divided into twelve zones',
     tags: ['quarter-quell','75th','finnick','johanna','katniss'],
     title: 'Quarter Quell Breakdown: The Most Dangerous Arena Ever Simulated',
     excerpt: 'The 75th Hunger Games Quarter Quell arena scores 98/100 on our Danger Meter — the highest we\'ve ever seen. Clock arena, past victors, and Beetee\'s lightning plan.',
-    seo: { metaTitle: 'Quarter Quell 75th Analysis | Hunger Games Simulator', metaDescription: 'Complete simulation analysis of the 75th Quarter Quell clock arena: zone-by-zone breakdown, victor alliances, and winning strategies.', keywords: ['quarter quell','75th hunger games','clock arena'] },
+    seo: { metaTitle: 'Quarter Quell 75th Analysis', metaDescription: 'Complete simulation analysis of the 75th Quarter Quell clock arena: zone-by-zone breakdown, victor alliances, and winning strategies.', keywords: ['quarter quell','75th hunger games','clock arena'] },
     content: `**The Most Complex Arena in Games History**
 
 The 75th Hunger Games Quarter Quell arena is unlike anything that came before it. Our Danger Meter rates it 98/100 — the highest score we assign, reserved for arenas with multiple simultaneous hazard types that can kill even the strongest tributes.
@@ -223,11 +224,11 @@ The lightning tree sequence — Beetee's plan to electrocute tributes through wi
 
 **The Alliance Web: Why Loyalty Scores Decide the Quell**
 
-The 75th Games breaks normal alliance math because every tribute already knows each other — and more importantly, knows who they can trust. Our engine models this through Alliance Loyalty scores, and the Quell roster splits into two sharply opposed webs. On one side sits the rebel alliance: Finnick (88), Mags (99), Annie (95), Beetee (85), and Wiress (90). These are some of the highest loyalty scores in our entire 37-tribute roster, and in simulations they hold together far longer than typical Games alliances, sharing supplies and warning each other about clock sector rotations. Katniss and Peeta (98) anchor a second node that usually merges with the first by the mid-game. On the other side, the Career victors — Enobaria (48), Brutus (55), Cashmere (60), and Gloss (58) — carry the lowest loyalty scores in the field. Their pack looks terrifying on paper but fractures early in most runs, with members turning on each other the moment supplies run thin. If you want to understand why the Careers underperform their combat stats in Quell simulations, start here: loyalty, not strength, decides who survives the second week.
+The 75th Games breaks normal alliance math because every tribute already knows each other — and more importantly, knows who they can trust. Our engine models this through Alliance Loyalty scores, and the Quell roster splits into two sharply opposed webs. On one side sits the rebel alliance: Finnick (88), Mags (99), Annie (95), Beetee (85), and Wiress (90). These are some of the highest loyalty scores in our entire 60-tribute roster, and in simulations they hold together far longer than typical Games alliances, sharing supplies and warning each other about clock sector rotations. Katniss and Peeta (98) anchor a second node that usually merges with the first by the mid-game. On the other side, the Career victors — Enobaria (48), Brutus (55), Cashmere (60), and Gloss (58) — carry the lowest loyalty scores in the field. Their pack looks terrifying on paper but fractures early in most runs, with members turning on each other the moment supplies run thin. If you want to understand why the Careers underperform their combat stats in Quell simulations, start here: loyalty, not strength, decides who survives the second week.
 
 **Career Victors in a Field of Champions**
 
-In a normal Games, Career districts 1, 2, and 4 win a combined share of about 29% of our simulated runs — formidable, but far from the dominance Capitol propaganda suggests. In the Quarter Quell, even that edge erodes, because every tribute in the arena is a trained killer. Enobaria brings Strength 90 and Weapon Skill 92, Brutus brings Strength 88 and Weapon Skill 92, Cashmere brings Weapon Skill 88 with Charisma 90, and Gloss brings Weapon Skill 90 — genuinely elite combat profiles. But combat profiles win bloodbaths, not Quells. Against victors who have already survived one arena, raw fighting stats matter less than adaptability, and the Career victors' low loyalty scores mean they cannot count on each other when the clock sectors turn hostile. Watch their alliance in your simulations: it usually holds through the bloodbath, then quietly dies somewhere around Day 4.
+In a normal Games, Career districts 1, 2, and 4 win a combined share of about 26% of our simulated runs — formidable, but far from the dominance Capitol propaganda suggests. In the Quarter Quell, even that edge erodes, because every tribute in the arena is a trained killer. Enobaria brings Strength 90 and Weapon Skill 92, Brutus brings Strength 88 and Weapon Skill 92, Cashmere brings Weapon Skill 88 with Charisma 90, and Gloss brings Weapon Skill 90 — genuinely elite combat profiles. But combat profiles win bloodbaths, not Quells. Against victors who have already survived one arena, raw fighting stats matter less than adaptability, and the Career victors' low loyalty scores mean they cannot count on each other when the clock sectors turn hostile. Watch their alliance in your simulations: it usually holds through the bloodbath, then quietly dies somewhere around Day 4.
 
 **Reading the Clock: Sector by Sector**
 
@@ -242,13 +243,13 @@ First, always run the Quell with the full victor pool; removing tributes collaps
 Ask our regular users which scenario they run most, and the Quarter Quell wins by a wide margin. The reason is structural: the compressed stat range means no tribute is ever safe and no tribute is ever hopeless, so every day produces genuine surprises. Alliance betrayals carry real weight because the betrayed are characters you know. Sponsor gifts swing outcomes because Charisma scores are high across the board. And Beetee's endgame plan gives every long simulation a potential thunderclap finish. If you are new to the simulator and want one scenario that shows off everything the engine can do — hazards, alliances, sponsors, traps, and slow-burn strategy — run the [75th Games](/simulator) first.`,
   },
   {
-    id: '6', slug: 'odds-calculator-guide', category: 'strategy', readTime: 5, publishedAt: '2025-03-01', author: 'Capitol Odds Bureau',
+    id: '6', slug: 'odds-calculator-guide', category: 'strategy', readTime: 5, publishedAt: '2025-03-01', updatedAt: '2026-12-24', author: 'Capitol Odds Bureau',
     featuredImage: '/images/blog/odds-guide.jpg',
     imageAlt: 'Digital illustration of glowing betting odds bars rising over a dark Hunger Games arena',
     tags: ['odds','calculator','probability','strategy'],
-    title: 'How to Use the Hunger Games Odds Calculator',
+    title: 'How Hunger Games Victory Odds Are Calculated',
     excerpt: 'Master our odds calculator. Learn how victory probability is computed, what the dark horse indicator means, and how adjusting the tribute pool shifts odds dramatically.',
-    seo: { metaTitle: 'How Hunger Games Victory Odds Are Calculated | Simulator', metaDescription: 'Complete guide to our Hunger Games victory odds calculator: how odds are computed, what moves them, and how to read dark horse signals.', keywords: ['how victory odds are calculated','tribute victory probability explained'] },
+    seo: { metaTitle: 'How Hunger Games Victory Odds Are Calculated', metaDescription: 'Complete guide to our Hunger Games victory odds calculator: how odds are computed, what moves them, and how to read dark horse signals.', keywords: ['how victory odds are calculated','tribute victory probability explained'] },
     content: `**How Victory Odds Are Calculated**
 
 Our odds calculator uses a weighted stat formula to determine each tribute's base power score: Weapon Skill (20%) + Survival (20%) + Strength (15%) + Agility (15%) + Intelligence (15%) + Stealth (15%). Each tribute's score is then divided by the total pool score to produce a percentage.
@@ -275,7 +276,7 @@ The first thing to understand is that every percentage on the board is a share o
 
 **The Career Question: Why 29% Changes Everything**
 
-New users almost always overrate the Career pack, so here is the number that recalibrates everything: across our Simulation Lab's 10,000 runs, tributes from Career districts 1, 2, and 4 win a combined share of about 29% of standard games. That is formidable — nearly a third of all victories from three districts — but it is not the steamroller Capitol propaganda implies. More than two-thirds of simulated Games are won by non-Careers. When the calculator shows Cato, Clove, and their allies splitting roughly a third of the board while thirty-plus other tributes share the rest, the model is telling the truth. The practical takeaway: never build a strategy around "the Careers will win." Build it around which specific non-Career has the stealth and survival profile to outlast them.
+New users almost always overrate the Career pack, so here is the number that recalibrates everything: across our Simulation Lab's 10,000 runs, tributes from Career districts 1, 2, and 4 win a combined share of about 26% of standard games. That is formidable — about a quarter of all victories from three districts — but it is not the steamroller Capitol propaganda implies. More than two-thirds of simulated Games are won by non-Careers. When the calculator shows Cato, Clove, and their allies splitting roughly a quarter of the board while thirty-plus other tributes share the rest, the model is telling the truth. The practical takeaway: never build a strategy around "the Careers will win." Build it around which specific non-Career has the stealth and survival profile to outlast them.
 
 **Why Weapon Skill and Survival Carry the Formula**
 
@@ -290,7 +291,7 @@ The Dark Horse indicator deserves a deeper look because it finds value the raw o
 Here is how experienced users combine the calculator with the rest of the site. Step one: check the odds board for your pool and note the tiers — who leads, who lurks. Step two: use the pool filter to test scenarios, like removing the Career pack or isolating a single district. Step three: run the [full simulator](/simulator) for narrative detail the odds cannot give you — alliances, betrayals, hazard luck, sponsor gifts. Step four: when you want truth instead of story, open the [Simulation Lab](/simulation-lab) and run ten thousand games; the Lab's win rates are the final word on any strategic question. Odds tell you who should win. The simulator tells you how. The Lab tells you how often.`,
   },
   {
-    id: '7', slug: 'rue-tribute-profile', category: 'tribute-guides', readTime: 7, publishedAt: '2025-03-10', author: 'Arena Analyst',
+    id: '7', slug: 'rue-tribute-profile', category: 'tribute-guides', readTime: 5, publishedAt: '2025-03-10', updatedAt: '2026-12-24', author: 'Arena Analyst',
     featuredImage: '/images/blog/rue-profile.jpeg',
     imageAlt: 'Digital painting of Rue hiding among giant sunflowers in the Hunger Games arena',
     tags: ['rue','district-11','stealth','youngest','katniss-alliance'],
@@ -338,7 +339,7 @@ To see Rue at her best, set up the conditions her build was made for. Choose for
 Rue's arc is the emotional hinge of the entire 74th Games: the moment Katniss covers her body in flowers, the Games stop being entertainment and become an atrocity. Our simulator cannot model grief, but it models consequence — District 11's fury, the sponsors' discomfort, the crack in the Capitol's narrative. Rue matters to the books far beyond her stat line, and she matters to the simulator the same way: she is proof that the Games are not only won by the strong. Every time a simulation carries her into the final days on nothing but stealth, speed, and plant lore, the engine is telling Suzanne Collins's truth back to us — that the smallest tribute can expose the biggest lie.`,
   },
   {
-    id: '8', slug: 'finnick-odair-profile', category: 'tribute-guides', readTime: 8, publishedAt: '2025-03-18', author: 'Arena Analyst',
+    id: '8', slug: 'finnick-odair-profile', category: 'tribute-guides', readTime: 5, publishedAt: '2025-03-18', updatedAt: '2026-12-24', author: 'Arena Analyst',
     featuredImage: '/images/blog/finnick-profile.jpg',
     imageAlt: "Digital painting of Finnick Odair's golden trident rising from stormy ocean waves",
     tags: ['finnick','district-4','victor','trident','youngest-victor'],
@@ -386,13 +387,13 @@ No profile is complete without weaknesses, and Finnick's are real. His Intellige
 A few practical tips for Finnick users. First, favor water-heavy or coastal arena designs, where his District 4 background turns hazards into highways. Second, run long games — his sponsor economy needs days to compound, and short sprints waste his best stat. Third, include Mags and Annie in the pool; the District 4 alliance is one of the most stable in the system and it supercharges all three. Fourth, watch the late game rather than the bloodbath: Finnick's highlight reel starts around Day 8, when everyone else is starving and he is still receiving parachutes. And finally, if you want to see him tested, put him in a [Quarter Quell pool](/blog/quarter-quell-75th-breakdown) against the other victors — it is the only field where his advantages stop looking unfair.`,
   },
   {
-    id: '9', slug: 'district-12-complete-guide', category: 'district-profiles', readTime: 9, publishedAt: '2025-03-25', author: 'Capitol Correspondent',
+    id: '9', slug: 'district-12-complete-guide', category: 'district-profiles', readTime: 5, publishedAt: '2025-03-25', updatedAt: '2026-12-24', author: 'Capitol Correspondent',
     featuredImage: '/images/blog/district-12.jpg',
     imageAlt: 'Digital painting of the District 12 coal mining town glowing at dusk',
     tags: ['district-12','katniss','peeta','haymitch','coal'],
     title: 'District 12 Complete Guide: The Poorest District With the Best Victors',
     excerpt: 'District 12 has a Wealth Level of 15/100 and Capitol Loyalty of just 20. Yet it produced three of the most legendary tributes in Games history. Here\'s why.',
-    seo: { metaTitle: 'District 12 Complete Guide | Hunger Games Simulator', metaDescription: 'Complete guide to District 12: its tributes, coal-mining history, wealth and loyalty ratings, and simulation performance data.', keywords: ['district 12 hunger games','district 12 tributes'] },
+    seo: { metaTitle: 'District 12 Complete Guide', metaDescription: 'Complete guide to District 12: its tributes, coal-mining history, wealth and loyalty ratings, and simulation performance data.', keywords: ['district 12 hunger games','district 12 tributes'] },
     content: `**The Poorest District, The Best Story**
 
 District 12 sits at the bottom of every economic metric in Panem. Wealth Level 15. Capitol Loyalty 20. Average Training Score 6.5. And yet, District 12 has produced three of the most legendary tributes in Games history: Haymitch Abernathy, Katniss Everdeen, and Peeta Mellark.
@@ -444,7 +445,7 @@ There is a reason the Capitol bombed District 12 to ash. It was never about mili
 That is the deeper truth our simulator keeps rediscovering. The eight-stat system was designed to be neutral, but it consistently rewards lived experience over manufactured training. Every time Katniss outlasts a Career pack, the engine retells the books' central story: the Capitol can control the arena, but it cannot control what poverty teaches.`,
   },
   {
-    id: '10', slug: 'best-simulator-strategies', category: 'strategy', readTime: 8, publishedAt: '2025-04-01', author: 'Arena Analyst',
+    id: '10', slug: 'best-simulator-strategies', category: 'strategy', readTime: 5, publishedAt: '2025-04-01', updatedAt: '2026-12-24', author: 'Arena Analyst',
     featuredImage: '/images/blog/strategies.jpg',
     imageAlt: 'Digital illustration of Hunger Games simulator strategy with glowing tribute tokens on a war table',
     tags: ['strategy','tips','simulator','guide','winning'],
@@ -510,13 +511,13 @@ After thousands of runs, nearly every victor falls into one of three archetypes.
 Most players default to drafting Killers. The data says Survivors win more often in standard-length games, and Schemers produce the most memorable upsets. The strongest custom roster you can build includes one of each — then the archetypes collide, and the Games decide which philosophy was right.`,
   },
   {
-    id: '11', slug: 'cornucopia-bloodbath-analysis', category: 'analysis', readTime: 7, publishedAt: '2025-04-08', author: 'Arena Analyst',
+    id: '11', slug: 'cornucopia-bloodbath-analysis', category: 'analysis', readTime: 5, publishedAt: '2025-04-08', updatedAt: '2026-12-24', author: 'Arena Analyst',
     featuredImage: '/images/blog/cornucopia.jpg',
     imageAlt: 'Tributes sprinting toward the golden Cornucopia during the Hunger Games bloodbath',
     tags: ['cornucopia','bloodbath','day-1','statistics','deaths'],
     title: 'Cornucopia Bloodbath Analysis: What Really Happens on Day 1',
     excerpt: 'Day 1 at the Cornucopia claims 3-8 tributes in every simulation. We analyzed 1,000 runs to find out who survives, who dies, and what stats matter most in those first 60 seconds.',
-    seo: { metaTitle: 'Cornucopia Bloodbath Analysis | Hunger Games Simulator', metaDescription: 'Statistical analysis of Day 1 Cornucopia bloodbath patterns across thousands of simulations: death rates, survivor profiles, and optimal choices.', keywords: ['cornucopia bloodbath statistics','day 1 hunger games deaths'] },
+    seo: { metaTitle: 'Cornucopia Bloodbath Analysis', metaDescription: 'Statistical analysis of Day 1 Cornucopia bloodbath patterns across thousands of simulations: death rates, survivor profiles, and optimal choices.', keywords: ['cornucopia bloodbath statistics','day 1 hunger games deaths'] },
     content: `**1,000 Simulations: What the Data Shows**
 
 After analyzing 1,000 complete simulation runs, the Cornucopia bloodbath data tells a consistent story: Day 1 averages about 5 deaths, the Career pack survives the bloodbath intact roughly 69% of the time, and the safest strategy (by far) is Foxface's approach — take nothing and run.
@@ -568,12 +569,12 @@ You do not have to take our data on faith. The [1v1 Fight Simulator](/fight) let
 The most instructive test is the simplest: run ten fights between a Career and Foxface in Combat mode, then ten in Survival mode. The split will teach you more about bloodbath strategy than any article can. Combat is the Career pack's home turf. Everything else belongs to the Ghosts.`,
   },
   {
-    id: '12', slug: 'foxface-stealth-guide', category: 'tribute-guides', readTime: 6, publishedAt: '2025-04-15', author: 'Arena Analyst',
+    id: '12', slug: 'foxface-stealth-guide', category: 'tribute-guides', readTime: 5, publishedAt: '2025-04-15', updatedAt: '2026-12-24', author: 'Arena Analyst',
     featuredImage: '/images/blog/foxface-guide.jpg',
     imageAlt: 'Digital painting of Foxface slipping through shadows beside a feast table',
     tags: ['foxface','district-5','stealth','strategy','intelligence'],
     title: 'Foxface: The Stealth God Who Never Fought Anyone',
-    excerpt: 'Stealth 99. Intelligence 98. Survival 95. Foxface has never won a direct combat encounter in our simulator — yet she consistently outlasts the majority of our 37-tribute field. How?',
+    excerpt: 'Stealth 99. Intelligence 98. Survival 95. Foxface has never won a direct combat encounter in our simulator — yet she consistently outlasts the majority of our 60-tribute field. How?',
     seo: { metaTitle: 'Foxface: Winning Without Fighting — Stealth Analysis', metaDescription: 'Complete Foxface guide: how the stealthiest tribute survives without fighting, evasion tactics, and simulator win patterns.', keywords: ['foxface hunger games','foxface stealth strategy'] },
     content: `**The No-Combat Playbook**
 
@@ -603,7 +604,7 @@ The difference shows in their win conditions. Foxface wins alone: her Alliance L
 
 **Why Loyalty 40 Is Her Superpower**
 
-Alliance Loyalty 40 is one of the lowest scores among competing tributes on the entire 37-tribute roster, and it is the most misunderstood stat in the game. Players see a low number and read weakness. The engine reads freedom. Every alliance in the simulator is a risk contract: shared supplies, shared shelter, shared enemies. When the Career pack fractures — and it always fractures — every allied tribute pays the price in betrayal events.
+Alliance Loyalty 40 is one of the lowest scores among competing tributes on the entire 60-tribute roster, and it is the most misunderstood stat in the game. Players see a low number and read weakness. The engine reads freedom. Every alliance in the simulator is a risk contract: shared supplies, shared shelter, shared enemies. When the Career pack fractures — and it always fractures — every allied tribute pays the price in betrayal events.
 
 Foxface pays nothing, because she signed nothing. Compare her to Peeta, whose Alliance Loyalty 98 makes him the glue of every team he joins — and a victim of every team's collapse. Or Rue, whose 97 binds her to Katniss through the most beautiful and most dangerous bond in the arena. Foxface's 40 is not a character flaw. It is a strategic choice the numbers make for her: no allies, no betrayals, no shared fate. In a game where trust gets you killed, the tribute who trusts no one has already won half the battle.
 
@@ -626,11 +627,11 @@ Want to test whether Foxface's build is optimal? The [Custom Tribute Creator](/c
 The creator also settles the great debate: could anyone beat Foxface at her own game? Build a tribute with Stealth 99, Intelligence 99, and nothing else, then run a hundred games with both in the pool. Our money is still on Foxface — the original has something no slider can replicate. But the only way to know is to run the Games.`,
   },
   {
-    id: '13', slug: 'all-districts-hunger-games-guide', category: 'district-profiles', readTime: 15, publishedAt: '2025-04-22', author: 'Capitol Correspondent',
+    id: '13', slug: 'all-districts-hunger-games-guide', category: 'district-profiles', readTime: 5, publishedAt: '2025-04-22', updatedAt: '2026-12-24', author: 'Capitol Correspondent',
     featuredImage: '/images/blog/all-districts.jpg',
     imageAlt: 'Digital painting of all twelve districts of Panem shown as glowing industry panels',
     tags: ['districts','all-districts','panem','guide','rankings'],
-    title: 'Complete Guide to All 13 Districts of Panem — Wealth, Loyalty & Victor History',
+    title: 'Panem Districts Explained: Industry, Wealth & Loyalty',
     excerpt: 'Every district ranked and analyzed. From District 1\'s 92/100 Wealth to District 12\'s 15/100. Victor counts, tribute stats, and Capitol loyalty scores for all 13 districts.',
     seo: { metaTitle: 'Panem Districts Explained: Industry, Wealth & Capitol Loyalty', metaDescription: 'Complete guide to all districts of Panem: industry, wealth, Capitol loyalty, notable tributes, and simulator performance data.', keywords: ['panem districts','hunger games districts guide','all districts'] },
     content: `**The Economics of Survival: Why Districts Are Not Equal**
@@ -639,7 +640,7 @@ The thirteen districts of Panem are designed by the Capitol to be unequal. This 
 
 **The Career Districts: 1, 2, and 4**
 
-Districts 1, 2, and 4 collectively win about 29% of all simulations — the strongest bloc, but the expanded 37-tribute field keeps them well short of a majority. District 1 (Luxury) and District 2 (Masonry/Weapons) have the highest Capitol Loyalty scores (88 and 92 respectively), reflecting their privileged status. District 4 (Fishing) adds water-survival expertise that makes their tributes particularly dangerous in coastal arenas.
+Districts 1, 2, and 4 collectively win about 26% of all simulations — the strongest bloc, but the expanded 60-tribute field keeps them well short of a majority. District 1 (Luxury) and District 2 (Masonry/Weapons) have the highest Capitol Loyalty scores (88 and 92 respectively), reflecting their privileged status. District 4 (Fishing) adds water-survival expertise that makes their tributes particularly dangerous in coastal arenas.
 
 **The Middle Districts: 3, 5, 6, 7, 8**
 
@@ -671,7 +672,7 @@ In the simulator, District 4 tributes have a hidden advantage the other Careers 
 
 **District 3: Brains as a Weapon System**
 
-If District 4 is the most versatile Career district, District 3 is the most dangerous non-Career district, and the reason is two tributes: Beetee with Intelligence 99 — the highest single stat on the entire 37-tribute roster — and Wiress at Intelligence 98. No amount of sword training helps when the arena itself becomes the weapon.
+If District 4 is the most versatile Career district, District 3 is the most dangerous non-Career district, and the reason is two tributes: Beetee with Intelligence 99 — the highest single stat on the entire 60-tribute roster — and Wiress at Intelligence 98. No amount of sword training helps when the arena itself becomes the weapon.
 
 District 3's philosophy is the purest underdog strategy: you cannot match Career Strength, so you change what Strength means. Beetee's wire trap in the 75th Games killed tributes who never saw him. In our simulator, Intelligence-driven trap events let District 3 tributes eliminate Careers without entering combat range — the scenario Career academies never train for. The counter is brutal: kill the thinkers early. In most simulations, Beetee either dies in the opening days or wins the whole Games. There is no middle ground for geniuses.
 
@@ -688,7 +689,7 @@ Here is the [ultimate custom simulation](/simulator): one champion per district,
 The final three are almost always a Career, a survivor, and a schemer — the district system compressing into the three winning archetypes. Sometimes it is Cato, Katniss, and Beetee recreating the 74th Games' endgame. Sometimes District 4's versatility or District 3's traps break the script. The fantasy draft proves it fast: Panem's inequality is not background lore. It is the engine of every Games ever fought.`,
   },
   {
-    id: '14', slug: 'haymitch-abernathy-guide', category: 'tribute-guides', readTime: 9, publishedAt: '2026-05-12', author: 'Arena Analyst',
+    id: '14', slug: 'haymitch-abernathy-guide', category: 'tribute-guides', readTime: 2, publishedAt: '2026-05-12', updatedAt: '2026-12-24', author: 'Arena Analyst',
     featuredImage: '/images/blog/haymitch-guide.jpg',
     imageAlt: "Digital painting of Haymitch Abernathy raising a goblet in the dark victors' lounge",
     tags: ['haymitch','district-12','50th-games','intelligence','strategy'],
@@ -724,7 +725,7 @@ Haymitch's Alliance Loyalty of 88 is among the highest we assign, reflecting his
 To maximize Haymitch's odds: run a large field (more tributes = more combat attrition among his rivals), choose a hazard-heavy arena where his Intelligence 97 dominates, and keep Beetee out of the pool (the only tribute who out-thinks him). In this configuration, Haymitch wins approximately 11% of simulations — nearly triple his baseline odds.`,
   },
   {
-    id: '15', slug: 'johanna-mason-profile', category: 'tribute-guides', readTime: 8, publishedAt: '2026-06-03', author: 'Arena Analyst',
+    id: '15', slug: 'johanna-mason-profile', category: 'tribute-guides', readTime: 2, publishedAt: '2026-06-03', updatedAt: '2026-12-24', author: 'Arena Analyst',
     featuredImage: '/images/blog/johanna-guide.jpg',
     imageAlt: 'Digital painting of Johanna Mason gripping an axe in a rain-soaked forest arena',
     tags: ['johanna','district-7','victor','axes','psychological-warfare'],
@@ -756,13 +757,13 @@ In 500 direct combat simulations, Cato wins 61% — his Strength 98 and Weapon S
 Our composite ranks Johanna at 84.1 — strong, but our lab data suggests she outperforms even that. The reason: the psychological warfare modifier and her deception profile (high Charisma masking high combat stats) mean opponents consistently underestimate her in alliance-phase events. She is, statistically, the tribute most likely to win a Games she was never supposed to survive.`,
   },
   {
-    id: '16', slug: 'arena-design-strategy-guide', category: 'strategy', readTime: 10, publishedAt: '2026-07-20', author: 'Capitol Analyst',
+    id: '16', slug: 'arena-design-strategy-guide', category: 'strategy', readTime: 2, publishedAt: '2026-07-20', updatedAt: '2026-12-24', author: 'Capitol Analyst',
     featuredImage: '/images/blog/arena-design.jpg',
     imageAlt: 'Concept art of a Hunger Games arena with desert, jungle, tundra and volcanic zones',
     tags: ['arena','strategy','gamemaker','hazards','terrain','custom'],
     title: 'Arena Design Strategy: How Terrain and Hazards Decide Who Wins',
     excerpt: 'The arena is the 25th tribute. Our lab data proves terrain and hazard choices shift win rates by up to 40%. Here\u2019s how to design arenas that favor your favorite tributes.',
-    seo: { metaTitle: 'Arena Design Strategy Guide | Hunger Games Simulator', metaDescription: 'How arena terrain, weather, and hazards shift tribute win rates: data-driven arena design strategy from the Simulation Lab.', keywords: ['hunger games arena design','arena strategy','simulator arena guide'] },
+    seo: { metaTitle: 'Arena Design Strategy Guide', metaDescription: 'How arena terrain, weather, and hazards shift tribute win rates: data-driven arena design strategy from the Simulation Lab.', keywords: ['hunger games arena design','arena strategy','simulator arena guide'] },
     content: `**The Arena Is the 25th Tribute**
 
 Every Games has 24 tributes and one arena — and our lab data shows the arena matters almost as much as the roster. Across 10,000 simulations, switching from a forest arena to an open-plains arena shifts the overall winner distribution by up to 40%. Terrain, weather, resources, and hazards interact with tribute stats in ways that reward completely different play styles.
@@ -792,13 +793,13 @@ Weather and resource scarcity don't kill tributes directly — they extend the G
 The practical guide: Katniss wants forest with moderate hazards. Finnick wants water. Foxface wants forest with scarce resources and maximum duration. Cato wants open terrain with abundant resources and minimal hazards. Beetee wants maximum hazards in any terrain. Use the Arena Builder to test your design, then validate it in the Simulation Lab with 1,000 runs before you commit to a full custom Games.`,
   },
   {
-    id: '17', slug: 'simulation-engine-methodology', category: 'analysis', readTime: 11, publishedAt: '2026-09-02', author: 'Arena Analyst',
+    id: '17', slug: 'simulation-engine-methodology', category: 'analysis', readTime: 3, publishedAt: '2026-09-02', updatedAt: '2026-12-24', author: 'Arena Analyst',
     featuredImage: '/images/blog/methodology.jpg',
     imageAlt: 'Digital illustration of the simulation engine methodology with holographic charts',
     tags: ['methodology','engine','transparency','statistics','how-it-works'],
     title: 'Inside the Engine: How Our Hunger Games Simulator Actually Works',
     excerpt: 'Full transparency: the exact stat weights, event types, randomness model, and validation process behind every simulation on this site. No black boxes.',
-    seo: { metaTitle: 'Simulation Engine Methodology | Hunger Games Simulator', metaDescription: 'Transparent breakdown of our Hunger Games simulation engine: stat weights, event systems, randomness model, and validation results.', keywords: ['hunger games simulator engine','simulation methodology','how simulator works'] },
+    seo: { metaTitle: 'Simulation Engine Methodology', metaDescription: 'Transparent breakdown of our Hunger Games simulation engine: stat weights, event systems, randomness model, and validation results.', keywords: ['hunger games simulator engine','simulation methodology','how simulator works'] },
     content: `**Why We Publish Our Methodology**
 
 Most fan simulators are black boxes — you click a button and a winner appears. We built this site differently. Every number on this site, from victory odds to power rankings to the blog's statistical claims, comes from a documented methodology. This article is the complete technical breakdown of how the engine works.
@@ -832,13 +833,13 @@ We validate the engine two ways. First, narrative validation: does the 74th Game
 We're transparent about what the engine doesn't model: political decisions (the berry moment), Gamemaker favoritism, and character growth across a Games. These are narrative elements, not stat-resolvable events. Our results are the most likely statistical outcomes of the arena as a physical system — the story around them is yours to imagine.`,
   },
   {
-    id: '18', slug: 'sunrise-on-the-reaping-50th-games-guide', category: 'game-recaps', readTime: 11, publishedAt: '2026-10-01', author: 'Capitol Correspondent',
+    id: '18', slug: 'sunrise-on-the-reaping-50th-games-guide', category: 'game-recaps', readTime: 3, publishedAt: '2026-10-01', updatedAt: '2026-12-24', author: 'Capitol Correspondent',
     featuredImage: '/images/blog/sunrise-reaping.jpg',
     imageAlt: 'Digital painting of sunrise over the reaping square with the glass reaping bowl',
     tags: ['sunrise-on-the-reaping','50th-games','haymitch','second-quarter-quell','maysilee-donner'],
     title: 'Sunrise on the Reaping: The 50th Hunger Games & Second Quarter Quell Explained',
     excerpt: 'Twice the tributes. Double the terror. Everything you need to know about the 50th Hunger Games — the Second Quarter Quell where a 16-year-old Haymitch Abernathy out-thought the entire arena.',
-    seo: { metaTitle: 'Sunrise on the Reaping: 50th Hunger Games Guide | Simulator', metaDescription: 'Complete guide to the 50th Hunger Games Second Quarter Quell: the twist, the arena, Haymitch\u2019s victory, and how to simulate it.', keywords: ['sunrise on the reaping','50th hunger games','second quarter quell','haymitch 50th games'] },
+    seo: { metaTitle: 'Sunrise on the Reaping: 50th Hunger Games Guide', metaDescription: 'Complete guide to the 50th Hunger Games Second Quarter Quell: the twist, the arena, Haymitch\u2019s victory, and how to simulate it.', keywords: ['sunrise on the reaping','50th hunger games','second quarter quell','haymitch 50th games'] },
     content: `**The Quell That Doubled the Horror**
 
 The Second Quarter Quell — the 50th Hunger Games — carried the cruelest twist the Capitol ever devised: twice the number of tributes. Forty-eight children sent into the arena instead of twenty-four. It is the subject of Sunrise on the Reaping, the 2025 prequel novel that finally tells the full story of the Games where Haymitch Abernathy became a victor at sixteen.
@@ -868,7 +869,7 @@ Maysilee Donner, the merchant-class girl from District 12, was Haymitch\u2019s c
 Our 50th Games simulator edition recreates the Second Quarter Quell with an expanded roster built for double-tribute chaos: 24 tributes including Haymitch and Maysilee, a high danger rating, and the force-field arena hazards. Because larger fields change the mathematics of survival — more combat events, more attrition among favorites, more room for intelligent underdogs — the 50th edition plays very differently from the 74th. Read our companion strategy guide for how to build a winning 50th Games run, and check the odds calculator to see how doubling the field shifts every tribute\u2019s chances.`,
   },
   {
-    id: '19', slug: 'maysilee-donner-tribute-guide', category: 'tribute-guides', readTime: 8, publishedAt: '2026-10-03', author: 'Arena Analyst',
+    id: '19', slug: 'maysilee-donner-tribute-guide', category: 'tribute-guides', readTime: 3, publishedAt: '2026-10-03', updatedAt: '2026-12-24', author: 'Arena Analyst',
     featuredImage: '/images/blog/maysilee-donner.jpg',
     imageAlt: 'Digital painting memorial of Maysilee Donner with blowgun darts and jungle flowers',
     tags: ['maysilee-donner','district-12','50th-games','sunrise-on-the-reaping','tribute-guide'],
@@ -889,7 +890,7 @@ Maysilee\u2019s signature weapon was the blowgun: silent, precise, and perfect f
 
 **How We Score Maysilee**
 
-Our composite places Maysilee in the strong mid-tier of the 37-tribute field, and the shape of her profile is what matters: Survival 90, Intelligence 86, Stealth 88, Alliance Loyalty 90. She is built like a smaller, more loyal version of the classic underdog-survivor archetype — closer to Rue\u2019s profile than to Katniss\u2019s, but with meaningfully better combat stats than Rue. Her weaknesses are honest ones: Strength 68 means she loses almost any direct fight she cannot avoid, which is exactly why her optimal play is avoidance.
+Our composite places Maysilee in the strong mid-tier of the 60-tribute field, and the shape of her profile is what matters: Survival 90, Intelligence 86, Stealth 88, Alliance Loyalty 90. She is built like a smaller, more loyal version of the classic underdog-survivor archetype — closer to Rue\u2019s profile than to Katniss\u2019s, but with meaningfully better combat stats than Rue. Her weaknesses are honest ones: Strength 68 means she loses almost any direct fight she cannot avoid, which is exactly why her optimal play is avoidance.
 
 **The Haymitch Alliance: By the Numbers**
 
@@ -904,7 +905,7 @@ The most interesting matchup for Maysilee is not a Career — it is Foxface. Bot
 Maysilee is now in our tribute database with a full profile page — stats, bio, strategy tags, and live victory odds. Add her to any custom roster, or run the 50th Games edition where she belongs. Pair her with Haymitch for the canon alliance, keep her out of the Cornucopia bloodbath, and let her stealth and loyalty do what brute force cannot.`,
   },
   {
-    id: '20', slug: '50th-games-simulator-strategy', category: 'strategy', readTime: 9, publishedAt: '2026-10-05', author: 'Arena Analyst',
+    id: '20', slug: '50th-games-simulator-strategy', category: 'strategy', readTime: 3, publishedAt: '2026-10-05', updatedAt: '2026-12-24', author: 'Arena Analyst',
     featuredImage: '/images/blog/50th-strategy.jpg',
     imageAlt: 'Digital painting of the 50th Hunger Games arena meadow at golden dawn',
     tags: ['50th-games','strategy','second-quarter-quell','simulator-guide','double-tributes'],
@@ -943,6 +944,7 @@ The 50th Games edition runs longer than smaller editions — more tributes means
 
 The Second Quarter Quell punishes the obvious pick. Run the 50th Games edition in our simulator, test these strategies in the Simulation Lab with a few thousand runs, and watch the underdogs inherit Panem.`,
   },
+  ...lastCannonPosts,
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

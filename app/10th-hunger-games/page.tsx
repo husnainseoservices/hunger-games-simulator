@@ -1,13 +1,9 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import PageIntro from '@/components/layout/PageIntro';
 
-export const metadata: Metadata = {
-  title: '10th Hunger Games Simulator — Ballad of Songbirds & Snakes Cast',
-  description: 'Play the 10th Hunger Games simulator free in your browser. Full Ballad of Songbirds & Snakes cast: Lucy Gray Baird, Jessup, Coral, Reaper Ash, Lamina and all 24 tributes in the Capitol amphitheater. No download, no signup.',
-  alternates: { canonical: '/10th-hunger-games' },
-  keywords: ['10th hunger games simulator', 'ballad of songbirds and snakes simulator', 'lucy gray simulator', '10th hunger games', 'hunger games simulator lucy gray'],
-};
+export const metadata: Metadata = pageMetadata("10th Hunger Games Simulator \u2014 Ballad Cast", "Play the 10th Hunger Games free: Lucy Gray, Coral, Reaper Ash and the full Ballad cast in the Capitol amphitheater with first mentors and sponsor gifts.", "/10th-hunger-games");
 
 const CAST_HIGHLIGHTS = [
   { icon: '🐦', title: 'Lucy Gray Baird', text: 'The Covey songbird of District 12. Low strength, unmatched charisma — in our engine she wins the way she won in canon: sponsors, stealth and snakes, not swordplay.' },
@@ -21,7 +17,7 @@ const CAST_HIGHLIGHTS = [
 export default function Page() {
   return (
     <>
-      <PageIntro ctaInHeader
+      <PageIntro path="/10th-hunger-games" ctaInHeader
         kicker="🐦 10TH HUNGER GAMES · BALLAD OF SONGBIRDS & SNAKES"
         title="10th Hunger Games Simulator — Play Free"
         paragraphs={[
@@ -71,7 +67,7 @@ export default function Page() {
           <Link href="/simulator" style={{ color: '#d4a017' }}>full simulator</Link>, browse every{' '}
           <Link href="/tributes" style={{ color: '#d4a017' }}>tribute profile</Link>, or check who the Capitol is backing
           in the{' '}
-          <Link href="/odds" style={{ color: '#d4a017' }}>live odds calculator</Link> before you run it.
+          <Link href="/odds" style={{ color: '#d4a017' }}>odds calculator</Link> before you run it.
         </p>
       </section>
       </PageIntro>

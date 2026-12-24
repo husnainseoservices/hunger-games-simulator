@@ -2,8 +2,8 @@ import Link from 'next/link';
 import { colors, fonts, radii } from '@/lib/theme';
 
 const BIOS: Record<string, string> = {
-  'Arena Analyst': 'Simulation engineer and lead writer. Built the eight-stat scoring system and the 10,000 Simulation Lab; every claim in this article was measured across thousands of runs.',
-  'Capitol Correspondent': 'District and lore editor. Maintains the Panem district database and writes our district profiles and game recaps from lab data and close reading of the saga.',
+  'Arena Analyst': 'Editorial pen name of the Hunger Games Simulator team — simulation and lead writing desk. Built the eight-stat scoring system and the 10,000 Simulation Lab; every claim in this article was measured across thousands of runs.',
+  'Capitol Correspondent': 'Editorial pen name of the Hunger Games Simulator team — district and lore desk. Maintains the Panem district database and writes our district profiles and game recaps from lab data and close reading of the saga.',
   'Capitol Analyst': 'Rankings analyst. Owns the composite scoring methodology behind our power rankings and leaderboard.',
   'Capitol Odds Bureau': 'Data and odds specialist. Built the victory odds formula and the dark horse indicator used across the site.',
 };

@@ -1,17 +1,14 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import PersonalityQuizContent from './PersonalityQuizContent';
 import PageIntro from '@/components/layout/PageIntro';
 
-export const metadata: Metadata = {
-  title: 'Which Hunger Games Tribute Are You? — Personality Quiz',
-  description: 'Take the Hunger Games personality quiz: 10 scenario questions reveal which of our 60 tributes matches your survival instincts. Share your result!',
-  alternates: { canonical: '/personality-quiz' },
-};
+export const metadata: Metadata = pageMetadata("Which Hunger Games Tribute Are You? \u2014 Personality Quiz", "Take the Hunger Games personality quiz: 10 scenario questions reveal which of our 60 tributes matches your survival instincts. Share your result!", "/personality-quiz");
 
 export default function Page() {
   return (
     <>
-      <PageIntro
+      <PageIntro path="/personality-quiz"
         kicker="🧬 TRIBUTE PERSONALITY QUIZ"
         title="Which Hunger Games Tribute Are You?"
         paragraphs={[

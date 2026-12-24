@@ -4,18 +4,28 @@ import { useState } from 'react';
 
 const navLinks = [
   { href: '/simulator', label: 'Simulator' },
+  { href: '/play', label: 'Play as Tribute' },
   { href: '/last-cannon', label: 'Last Cannon' },
-  { href: '/10th-hunger-games', label: '10th Games' },
   { href: '/fight', label: '1v1 Fight' },
-  { href: '/tributes', label: 'Tributes' },
-  { href: '/districts', label: 'Districts' },
   { href: '/odds', label: 'Odds' },
   { href: '/quiz', label: 'Quiz' },
-  { href: '/simulation-lab', label: 'Simulation Lab' },
-  { href: '/arena-builder', label: 'Arena Builder' },
-  { href: '/custom-tributes', label: 'Create' },
   { href: '/blog', label: 'Blog' },
 ];
+const moreLinks = [
+  { href: '/10th-hunger-games', label: '10th Games' },
+  { href: '/74th-hunger-games', label: '74th Games' },
+  { href: '/75th-hunger-games', label: '75th Quarter Quell' },
+  { href: '/50th-hunger-games', label: '50th Games' },
+  { href: '/personality-quiz', label: 'Personality Quiz' },
+  { href: '/leaderboard', label: 'Leaderboard' },
+  { href: '/tributes', label: 'Tributes' },
+  { href: '/districts', label: 'Districts' },
+  { href: '/simulation-lab', label: 'Simulation Lab' },
+  { href: '/arena-builder', label: 'Arena Builder' },
+  { href: '/custom-tributes', label: 'Create Tribute' },
+  { href: '/best-hunger-games-simulators', label: 'Best Simulators' },
+];
+const allLinks = [...navLinks, ...moreLinks];
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -25,7 +35,7 @@ export default function Navbar() {
         .hg-nav-links { display: flex; }
         .hg-nav-cta { display: flex; }
         .hg-hamburger { display: none; }
-        @media (max-width: 900px) {
+        @media (max-width: 1100px) {
           .hg-nav-links { display: none !important; }
           .hg-nav-cta { display: none !important; }
           .hg-hamburger { display: flex !important; }
@@ -37,10 +47,10 @@ export default function Navbar() {
             <span style={{ fontSize: '1.3rem' }}>⚔️</span>
             <div>
               <span style={{ fontSize: '1.1rem', fontWeight: 900, fontFamily: 'Cinzel, Georgia, serif', background: 'linear-gradient(135deg, #d4a017, #f0c842)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>HUNGER GAMES</span>
-              <span style={{ display: 'block', fontSize: '0.5rem', fontFamily: 'Oswald, sans-serif', letterSpacing: '0.4em', color: '#5a5448' }}>SIMULATOR</span>
+              <span style={{ display: 'block', fontSize: '0.5rem', fontFamily: 'Oswald, sans-serif', letterSpacing: '0.4em', color: '#8a8271' }}>SIMULATOR</span>
             </div>
           </Link>
-          <div className="hg-nav-links" style={{ gap: '1.75rem', alignItems: 'center' }}>
+          <div className="hg-nav-links" style={{ gap: '1.25rem', alignItems: 'center' }}>
             {navLinks.map(link => (
               <Link key={link.href} href={link.href} style={{ color: '#a09880', textDecoration: 'none', fontSize: '0.78rem', fontFamily: 'Oswald, sans-serif', letterSpacing: '0.12em', fontWeight: 500 }}
                 onMouseEnter={e => (e.currentTarget.style.color = '#d4a017')}
@@ -48,17 +58,25 @@ export default function Navbar() {
                 {link.label}
               </Link>
             ))}
+            <details style={{ position: 'relative' }}>
+              <summary style={{ color: '#a09880', fontSize: '0.78rem', fontFamily: 'Oswald, sans-serif', letterSpacing: '0.12em', fontWeight: 500, cursor: 'pointer', listStyle: 'none' }}>More ▾</summary>
+              <div style={{ position: 'absolute', right: 0, top: 'calc(100% + 12px)', background: '#0d1009', border: '1px solid #1e2818', borderRadius: '8px', padding: '0.5rem 0', minWidth: '210px', zIndex: 300 }}>
+                {moreLinks.map(link => (
+                  <Link key={link.href} href={link.href} style={{ display: 'block', padding: '0.55rem 1rem', color: '#a09880', textDecoration: 'none', fontSize: '0.82rem', fontFamily: 'Oswald, sans-serif', letterSpacing: '0.08em' }}>{link.label}</Link>
+                ))}
+              </div>
+            </details>
           </div>
           <Link href="/simulator" className="hg-nav-cta" style={{ background: 'linear-gradient(135deg, #d4a017, #b8860b)', color: '#0a0c06', padding: '0.5rem 1.25rem', borderRadius: '4px', textDecoration: 'none', fontSize: '0.75rem', fontFamily: 'Oswald, sans-serif', letterSpacing: '0.15em', fontWeight: 700, alignItems: 'center' }}>
             ENTER THE ARENA
           </Link>
-          <button className="hg-hamburger" onClick={() => setOpen(!open)} style={{ background: 'none', border: 'none', cursor: 'pointer', padding: '0.5rem', flexDirection: 'column', gap: '5px', alignItems: 'center', justifyContent: 'center' }}>
+          <button className="hg-hamburger" aria-label="Toggle menu" aria-expanded={open} onClick={() => setOpen(!open)} style={{ background: 'none', border: 'none', cursor: 'pointer', padding: '0.5rem', flexDirection: 'column', gap: '5px', alignItems: 'center', justifyContent: 'center' }}>
             {[0,1,2].map(i => <span key={i} style={{ display: 'block', width: '24px', height: '2px', backgroundColor: open ? '#d4a017' : '#a09880', transition: '0.2s' }} />)}
           </button>
         </nav>
         {open && (
           <div style={{ backgroundColor: '#0d1009', borderTop: '1px solid #1e2818', padding: '1rem 1.5rem 5rem' }}>
-            {navLinks.map(link => (
+            {allLinks.map(link => (
               <Link key={link.href} href={link.href} onClick={() => setOpen(false)} style={{ display: 'block', padding: '0.875rem 0', color: '#a09880', textDecoration: 'none', borderBottom: '1px solid #1e2818', fontFamily: 'Oswald, sans-serif', fontSize: '1rem', letterSpacing: '0.1em' }}>
                 {link.label}
               </Link>

@@ -1,17 +1,14 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import QuizContent from './QuizContent';
 import PageIntro from '@/components/layout/PageIntro';
 
-export const metadata: Metadata = {
-  title: 'Hunger Games Quiz — 30 Questions, 5 Modes',
-  description: 'Test your Hunger Games knowledge with 30 questions across 5 difficulty modes. Timed rounds, instant explanations, and a final tribute ranking.',
-  alternates: { canonical: '/quiz' },
-};
+export const metadata: Metadata = pageMetadata("Hunger Games Quiz \u2014 30 Questions, 5 Modes", "Test your Hunger Games knowledge with 30 questions across 5 difficulty modes. Timed rounds, instant explanations, and a final tribute ranking.", "/quiz");
 
 export default function Page() {
   return (
     <>
-      <PageIntro
+      <PageIntro path="/quiz"
         kicker="🧠 PANEM KNOWLEDGE TRIALS"
         title="The Hunger Games Quiz"
         paragraphs={[

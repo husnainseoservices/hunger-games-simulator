@@ -24,7 +24,7 @@ const inputStyle: React.CSSProperties = {
   padding:'0.7rem 0.9rem',color:'#e8e0d0',fontSize:'0.9rem',boxSizing:'border-box',fontFamily:'inherit',
 };
 const labelStyle: React.CSSProperties = {
-  display:'block',fontSize:'0.65rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#5a5448',marginBottom:'0.4rem',
+  display:'block',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#8a8271',marginBottom:'0.4rem',
 };
 
 const DEFAULT_STATS: Tribute['stats'] = {
@@ -121,7 +121,7 @@ export default function CustomTributesContent() {
           <h2 style={{fontFamily:'Cinzel, serif',fontWeight:900,color:'#e8e0d0',margin:0,fontSize:'1.3rem'}}>
             {editingId ? '✏️ Edit Tribute' : '✨ Create a Tribute'}
           </h2>
-          <span style={{fontSize:'0.7rem',color:'#5a5448',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>
+          <span style={{fontSize:'0.7rem',color:'#8a8271',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>
             {list.length}/{MAX_CUSTOM_TRIBUTES} CUSTOM TRIBUTES
           </span>
         </div>
@@ -139,7 +139,7 @@ export default function CustomTributesContent() {
               📷 UPLOAD IMAGE
               <input type="file" accept="image/*" style={{display:'none'}} onChange={e => handleImage(e.target.files?.[0])} />
             </label>
-            {image && <button onClick={()=>setImage('')} style={{width:'100%',marginTop:'0.4rem',background:'transparent',border:'none',color:'#5a5448',cursor:'pointer',fontSize:'0.7rem'}}>remove image</button>}
+            {image && <button onClick={()=>setImage('')} style={{width:'100%',marginTop:'0.4rem',background:'transparent',border:'none',color:'#8a8271',cursor:'pointer',fontSize:'0.7rem'}}>remove image</button>}
           </div>
 
           {/* Fields */}
@@ -184,7 +184,7 @@ export default function CustomTributesContent() {
                   <div key={key}>
                     <div style={{display:'flex',justifyContent:'space-between',marginBottom:'0.25rem'}}>
                       <span style={{fontSize:'0.75rem',color:'#a09880'}}>{icon} {label}</span>
-                      <span style={{fontSize:'0.75rem',fontWeight:700,color:stats[key]>=80?'#d4a017':'#5a5448'}}>{stats[key]}</span>
+                      <span style={{fontSize:'0.75rem',fontWeight:700,color:stats[key]>=80?'#d4a017':'#8a8271'}}>{stats[key]}</span>
                     </div>
                     <input type="range" min={1} max={100} value={stats[key]} onChange={e=>setStats({...stats,[key]:Number(e.target.value)})}
                       style={{width:'100%',accentColor:'#d4a017',cursor:'pointer'}}/>
@@ -211,7 +211,7 @@ export default function CustomTributesContent() {
         <div style={{background:'#0d1009',border:'1px solid #1e2818',borderRadius:'10px',padding:'2.5rem',textAlign:'center'}}>
           <div style={{fontSize:'2.5rem',marginBottom:'0.75rem'}}>🏟️</div>
           <p style={{color:'#a09880',margin:'0 0 0.25rem'}}>No custom tributes yet.</p>
-          <p style={{color:'#5a5448',fontSize:'0.8rem',margin:0}}>Create your first tribute above — then pit them against Katniss in the simulator.</p>
+          <p style={{color:'#8a8271',fontSize:'0.8rem',margin:0}}>Create your first tribute above — then pit them against Katniss in the simulator.</p>
         </div>
       ) : (
         <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(240px,1fr))',gap:'1rem'}}>
@@ -221,7 +221,7 @@ export default function CustomTributesContent() {
                 <TributeAvatar src={t.image} name={t.name} size={44}/>
                 <div style={{minWidth:0}}>
                   <p style={{fontFamily:'Cinzel, serif',fontWeight:700,color:'#e8e0d0',margin:0,overflow:'hidden',textOverflow:'ellipsis',whiteSpace:'nowrap'}}>{t.name}</p>
-                  <p style={{fontSize:'0.65rem',color:'#5a5448',margin:0}}>{t.district} · {t.background}</p>
+                  <p style={{fontSize:'0.68rem',color:'#8a8271',margin:0}}>{t.district} · {t.background}</p>
                 </div>
               </div>
               <div style={{display:'flex',gap:'0.5rem'}}>

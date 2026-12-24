@@ -1,17 +1,14 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import LeaderboardContent from './LeaderboardContent';
 import PageIntro from '@/components/layout/PageIntro';
 
-export const metadata: Metadata = {
-  title: 'Live Tribute Leaderboard — Ranked by Victory Odds',
-  description: 'The definitive Hunger Games tribute leaderboard. See the top-ranked tributes by victory odds and across all eight combat and survival stats.',
-  alternates: { canonical: '/leaderboard' },
-};
+export const metadata: Metadata = pageMetadata("Tribute Leaderboard \u2014 Ranked by Victory Odds", "The definitive Hunger Games tribute leaderboard. See the top-ranked tributes by victory odds and across all eight combat and survival stats.", "/leaderboard");
 
 export default function Page() {
   return (
     <>
-      <PageIntro
+      <PageIntro path="/leaderboard"
         kicker="🏆 VICTOR LEADERBOARD"
         title="The Definitive Tribute Leaderboard"
         paragraphs={[

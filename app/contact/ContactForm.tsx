@@ -36,7 +36,7 @@ export default function ContactForm() {
   return (
     <form onSubmit={handleSubmit} style={{display:'flex',flexDirection:'column',gap:'0.9rem'}}>
       <div>
-        <label style={{display:'block',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#5a5448',marginBottom:'0.4rem'}}>TOPIC</label>
+        <label style={{display:'block',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#8a8271',marginBottom:'0.4rem'}}>TOPIC</label>
         <select value={topic} onChange={e => setTopic(e.target.value)} style={inputStyle}>
           <option>General question</option>
           <option>Stat correction / feedback</option>
@@ -47,22 +47,22 @@ export default function ContactForm() {
       </div>
       <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:'0.9rem'}}>
         <div>
-          <label style={{display:'block',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#5a5448',marginBottom:'0.4rem'}}>YOUR NAME</label>
+          <label style={{display:'block',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#8a8271',marginBottom:'0.4rem'}}>YOUR NAME</label>
           <input value={name} onChange={e => setName(e.target.value)} required placeholder="Katniss Everdeen" style={inputStyle} />
         </div>
         <div>
-          <label style={{display:'block',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#5a5448',marginBottom:'0.4rem'}}>YOUR EMAIL</label>
+          <label style={{display:'block',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#8a8271',marginBottom:'0.4rem'}}>YOUR EMAIL</label>
           <input type="email" value={email} onChange={e => setEmail(e.target.value)} required placeholder="you@example.com" style={inputStyle} />
         </div>
       </div>
       <div>
-        <label style={{display:'block',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#5a5448',marginBottom:'0.4rem'}}>MESSAGE</label>
+        <label style={{display:'block',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',color:'#8a8271',marginBottom:'0.4rem'}}>MESSAGE</label>
         <textarea value={message} onChange={e => setMessage(e.target.value)} required rows={5} placeholder="Tell us what's on your mind…" style={{...inputStyle, resize:'vertical'}} />
       </div>
       <button type="submit" style={{background:'linear-gradient(135deg,#d4a017,#b8860b)',color:'#080a06',padding:'0.85rem',borderRadius:'6px',border:'none',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',fontWeight:700,fontSize:'0.85rem',cursor:'pointer'}}>
         ✉️ SEND MESSAGE
       </button>
-      <p style={{fontSize:'0.72rem',color:'#5a5448',margin:0,lineHeight:1.6}}>This opens your email app with your message pre-addressed to {EMAIL}. We never store form submissions on our servers.</p>
+      <p style={{fontSize:'0.72rem',color:'#8a8271',margin:0,lineHeight:1.6}}>This opens your email app with your message pre-addressed to {EMAIL}. We never store form submissions on our servers.</p>
     </form>
   );
 }

@@ -1,21 +1,18 @@
 import Link from 'next/link';
+import { pageMetadata } from '@/lib/seo';
 import type { Metadata } from 'next';
 import ContactForm from './ContactForm';
 
-export const metadata: Metadata = {
-  title: 'Contact — Hunger Games Simulator',
-  description: 'Contact Hunger Games Simulator for general questions, stat corrections, privacy inquiries, copyright notices, and website feedback.',
-  alternates: { canonical: '/contact' },
-};
+export const metadata: Metadata = pageMetadata("Contact", "Contact Hunger Games Simulator for general questions, stat corrections, privacy inquiries, copyright notices, and website feedback.", "/contact");
 
 export default function ContactPage() {
   const email = process.env.CONTACT_EMAIL || 'contact@hungergamessimulators.com';
   return (
     <div style={{maxWidth:'800px',margin:'0 auto',padding:'2rem 1rem'}}>
-      <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#5a5448',marginBottom:'1.25rem'}}>
+      <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#8a8271',marginBottom:'1.25rem'}}>
         <Link href="/" style={{color:'#d4a017',textDecoration:'none'}}>Home</Link><span>/</span><span style={{color:'#a09880'}}>Contact</span>
       </nav>
-      <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.35em',margin:'0 0 0.75rem'}}>✉️ GET IN TOUCH</p>
+      <p style={{color:'#d4a017',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.35em',margin:'0 0 0.75rem'}}>✉️ GET IN TOUCH</p>
       <h1 style={{fontFamily:'Cinzel, Georgia, serif',fontWeight:900,fontSize:'clamp(1.75rem,4vw,2.5rem)',margin:'0 0 1rem'}}>Contact Us</h1>
       <p style={{color:'#a09880',lineHeight:1.9,fontSize:'0.95rem',marginBottom:'2rem'}}>Questions about the simulator? Found a stat that looks wrong? Need to reach us about privacy or copyright? Use the form below or email us directly at <a href={`mailto:${email}`} style={{color:'#d4a017'}}>{email}</a>. We usually reply within 2–3 business days.</p>
 

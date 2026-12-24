@@ -127,12 +127,12 @@ export default function QuizPage() {
           @media(max-width:600px){.quiz-stats-grid{grid-template-columns:repeat(2,1fr);}}
         `}</style>
         <div style={{maxWidth:'900px',margin:'0 auto',padding:'2rem 1rem'}}>
-          <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#5a5448',marginBottom:'1.25rem'}}>
+          <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#8a8271',marginBottom:'1.25rem'}}>
             <Link href="/" style={{color:'#d4a017',textDecoration:'none'}}>Home</Link><span>/</span><span style={{color:'#a09880'}}>Quiz</span>
           </nav>
 
           <div style={{textAlign:'center',marginBottom:'2.5rem'}}>
-            <p style={{color:'#d4a017',fontSize:'0.62rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.75rem'}}>🧠 TEST YOUR KNOWLEDGE</p>
+            <p style={{color:'#d4a017',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.75rem'}}>🧠 TEST YOUR KNOWLEDGE</p>
             <h2 style={{fontSize:'clamp(2rem,5vw,3rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:'0 0 0.75rem'}}>Hunger Games Quiz</h2>
             <p style={{color:'#a09880',margin:0,fontSize:'1rem'}}>30 questions · 5 modes · Timed rounds · Instant explanations</p>
           </div>
@@ -143,13 +143,13 @@ export default function QuizPage() {
               <div key={l} style={{background:'#0d1009',border:'1px solid #1e2818',borderRadius:'8px',padding:'1rem',textAlign:'center'}}>
                 <div style={{fontSize:'1.2rem',marginBottom:'0.25rem'}}>{i}</div>
                 <p style={{fontSize:'1.3rem',fontFamily:'Cinzel, serif',fontWeight:900,color:'#d4a017',margin:'0 0 0.1rem'}}>{v}</p>
-                <p style={{fontSize:'0.58rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.12em',color:'#5a5448',margin:0}}>{l.toUpperCase()}</p>
+                <p style={{fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.12em',color:'#8a8271',margin:0}}>{l.toUpperCase()}</p>
               </div>
             ))}
           </div>
 
           {/* Mode select */}
-          <h2 style={{fontSize:'0.7rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.3em',color:'#5a5448',marginBottom:'1rem'}}>CHOOSE YOUR ARENA</h2>
+          <h2 style={{fontSize:'0.7rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.3em',color:'#8a8271',marginBottom:'1rem'}}>CHOOSE YOUR ARENA</h2>
           <div className="quiz-modes-grid" style={{marginBottom:'2rem'}}>
             {(Object.entries(MODES) as [Mode, typeof MODES[Mode]][]).map(([key, m]) => (
               <button key={key} onClick={() => setMode(key)} style={{background:mode===key?`${m.color}12`:'#0d1009',border:`1px solid ${mode===key?m.color:'#1e2818'}`,borderRadius:'10px',padding:'1.25rem',cursor:'pointer',textAlign:'left',transition:'all 0.2s',outline:'none'}}>
@@ -158,8 +158,8 @@ export default function QuizPage() {
                   {mode===key && <span style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',color:m.color,background:`${m.color}18`,border:`1px solid ${m.color}44`,padding:'0.1rem 0.4rem',borderRadius:'2px'}}>SELECTED</span>}
                 </div>
                 <h3 style={{fontSize:'1rem',fontFamily:'Cinzel, serif',fontWeight:700,color:mode===key?m.color:'#e8e0d0',margin:'0 0 0.3rem'}}>{m.label}</h3>
-                <p style={{fontSize:'0.75rem',color:'#5a5448',margin:'0 0 0.5rem'}}>{m.desc}</p>
-                <div style={{display:'flex',gap:'0.75rem',fontSize:'0.65rem',color:'#5a5448'}}>
+                <p style={{fontSize:'0.75rem',color:'#8a8271',margin:'0 0 0.5rem'}}>{m.desc}</p>
+                <div style={{display:'flex',gap:'0.75rem',fontSize:'0.68rem',color:'#8a8271'}}>
                   <span>📚 {m.questions} questions</span>
                   <span>⏱️ {m.time}s per Q</span>
                 </div>
@@ -194,7 +194,7 @@ export default function QuizPage() {
             <h2 style={{fontSize:'clamp(1.5rem,4vw,2.5rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,color:'#d4a017',margin:'0 0 0.5rem'}}>{victor.title}</h2>
             <p style={{color:'#a09880',margin:'0 0 1.25rem',fontSize:'0.9rem'}}>{victor.desc}</p>
             <div style={{fontSize:'3rem',fontFamily:'Cinzel, serif',fontWeight:900,color:'#d4a017',marginBottom:'0.25rem'}}>{score} pts</div>
-            <div style={{color:'#5a5448',fontSize:'0.75rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>out of {maxScore} pts · {pct}%</div>
+            <div style={{color:'#8a8271',fontSize:'0.75rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em'}}>out of {maxScore} pts · {pct}%</div>
           </div>
 
           {/* Stats */}
@@ -203,7 +203,7 @@ export default function QuizPage() {
               <div key={l} style={{background:'#0d1009',border:'1px solid #1e2818',borderRadius:'8px',padding:'1rem',textAlign:'center'}}>
                 <div style={{fontSize:'1.2rem',marginBottom:'0.3rem'}}>{i}</div>
                 <p style={{fontSize:'1.4rem',fontFamily:'Cinzel, serif',fontWeight:900,color:'#d4a017',margin:'0 0 0.1rem'}}>{v}</p>
-                <p style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',color:'#5a5448',margin:0}}>{l.toUpperCase()}</p>
+                <p style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',color:'#8a8271',margin:0}}>{l.toUpperCase()}</p>
               </div>
             ))}
           </div>
@@ -216,6 +216,7 @@ export default function QuizPage() {
             <button onClick={startQuiz} style={{background:'linear-gradient(135deg,#d4a017,#b8860b)',color:'#080a06',padding:'0.75rem 1.5rem',borderRadius:'5px',border:'none',cursor:'pointer',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',fontSize:'0.8rem',fontWeight:700}}>
               ⟳ PLAY AGAIN
             </button>
+            <button onClick={async () => { const text = `I scored ${score}/${maxScore} (${pct}%) on the Hunger Games Quiz and ranked ${victor.title} — beat that:`; try { if (navigator.share) await navigator.share({ title: 'Hunger Games Simulator', text, url: 'https://hungergamessimulators.com/quiz' }); else await navigator.clipboard.writeText(text + ' ' + 'https://hungergamessimulators.com/quiz'); } catch {} }} style={{background:'transparent',color:'#d4a017',border:'1px solid rgba(212,160,23,0.4)',padding:'0.6rem 1.25rem',borderRadius:'4px',cursor:'pointer',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',fontSize:'0.8rem',minHeight:'44px'}}>🔗 SHARE RESULT</button>
             <Link href="/quiz" onClick={() => setPhase('menu')} style={{background:'transparent',border:'1px solid #1e2818',color:'#a09880',padding:'0.75rem 1.5rem',borderRadius:'5px',textDecoration:'none',fontFamily:'Oswald, sans-serif',letterSpacing:'0.15em',fontSize:'0.8rem'}}>
               CHANGE MODE
             </Link>
@@ -224,15 +225,15 @@ export default function QuizPage() {
           {/* Answer review */}
           {showResults && (
             <div style={{display:'flex',flexDirection:'column',gap:'0.875rem'}}>
-              <h2 style={{fontSize:'0.7rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.3em',color:'#5a5448',marginBottom:'0.25rem'}}>QUESTION REVIEW</h2>
+              <h2 style={{fontSize:'0.7rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.3em',color:'#8a8271',marginBottom:'0.25rem'}}>QUESTION REVIEW</h2>
               {answers.map(({q, chosen, correct}, i) => (
                 <div key={q.id} style={{background:'#0d1009',border:`1px solid ${correct?'rgba(112,200,112,0.25)':'rgba(232,112,112,0.25)'}`,borderRadius:'8px',padding:'1rem'}}>
                   <div style={{display:'flex',gap:'0.75rem',alignItems:'flex-start',marginBottom:'0.75rem'}}>
                     <span style={{fontSize:'1rem',flexShrink:0}}>{correct?'✅':'❌'}</span>
                     <div style={{flex:1}}>
                       <div style={{display:'flex',gap:'0.5rem',marginBottom:'0.4rem',flexWrap:'wrap'}}>
-                        <span style={{fontSize:'0.55rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',color:DIFF_COLORS[q.difficulty],background:`${DIFF_COLORS[q.difficulty]}15`,border:`1px solid ${DIFF_COLORS[q.difficulty]}30`,padding:'0.1rem 0.4rem',borderRadius:'2px'}}>{DIFF_ICONS[q.difficulty]} {q.difficulty.toUpperCase()} · {q.points} pts</span>
-                        <span style={{fontSize:'0.55rem',color:'#5a5448',fontFamily:'Oswald, sans-serif'}}>{q.category}</span>
+                        <span style={{fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',color:DIFF_COLORS[q.difficulty],background:`${DIFF_COLORS[q.difficulty]}15`,border:`1px solid ${DIFF_COLORS[q.difficulty]}30`,padding:'0.1rem 0.4rem',borderRadius:'2px'}}>{DIFF_ICONS[q.difficulty]} {q.difficulty.toUpperCase()} · {q.points} pts</span>
+                        <span style={{fontSize:'0.68rem',color:'#8a8271',fontFamily:'Oswald, sans-serif'}}>{q.category}</span>
                       </div>
                       <p style={{fontSize:'0.88rem',fontFamily:'Cinzel, serif',fontWeight:600,color:'#e8e0d0',margin:0,lineHeight:1.4}}>Q{i+1}. {q.question}</p>
                     </div>
@@ -241,7 +242,7 @@ export default function QuizPage() {
                     {q.options.map((opt, oi) => {
                       const isCorrect = oi === q.correctAnswer;
                       const isChosen = oi === chosen;
-                      let bg = 'transparent', border = '#1e2818', color = '#5a5448';
+                      let bg = 'transparent', border = '#1e2818', color = '#8a8271';
                       if (isCorrect) { bg='rgba(112,200,112,0.08)'; border='rgba(112,200,112,0.4)'; color='#70c870'; }
                       if (isChosen && !isCorrect) { bg='rgba(232,112,112,0.08)'; border='rgba(232,112,112,0.4)'; color='#e87070'; }
                       return (
@@ -282,7 +283,7 @@ export default function QuizPage() {
           <div style={{display:'flex',gap:'1rem',alignItems:'center'}}>
             {streak >= 2 && <span style={{fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',color:'#e8a030'}}>🔥 {streak}x STREAK</span>}
             <span style={{fontSize:'0.85rem',fontFamily:'Cinzel, serif',fontWeight:700,color:'#d4a017'}}>{score} pts</span>
-            <span style={{fontSize:'0.75rem',color:'#5a5448',fontFamily:'Oswald, sans-serif'}}>{current+1}/{questions.length}</span>
+            <span style={{fontSize:'0.75rem',color:'#8a8271',fontFamily:'Oswald, sans-serif'}}>{current+1}/{questions.length}</span>
           </div>
         </div>
 
@@ -294,7 +295,7 @@ export default function QuizPage() {
         {/* Timer */}
         <div style={{marginBottom:'1.25rem'}}>
           <div style={{display:'flex',justifyContent:'space-between',marginBottom:'0.3rem'}}>
-            <span style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',color:'#5a5448'}}>TIME REMAINING</span>
+            <span style={{fontSize:'0.6rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',color:'#8a8271'}}>TIME REMAINING</span>
             <span style={{fontSize:'0.75rem',fontFamily:'Cinzel, serif',fontWeight:700,color:timeLeft<=5?'#e87070':'#d4a017'}}>{timeLeft}s</span>
           </div>
           <div style={{height:'6px',background:'#1e2818',borderRadius:'3px',overflow:'hidden'}}>
@@ -305,8 +306,8 @@ export default function QuizPage() {
         {/* Question card */}
         <div style={{background:'#0d1009',border:'1px solid rgba(212,160,23,0.2)',borderRadius:'14px',padding:'1.5rem',marginBottom:'1.25rem'}}>
           <div style={{display:'flex',gap:'0.5rem',marginBottom:'0.875rem',flexWrap:'wrap'}}>
-            <span style={{fontSize:'0.58rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',color:DIFF_COLORS[q.difficulty],background:`${DIFF_COLORS[q.difficulty]}15`,border:`1px solid ${DIFF_COLORS[q.difficulty]}30`,padding:'0.15rem 0.5rem',borderRadius:'2px'}}>{DIFF_ICONS[q.difficulty]} {q.difficulty.toUpperCase()} · +{q.points} pts</span>
-            <span style={{fontSize:'0.58rem',color:'#5a5448',fontFamily:'Oswald, sans-serif',letterSpacing:'0.05em'}}>{q.category}</span>
+            <span style={{fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.1em',color:DIFF_COLORS[q.difficulty],background:`${DIFF_COLORS[q.difficulty]}15`,border:`1px solid ${DIFF_COLORS[q.difficulty]}30`,padding:'0.15rem 0.5rem',borderRadius:'2px'}}>{DIFF_ICONS[q.difficulty]} {q.difficulty.toUpperCase()} · +{q.points} pts</span>
+            <span style={{fontSize:'0.68rem',color:'#8a8271',fontFamily:'Oswald, sans-serif',letterSpacing:'0.05em'}}>{q.category}</span>
           </div>
           <h2 style={{fontSize:'clamp(1rem,2.5vw,1.3rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:700,color:'#e8e0d0',lineHeight:1.4,margin:0}}>{q.question}</h2>
         </div>
@@ -320,7 +321,7 @@ export default function QuizPage() {
             if (revealed) {
               if (isCorrect) { bg='rgba(112,200,112,0.1)'; border='rgba(112,200,112,0.5)'; color='#70c870'; }
               else if (isChosen) { bg='rgba(232,112,112,0.1)'; border='rgba(232,112,112,0.5)'; color='#e87070'; }
-              else { color='#5a5448'; cursor='default'; }
+              else { color='#8a8271'; cursor='default'; }
             } else {
               cursor = 'pointer';
             }

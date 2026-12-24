@@ -69,6 +69,7 @@ export interface BlogPost {
   category: BlogCategory;
   author: string;
   publishedAt: string;
+  updatedAt?: string;
   readTime: number;
   tags: string[];
   featuredImage: string;

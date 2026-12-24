@@ -1,22 +1,19 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import { Suspense } from 'react';
 import SimulatorContent from './SimulatorContent';
 import PageIntro from '@/components/layout/PageIntro';
 
-export const metadata: Metadata = {
-  title: 'Play the Hunger Games Simulator Game — Full Season Online',
-  description: 'Run a complete Hunger Games simulation. Pick your tributes and arena, then watch the Games unfold day by day from the Cornucopia bloodbath to the final victor.',
-  alternates: { canonical: '/simulator' },
-};
+export const metadata: Metadata = pageMetadata("Play the Hunger Games Simulator Game \u2014 Full Season Online", "Run a complete Hunger Games simulation. Pick your tributes and arena, then watch the Games unfold day by day from the Cornucopia bloodbath to the final victor.", "/simulator");
 
 export default function Page() {
   return (
     <>
-      <PageIntro
+      <PageIntro path="/simulator"
         kicker="⚔️ FULL SEASON SIMULATOR"
         title="Run a Complete Hunger Games Simulation"
         paragraphs={[
-          'The Hunger Games Simulator is the most detailed fan-built simulation of Suzanne Collins\u2019 world of Panem. Choose the new 61st Last Cannon Edition, the 10th Games of Lucy Gray Baird, the 74th Games, the 75th Quarter Quell, the 50th Second Quell, or build a completely custom roster — then watch the entire competition play out day by day, from the Cornucopia bloodbath to the final cannon.',
+          'The Hunger Games Simulator is the detailed fan-built simulation of Suzanne Collins\u2019 world of Panem. Choose the new 61st Last Cannon Edition, the 10th Games of Lucy Gray Baird, the 74th Games, the 75th Quarter Quell, the 50th Second Quell, or build a completely custom roster — then watch the entire competition play out day by day, from the Cornucopia bloodbath to the final cannon.',
           'Every tribute in our database carries eight canon-derived stats: strength, agility, survival, intelligence, charisma, stealth, weapon skill, and alliance loyalty. The simulation engine weighs these stats against controlled randomness to generate bloodbath deaths, alliance formations, betrayals, sponsor gifts, arena hazards, and the final showdown. No two runs are ever identical.',
           'Use the custom event builder below to inject your own events into the narrative, or run a head-to-head matchup in the 1v1 Fight Simulator to settle debates like Katniss vs. Finnick before committing to a full Games.',
         ]}
@@ -38,7 +35,7 @@ export default function Page() {
           { href: '/odds', label: '📊 VICTORY ODDS' },
         ]}
       >
-      <Suspense fallback={<div style={{maxWidth:'1400px',margin:'0 auto',padding:'3rem 1rem',textAlign:'center',color:'#5a5448'}}>Loading the arena…</div>}>
+      <Suspense fallback={<div style={{maxWidth:'1400px',margin:'0 auto',padding:'3rem 1rem',textAlign:'center',color:'#8a8271'}}>Loading the arena…</div>}>
         <SimulatorContent />
       </Suspense>
       </PageIntro>

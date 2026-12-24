@@ -60,9 +60,10 @@ export default function BlogPostPage({ params }: { params: Promise<{ slug: strin
             <p style={{ fontSize: '1rem', color: colors.textSecondary, lineHeight: 1.7, margin: '0 0 1rem' }}>{post.excerpt}</p>
 
             <div style={{ display: 'flex', gap: '1rem', paddingBottom: '1.25rem', borderBottom: `1px solid ${colors.border}`, flexWrap: 'wrap', marginBottom: '1.25rem' }}>
-              <span style={{ fontSize: '0.72rem', color: colors.textMuted }}>✍️ {post.author}</span>
+              <span style={{ fontSize: '0.72rem', color: colors.textMuted }}>✍️ {post.author} (editorial pen name)</span>
               <span style={{ fontSize: '0.72rem', color: colors.textMuted }}>📅 {new Date(post.publishedAt).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</span>
               <span style={{ fontSize: '0.72rem', color: colors.textMuted }}>⏱️ {post.readTime} min read</span>
+              {post.updatedAt && <span style={{ fontSize: '0.72rem', color: colors.textMuted }}>🔄 Updated {new Date(post.updatedAt).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</span>}
             </div>
 
             {/* Hero image — from the central registry, alt enforced */}
@@ -92,6 +93,15 @@ export default function BlogPostPage({ params }: { params: Promise<{ slug: strin
               </div>
             </div>
 
+            <div style={{ marginTop: '2rem', background: colors.bgCard, border: `1px solid ${colors.border}`, borderRadius: radii.lg, padding: '1.25rem' }}>
+              <p style={{ fontFamily: fonts.heading, fontWeight: 700, color: colors.textPrimary, margin: '0 0 0.75rem' }}>Try it in the arena</p>
+              <p style={{ color: colors.textSecondary, lineHeight: 1.7, margin: 0 }}>
+                Run the <a href="/simulator" style={{ color: colors.gold }}>full Hunger Games simulator</a>, play the{' '}
+                <a href="/last-cannon" style={{ color: colors.gold }}>Last Cannon 61st Edition</a>, make your own choices in{' '}
+                <a href="/play" style={{ color: colors.gold }}>Play as a Tribute</a>, or check{' '}
+                <a href="/odds" style={{ color: colors.gold }}>how victory odds are calculated</a> before your next run.
+              </p>
+            </div>
             <AuthorBox author={post.author} />
             <RelatedPosts currentId={post.id} category={post.category} />
           </article>

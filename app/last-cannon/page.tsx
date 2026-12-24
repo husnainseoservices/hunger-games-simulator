@@ -1,13 +1,9 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import PageIntro from '@/components/layout/PageIntro';
 
-export const metadata: Metadata = {
-  title: 'Last Cannon Hunger Games Simulator — Play the 61st Edition Free',
-  description: 'Play the Last Cannon Hunger Games simulator free in your browser. Our fan-made 61st Edition: 24 tributes, sponsor missions, night events, Gamemaker arena events, traps and a Day 6 feast. No download, no signup.',
-  alternates: { canonical: '/last-cannon' },
-  keywords: ['last cannon hunger games simulator', 'last cannon hunger games', 'hunger games simulator last cannon', 'last cannon game where to play', '61st hunger games simulator'],
-};
+export const metadata: Metadata = pageMetadata("Last Cannon Hunger Games Simulator \u2014 Play 61st Free", "Play the Last Cannon Hunger Games simulator free: fan-made 61st Edition, 24 tributes, sponsor missions, night events, traps and a Day 6 feast.", "/last-cannon");
 
 const NEW_EVENTS = [
   { icon: '🎯', title: 'Sponsor Missions', text: 'New mission events: reach the supply drop first, signal the cameras, cross the arena unseen, or guard the cache overnight. Stay in persona and the sponsors reward you — exactly the pressure that makes Last Cannon so hard to win.' },
@@ -21,7 +17,7 @@ const NEW_EVENTS = [
 export default function Page() {
   return (
     <>
-      <PageIntro ctaInHeader
+      <PageIntro path="/last-cannon" ctaInHeader
         kicker="💥 LAST CANNON · 61ST EDITION"
         title="Last Cannon Hunger Games Simulator — Play Free"
         paragraphs={[
@@ -69,7 +65,7 @@ export default function Page() {
           <Link href="/simulator" style={{ color: '#d4a017' }}>74th Games or Quarter Quell</Link>, build a{' '}
           <Link href="/custom-tributes" style={{ color: '#d4a017' }}>custom tribute</Link> and drop them into the arena,
           or check who the Capitol is backing in the{' '}
-          <Link href="/odds" style={{ color: '#d4a017' }}>live odds calculator</Link> before you run it.
+          <Link href="/odds" style={{ color: '#d4a017' }}>odds calculator</Link> before you run it.
         </p>
       </section>
       </PageIntro>

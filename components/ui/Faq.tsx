@@ -36,7 +36,7 @@ export default function Faq({ items, title = 'Frequently Asked Questions', withS
           <details key={i} style={{ background: colors.bgCard, border: `1px solid ${colors.border}`, borderRadius: radii.lg, overflow: 'hidden' }}>
             <summary style={{ padding: '1rem 1.15rem', cursor: 'pointer', fontFamily: fonts.heading, fontWeight: 700, fontSize: '0.9rem', color: colors.textPrimary, listStyle: 'none', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '1rem' }}>
               {f.q}
-              <span style={{ color: colors.gold, fontSize: '1.2rem', flexShrink: 0 }}>+</span>
+              <span className="faq-plus" aria-hidden="true" style={{ color: colors.gold, fontSize: '1.2rem', flexShrink: 0 }}>+</span>
             </summary>
             <div style={{ padding: '0 1.15rem 1.15rem', color: colors.textSecondary, lineHeight: 1.8, fontSize: '0.85rem' }}>{f.a}</div>
           </details>

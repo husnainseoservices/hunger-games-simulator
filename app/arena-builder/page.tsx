@@ -1,13 +1,9 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import ArenaBuilderContent from './ArenaBuilderContent';
 import PageIntro from '@/components/layout/PageIntro';
 
-export const metadata: Metadata = {
-  title: 'Custom Arena & Scenario Builder — Hunger Games Simulator',
-  description:
-    'Build a custom Hunger Games arena and scenario with terrain, weather, resources, hazards, alliances, sponsors, and AI strategy modes.',
-  alternates: { canonical: '/arena-builder' },
-};
+export const metadata: Metadata = pageMetadata("Custom Arena & Scenario Builder", "Build a custom Hunger Games arena and scenario with terrain, weather, resources, hazards, alliances, sponsors, and AI strategy modes.", "/arena-builder");
 
 const structuredData = {
   '@context': 'https://schema.org',
@@ -34,7 +30,7 @@ export default function Page() {
           __html: JSON.stringify(structuredData),
         }}
       />
-      <PageIntro
+      <PageIntro path="/arena-builder"
         kicker="🏟️ ARENA BUILDER"
         title="Custom Arena & Scenario Builder"
         paragraphs={[
