@@ -23,7 +23,7 @@ export default function SimulationLabContent() {
   };
   const toggle=(id:string)=>setSelected(s=>s.includes(id)?s.length>2?s.filter(x=>x!==id):s:[...s,id]);
 
-  return <main className="simulation-lab-page" style={{maxWidth:1300,margin:'0 auto',padding:'0 1rem 5rem'}}>
+  return <main className="simulation-lab-page" style={{maxWidth:1100,margin:'0 auto',padding:'0 1rem 5rem'}}>
 
     <section className="lab-grid" style={{display:'grid',gridTemplateColumns:'minmax(0,1fr) 300px',gap:'1rem',marginTop:'1.5rem'}}>
       <div style={{background:'#0d1009',border:'1px solid #1e2818',borderRadius:10,padding:'1rem'}}>

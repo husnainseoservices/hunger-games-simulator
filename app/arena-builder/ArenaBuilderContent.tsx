@@ -13,7 +13,7 @@ export default function ArenaBuilderContent(){
  const toggle=(id:string)=>update({roster:s.roster.includes(id)?s.roster.length>2?s.roster.filter(x=>x!==id):s.roster:[...s.roster,id]});
  const randomize=()=>{const shuffled=[...tributes].sort(()=>Math.random()-.5).slice(0,24).map(t=>t.id);update({roster:shuffled});};
  const run=()=>{if(s.roster.length>=2)setResult(runAdvancedSimulation(s));};
- return <main className="arena-builder-page" style={{maxWidth:1300,margin:'0 auto',padding:'2rem 1rem 5rem'}}>
+ return <main className="arena-builder-page" style={{maxWidth:1100,margin:'0 auto',padding:'2rem 1rem 5rem'}}>
    <Link href="/" style={{color:'#d4a017',fontSize:'.7rem',textDecoration:'none'}}>HOME /</Link>
    <p style={{color:'#d4a017',fontFamily:'Oswald',letterSpacing:'.35em',fontSize:'.62rem',margin:'1rem 0 .4rem'}}>🏟️ SCENARIO DESIGNER</p>
    <h2 style={{fontFamily:'Cinzel,serif',fontSize:'clamp(2rem,5vw,3.2rem)',margin:0}}>Custom Arena + Scenario Builder</h2>

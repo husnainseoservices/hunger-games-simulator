@@ -87,7 +87,7 @@ export default function OddsPage() {
         @media(max-width:600px){.odds-podium{grid-template-columns:1fr;}}
         @media(max-width:540px){.odds-row{grid-template-columns:26px minmax(0,1fr) 60px 40px;gap:0.4rem;padding:0.6rem 0.6rem;} .odds-col-hide{display:none !important;}}
       `}</style>
-      <div style={{maxWidth:'1300px',margin:'0 auto',padding:'1.5rem 1rem'}}>
+      <div style={{maxWidth:'1100px',margin:'0 auto',padding:'1.5rem 1rem'}}>
         {/* Header */}
         <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#8a8271',marginBottom:'0.75rem'}}>
           <Link href="/" style={{color:'#d4a017',textDecoration:'none'}}>Home</Link><span>/</span><span style={{color:'#a09880'}}>Odds Calculator</span>

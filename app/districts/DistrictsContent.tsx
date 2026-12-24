@@ -7,7 +7,7 @@ export default function DistrictsPage() {
   return (
     <>
       <style>{`.dist-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.1rem;} .dist-card-inner{display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;}`}</style>
-      <div style={{maxWidth:'1400px',margin:'0 auto',padding:'1.5rem 1rem'}}>
+      <div style={{maxWidth:'1100px',margin:'0 auto',padding:'1.5rem 1rem'}}>
         <div style={{marginBottom:'1.75rem'}}>
           <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#8a8271',marginBottom:'0.75rem'}}>
             <Link href="/" style={{color:'#d4a017',textDecoration:'none'}}>Home</Link><span>/</span><span style={{color:'#a09880'}}>Districts</span>

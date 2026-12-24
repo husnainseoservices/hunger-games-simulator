@@ -33,7 +33,7 @@ export default function TributePage({ params }: { params: Promise<{ id: string }
   return (
     <>
       <style>{`.tribute-layout{display:grid;grid-template-columns:1fr 320px;gap:2rem;} .tribute-stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0.75rem;} @media(max-width:900px){.tribute-layout{grid-template-columns:1fr;} .tribute-stats-grid{grid-template-columns:repeat(2,1fr);}}`}</style>
-      <div style={{maxWidth:'1200px',margin:'0 auto',padding:'1.5rem 1rem'}}>
+      <div style={{maxWidth:'1100px',margin:'0 auto',padding:'1.5rem 1rem'}}>
         <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#8a8271',marginBottom:'1.25rem',flexWrap:'wrap'}}>
           <Link href="/" style={{color:'#d4a017',textDecoration:'none'}}>Home</Link><span>/</span>
           <Link href="/tributes" style={{color:'#d4a017',textDecoration:'none'}}>Tributes</Link><span>/</span>

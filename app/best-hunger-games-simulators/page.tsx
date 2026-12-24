@@ -117,7 +117,7 @@ export default function Page() {
       </div>
 
       {/* Per-site reviews */}
-      <div style={{maxWidth:'900px',margin:'0 auto',padding:'1.5rem 1rem'}}>
+      <div style={{maxWidth:'1100px',margin:'0 auto',padding:'1.5rem 1rem'}}>
         <h2 style={{fontFamily:'Cinzel, Georgia, serif',fontWeight:900,fontSize:'clamp(1.3rem,3vw,1.8rem)',margin:'0 0 1.25rem',color:'#e8e0d0'}}>In Detail</h2>
         <div style={{display:'flex',flexDirection:'column',gap:'1rem',marginBottom:'2.5rem'}}>
           {REVIEWS.map(r => (

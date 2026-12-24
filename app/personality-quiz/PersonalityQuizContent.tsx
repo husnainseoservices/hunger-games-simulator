@@ -69,7 +69,7 @@ export default function PersonalityQuizContent() {
       .sort((a, b) => b[1] - a[1])
       .slice(0, 3);
     return (
-      <div style={{maxWidth:'700px',margin:'0 auto',padding:'1.5rem 1rem 4rem'}}>
+      <div style={{maxWidth:'900px',margin:'0 auto',padding:'1.5rem 1rem 4rem'}}>
         <div style={{background:'linear-gradient(135deg, rgba(212,160,23,0.12), rgba(139,26,26,0.06))',border:'1px solid rgba(212,160,23,0.3)',borderRadius:'16px',padding:'2.5rem 2rem',textAlign:'center'}}>
           <p style={{color:'#d4a017',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.35em',margin:'0 0 1rem'}}>🧬 YOUR RESULT</p>
           <div style={{display:'flex',justifyContent:'center',marginBottom:'1.25rem'}}>
@@ -101,7 +101,7 @@ export default function PersonalityQuizContent() {
   }
 
   return (
-    <div style={{maxWidth:'700px',margin:'0 auto',padding:'1.5rem 1rem 4rem'}}>
+    <div style={{maxWidth:'900px',margin:'0 auto',padding:'1.5rem 1rem 4rem'}}>
       {/* Progress */}
       <div style={{marginBottom:'2rem'}}>
         <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',marginBottom:'0.5rem'}}>

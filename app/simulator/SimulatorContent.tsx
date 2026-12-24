@@ -139,7 +139,7 @@ export default function SimulatorPage() {
   return (
     <>
       <style>{`.sim-day-grid{display:grid;grid-template-columns:260px 1fr;gap:1.25rem;} @media(max-width:768px){.sim-day-grid{grid-template-columns:1fr;} .sim-sidebar{display:none;} .sim-sidebar.open{display:block!important;} .sim-toggle{display:block!important;}}`}</style>
-      <div style={{maxWidth:'1400px',margin:'0 auto',padding:'1.5rem 1rem'}}>
+      <div style={{maxWidth:'1100px',margin:'0 auto',padding:'1.5rem 1rem'}}>
         <div style={{marginBottom:'1.75rem'}}>
           <p style={{color:'#d4a017',fontSize:'0.68rem',fontFamily:'Oswald, sans-serif',letterSpacing:'0.4em',margin:'0 0 0.4rem'}}>⚔️ SIMULATION ENGINE</p>
           <h2 style={{fontSize:'clamp(1.6rem,5vw,3rem)',fontFamily:'Cinzel, Georgia, serif',fontWeight:900,margin:'0 0 0.4rem'}}>Arena Simulator</h2>

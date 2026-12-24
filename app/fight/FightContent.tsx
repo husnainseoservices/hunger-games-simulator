@@ -76,7 +76,7 @@ export default function FightPage() {
   return (
     <>
       <style>{`.fight-pickers{display:grid;grid-template-columns:1fr auto 1fr;gap:1rem;} .fight-breakdown{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0.875rem;} @media(max-width:700px){.fight-pickers{grid-template-columns:1fr;} .fight-breakdown{grid-template-columns:1fr;}}`}</style>
-      <div style={{maxWidth:'900px',margin:'0 auto',padding:'1.5rem 1rem'}}>
+      <div style={{maxWidth:'1100px',margin:'0 auto',padding:'1.5rem 1rem'}}>
         <div style={{marginBottom:'1.75rem'}}>
           <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#8a8271',marginBottom:'0.75rem'}}>
             <Link href="/" style={{color:'#d4a017',textDecoration:'none'}}>Home</Link><span>/</span><span style={{color:'#a09880'}}>1v1 Fight</span>

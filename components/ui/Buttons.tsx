@@ -44,12 +44,12 @@ export function GhostButton({ href, children, style }: ButtonProps) {
  *  copy-pasted after every PageIntro. */
 export function CtaRow({ items }: { items: { href: string; label: string; primary?: boolean }[] }) {
   return (
-    <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap', marginTop: '1.25rem' }}>
+    <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap', marginTop: '1.5rem', justifyContent: 'center' }}>
       {items.map((c) =>
         c.primary === false ? (
-          <GhostButton key={c.href} href={c.href}>{c.label}</GhostButton>
+          <GhostButton key={c.href} href={c.href} style={{ flex: '1 1 220px', maxWidth: '320px', minHeight: '48px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}>{c.label}</GhostButton>
         ) : (
-          <GoldButton key={c.href} href={c.href}>{c.label}</GoldButton>
+          <GoldButton key={c.href} href={c.href} style={{ flex: '1 1 220px', maxWidth: '320px', minHeight: '48px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}>{c.label}</GoldButton>
         ),
       )}
     </div>

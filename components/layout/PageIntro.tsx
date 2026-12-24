@@ -35,7 +35,7 @@ export default function PageIntro({ kicker, title, paragraphs, steps, stepsTitle
     <>
       {path && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(toolSchema(title, paragraphs[0] || title, path)) }} />}
       {path && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: 'Home', path: '/' }, { name: title, path }])) }} />}
-      <div style={{ maxWidth: '900px', margin: '0 auto', padding: '2rem 1rem 0.5rem' }}>
+      <div style={{ maxWidth: '1100px', margin: '0 auto', padding: '2rem 1rem 0.5rem' }}>
         <p style={{ ...sx.kicker, margin: '0 0 0.75rem' }}>{kicker}</p>
         <h1 style={{ ...sx.h1, fontSize: 'clamp(1.6rem,4vw,2.4rem)', margin: '0 0 1rem' }}>{title}</h1>
         {lead && (
@@ -46,9 +46,9 @@ export default function PageIntro({ kicker, title, paragraphs, steps, stepsTitle
         {ctaInHeader && cta && <CtaRow items={cta.map((c, i) => ({ ...c, primary: i === 0 }))} />}
       </div>
       {children}
-      <div style={{ maxWidth: '900px', margin: '0 auto', padding: '1.5rem 1rem 2.5rem' }}>
+      <div style={{ maxWidth: '1100px', margin: '0 auto', padding: '1.5rem 1rem 2.5rem' }}>
         {rest.length > 0 && (
-          <div style={sx.bodyText}>
+          <div style={{ ...sx.bodyText, maxWidth: '820px' }}>
             {rest.map((p, i) => <p key={i} style={{ marginBottom: '1.1rem' }}>{p}</p>)}
           </div>
         )}
@@ -57,7 +57,7 @@ export default function PageIntro({ kicker, title, paragraphs, steps, stepsTitle
             <h2 style={{ ...sx.h2, fontSize: 'clamp(1.2rem,3vw,1.6rem)', margin: '0 0 1.25rem', fontWeight: 900 }}>
               {stepsTitle || 'How It Works'}
             </h2>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(200px,1fr))', gap: '0.875rem' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(220px,1fr))', gap: '0.875rem' }}>
               {steps.map((s, i) => (
                 <Card key={i} style={{ padding: '1.1rem', borderRadius: radii.xl }}>
                   <div style={{ fontSize: '1.6rem', marginBottom: '0.6rem' }}>{s.icon}</div>
