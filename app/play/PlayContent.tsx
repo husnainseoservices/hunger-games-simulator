@@ -317,7 +317,7 @@ export default function PlayContent() {
   );
 
   return (
-    <div style={{ maxWidth: '900px', margin: '0 auto', padding: '0.5rem 1rem 2rem' }}>
+    <div style={{ maxWidth: '1100px', margin: '0 auto', padding: '0.5rem 1rem 2rem' }}>
       <h2 style={{ fontSize: 'clamp(1.4rem,4vw,2rem)', fontFamily: fonts.heading, fontWeight: 900, margin: '0.5rem 0 0.25rem', color: colors.textPrimary }}>
         🎮 Play as a Tribute
       </h2>
