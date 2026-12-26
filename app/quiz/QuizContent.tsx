@@ -126,7 +126,7 @@ export default function QuizPage() {
           .quiz-stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0.75rem;}
           @media(max-width:600px){.quiz-stats-grid{grid-template-columns:repeat(2,1fr);}}
         `}</style>
-        <div style={{maxWidth:'900px',margin:'0 auto',padding:'2rem 1rem'}}>
+        <div style={{maxWidth:'1100px',margin:'0 auto',padding:'2rem 1rem'}}>
           <nav style={{display:'flex',gap:'0.5rem',fontSize:'0.7rem',color:'#8a8271',marginBottom:'1.25rem'}}>
             <Link href="/" style={{color:'#d4a017',textDecoration:'none'}}>Home</Link><span>/</span><span style={{color:'#a09880'}}>Quiz</span>
           </nav>
@@ -186,7 +186,7 @@ export default function QuizPage() {
     return (
       <>
         <style>{`.results-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;} @media(max-width:600px){.results-grid{grid-template-columns:1fr;}}`}</style>
-        <div style={{maxWidth:'900px',margin:'0 auto',padding:'2rem 1rem'}}>
+        <div style={{maxWidth:'1100px',margin:'0 auto',padding:'2rem 1rem'}}>
           {/* Victor banner */}
           <div style={{background:'linear-gradient(135deg,rgba(212,160,23,0.12),rgba(139,26,26,0.06))',border:'1px solid rgba(212,160,23,0.3)',borderRadius:'16px',padding:'2rem',textAlign:'center',marginBottom:'1.5rem'}}>
             <div style={{fontSize:'3rem',marginBottom:'0.75rem'}}>{victor.icon}</div>
@@ -273,7 +273,7 @@ export default function QuizPage() {
 
   return (
     <>
-      <div style={{maxWidth:'900px',margin:'0 auto',padding:'1.5rem 1rem'}}>
+      <div style={{maxWidth:'1100px',margin:'0 auto',padding:'1.5rem 1rem'}}>
         {/* Header */}
         <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',marginBottom:'1.25rem',flexWrap:'wrap',gap:'0.5rem'}}>
           <div style={{display:'flex',gap:'0.5rem',alignItems:'center'}}>
